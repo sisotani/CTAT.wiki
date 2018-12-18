@@ -1,3 +1,0 @@
-### Criando um Quiz
-***
-# Testando
