@@ -20,7 +20,7 @@
 
 Neste tutorial, você aprenderá a criar e modificar regras de produção para um tutor de adição de fração. Você usará as ferramentas Jess do CTAT juntamente com os materiais de adição de frações fornecidos no software para analisar e modificar seu modelo cognitivo.
 
-> Nota: Os tutores em Jess dependem do modelo baseado em Java tracer. O modelo tracer está incluído no ambiente do Authoring Tools e no Serviço de Tutoria Java. Um modelo tracer baseado em JavaScript ainda não está disponível.
+> Nota: Os tutores em Jess dependem do modelo tracer baseado em Java. O modelo tracer está incluído no ambiente do Authoring Tools e no Serviço de Tutoria Java. Um modelo tracer baseado em JavaScript ainda não está disponível.
 
 ### Pré-requisitos:
 
