@@ -1,6 +1,6 @@
-## Criando um tutor cognitivo para adição de fração
+### Criando um tutor cognitivo para adição de fração
 
-### Índice
+## Índice
 
 1. O CTAT Jess Tools
 2. Examinando a memória de trabalho
