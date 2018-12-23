@@ -2,21 +2,21 @@
 
 ## Índice
 
-1. [As ferramentas Jess do CTAT]
-2. [Examinando a memória de trabalho]
-3. [Examinando modelos, fatos e regra de produção o no Eclipse]
-   1. [Tipos de memória de trabalho (modelos)]
-   2. [Afirmações de fatos, atribuições de slots]
-   3. [Regras de criação]
-   4. [A árvore do conflito]
-5. [Crie um novo problema]
-6. [Escrevendo uma regra de produção para uma nova estratégia]
-   1. [Escreva a regra]
-   2. [Pseudo-código / versão em inglês]
-   3. [Versão do código em Jess]
-7. [Avaliar e testar a regra]
-8. [Janela *Why not*]
-9. [Conclusão]
+1. [As ferramentas Jess do CTAT](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#as-ferramentas-jess-do-ctat)
+2. [Examinando a memória de trabalho](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#examinando-a-mem%C3%B3ria-de-trabalho)
+3. [Examinando modelos, fatos e regra de produção o no Eclipse](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#examinando-modelos-fatos-e-regras-de-produ%C3%A7%C3%A3o-no-eclipse)
+   1. [Tipos de memória de trabalho (templates)](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#tipos-de-mem%C3%B3ria-de-trabalho-templates)
+   2. [Afirmações de fatos, atribuições de slots](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#afirma%C3%A7%C3%B5es-de-fatos-atribui%C3%A7%C3%B5es-de-slots)
+   3. [Regras de produção](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#regras-de-produ%C3%A7%C3%A3o)
+   4. [A árvore do conflito](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#a-%C3%A1rvore-do-conflito)
+5. [Crie um novo problema](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#crie-um-novo-problema)
+6. [Escrevendo uma regra de produção para uma nova estratégia](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#escrevendo-uma-regra-de-produ%C3%A7%C3%A3o-para-uma-nova-estrat%C3%A9gia)
+   1. [Escreva a regra](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#escreva-a-regra)
+   2. [Pseudo-código / versão em inglês](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#pseudo-c%C3%B3digo--vers%C3%A3o-em-ingl%C3%AAs)
+   3. [Versão do código em Jess](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#vers%C3%A3o-do-c%C3%B3digo-jess)
+7. [Avaliar e testar a regra](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#avaliar-e-testar-a-regra)
+8. [Janela *Why not*](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#why-not)
+9. [Conclusão](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#conclus%C3%A3o)
 
 Neste tutorial, você aprenderá a criar e modificar regras de produção para um tutor de adição de fração. Você usará as ferramentas Jess do CTAT juntamente com os materiais de adição de frações fornecidos no software para analisar e modificar seu modelo cognitivo.
 
