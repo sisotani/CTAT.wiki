@@ -19,10 +19,8 @@
 
 - CTAT 4.2+
 - Uma interface completa em HTML para adição de fração:
-  - Se você criou sua própria interface de adição de frações seguindo as etapas do tutorial [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML), você pode usá-la.
-  -ou-
-  - Se você tiver o CTAT 4.3 ou posterior instalado, copie o conteúdo do pasta **HTML FractionAddition** do diretório de sua instalação `Cognitive Tutor Authoring Tools\Projects\` para CTAT\MyFractionAddition.
-  -ou-
+  - Se você criou sua própria interface de adição de frações seguindo as etapas do tutorial [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML), você pode usá-la. Ou,
+  - Se você tiver o CTAT 4.3 ou posterior instalado, copie o conteúdo do pasta **HTML FractionAddition** do diretório de sua instalação `Cognitive Tutor Authoring Tools\Projects\` para CTAT\MyFractionAddition. Ou,
   - Se você instalou o CTAT 4.2.x, um exemplo de uma interface de adição de frações está disponível para download [aqui](https://github.com/CMUCTAT/CTAT/blob/master/Examples/FractionAddition.html). Clique no botão **Raw**, e em seguida salve a página do navegador em uma pasta de pacote no seu CTAT Workspace (por exemplo, `<ctatworkspace> \ MyFractionAddition \ HTML \ FractionAddition.html`).
 
 ## Introdução
