@@ -15,5 +15,5 @@
 [tutorial]: https://github.com/ravilapieri/CTAT/wiki/Tutoriais-do-CTAT
 [interfaceest]: https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML
 [rastreador]: https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es
-[cognitivo]: https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo-para-adi%C3%A7%C3%A3o-de-fra%C3%A7%C3%A3o
+[cognitivo]: https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo
 [quiz]: https://github.com/ravilapieri/CTAT/wiki/Criando-um-Quiz
