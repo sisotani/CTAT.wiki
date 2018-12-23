@@ -13,7 +13,7 @@
    4. [Salve suas alterações](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#salve-suas-altera%C3%A7%C3%B5es)
 6. [Teste seu tutor](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#teste-seu-tutor)
 
-> Nota: Muitas das informações aqui também são apresentadas neste [tutorial animado passo a passo](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#teste-seu-tutor).
+> Nota:  Muitas das informações apresentadas aqui são também demonstradas neste [tutorial animado passo a passo](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#teste-seu-tutor).
 
 ## Pré-requisitos:
 
