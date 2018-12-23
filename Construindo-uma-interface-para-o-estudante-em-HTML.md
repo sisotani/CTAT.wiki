@@ -153,7 +153,8 @@ A imagem abaixo mostra a interface do tutor quando é lançada do editor.
  
 ![Visualizando a interface do aluno.](https://camo.githubusercontent.com/b5568ac4df7562a2f9d60daa5e0fbb886247b8ff/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d75695f6275696c642d707265766965772e706e67)
 
-## Salve sua interface do tutor
+## Salve a interface do seu tutor
+
 1. No editor, escolha **File > Save** para salvá-lo no pacote MyFractionAddition que você criou anteriormente.
 2. Selecione o nome do seu pacote na lista suspensa da janela Save to Package .
 3. Digite o nome fractionAddition no campo Interface Name e salve clicando em OK.
