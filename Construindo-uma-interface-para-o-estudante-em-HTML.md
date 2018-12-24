@@ -1,4 +1,4 @@
-# Construindo uma interface para o estudante em HTML para adição de fração
+# Construindo uma interface para o estudante em HTML que realiza adição de frações
 
 ## Índice
 
