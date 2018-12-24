@@ -1,6 +1,6 @@
 # Tutoriais do CTAT
 
-Para criar tutores em HTML utilizando o CTAT você precisa das ferramentas de criação instaladas e de um editor de HTML. Se você estiver usando o CTAT HTML Editor para criar uma interface de tutor, também precisará de acesso ao armazenamento em nuvem do Google Drive ou Dropbox. Veja a página Guia de Início Rápido para informações importantes sobre como instalar o CTAT, configurações gerais e um tutorial rápido de uso.
+Para criar tutores em HTML utilizando o CTAT você precisa das ferramentas de criação instaladas e de um editor de HTML. Se você estiver usando o CTAT HTML Editor para criar uma interface de tutor, também precisará de acesso ao armazenamento em nuvem do Google Drive ou Dropbox. Veja a página [Guia de Início Rápido](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido) para informações importantes sobre como instalar o CTAT, configurações gerais e um tutorial rápido de uso.
 
 Depois das configurações iniciais, você pode prosseguir nos seguintes tutoriais:
 
