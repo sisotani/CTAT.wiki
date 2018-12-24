@@ -1,11 +1,11 @@
-### Criando um tutor cognitivo para adição de fração
+### Criando um tutor cognitivo que realiza adição de frações
 
 ## Índice
 
 1. [As ferramentas Jess do CTAT](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#as-ferramentas-jess-do-ctat)
-2. [Examinando a memória de trabalho](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#examinando-a-mem%C3%B3ria-de-trabalho)
+2. [Examinando a Memória de Trabalho](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#examinando-a-mem%C3%B3ria-de-trabalho)
 3. [Examinando modelos, fatos e regra de produção no Eclipse](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#examinando-modelos-fatos-e-regras-de-produ%C3%A7%C3%A3o-no-eclipse)
-   1. [Tipos de memória de trabalho (templates)](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#tipos-de-mem%C3%B3ria-de-trabalho-templates)
+   1. [Tipos de memória de trabalho (modelos)](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#tipos-de-mem%C3%B3ria-de-trabalho-templates)
    2. [Afirmações de fatos, atribuições de slots](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#afirma%C3%A7%C3%B5es-de-fatos-atribui%C3%A7%C3%B5es-de-slots)
    3. [Regras de produção](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#regras-de-produ%C3%A7%C3%A3o)
    4. [A árvore do conflito](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#a-%C3%A1rvore-do-conflito)
