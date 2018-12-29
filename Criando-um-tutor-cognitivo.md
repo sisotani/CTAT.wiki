@@ -1,14 +1,14 @@
-# Criando um tutor cognitivo que realiza adição de frações
+# Criando um tutor cognitivo para adição de frações
 
 ## Índice
 
 1. [As ferramentas Jess do CTAT](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#as-ferramentas-jess-do-ctat)
 2. [Examinando a Memória de Trabalho](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#examinando-a-mem%C3%B3ria-de-trabalho)
-3. [Examinando modelos, fatos e regra de produção no Eclipse](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#examinando-modelos-fatos-e-regras-de-produ%C3%A7%C3%A3o-no-eclipse)
-   1. [Tipos de memória de trabalho (modelos)](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#tipos-de-mem%C3%B3ria-de-trabalho-templates)
-   2. [Afirmações de fatos, atribuições de slots](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#afirma%C3%A7%C3%B5es-de-fatos-atribui%C3%A7%C3%B5es-de-slots)
+3. [Examinando templates, fatos e regra de produção no Eclipse](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#examinando-modelos-fatos-e-regras-de-produ%C3%A7%C3%A3o-no-eclipse)
+   1. [Tipos de memória de trabalho (templates)](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#tipos-de-mem%C3%B3ria-de-trabalho-templates)
+   2. [Declaração de fatos e atribuições de slots](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#afirma%C3%A7%C3%B5es-de-fatos-atribui%C3%A7%C3%B5es-de-slots)
    3. [Regras de produção](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#regras-de-produ%C3%A7%C3%A3o)
-   4. [A árvore do conflito](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#a-%C3%A1rvore-do-conflito)
+4. [A árvore do conflito](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#a-%C3%A1rvore-do-conflito)
 5. [Crie um novo problema](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#crie-um-novo-problema)
 6. [Escrevendo uma regra de produção para uma nova estratégia](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#escrevendo-uma-regra-de-produ%C3%A7%C3%A3o-para-uma-nova-estrat%C3%A9gia)
    1. [Escreva a regra](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#escreva-a-regra)
@@ -27,7 +27,7 @@ Neste tutorial, você aprenderá a criar e modificar regras de produção para u
 - CTAT 4.2+
 - O exemplo de adição de frações que contém arquivos de interface, BRD e Jess.
   - Copie o exemplo em Jess do tutor FractionAddition para a sua pasta **CTAT Workspace**:
-    - Se você tiver o CTAT 4.3 ou posterior instalado, copie a pasta **HTML FractionAddition** no diretório `Cognitive Tutor Authoring Tools\Projects\` de sua instalação para `CTAT \ FractionAddition`, ou
+    - Se você tem o CTAT 4.3 ou posterior, copie a pasta **HTML FractionAddition** do diretório de sua instalação `Cognitive Tutor Authoring Tools\Projects\` para `CTAT \ FractionAddition`, ou
     - Baixe o exemplo: [FractionAddition.zip](http://ctat.pact.cs.cmu.edu/downloads/examples/FractionAddition.zip) e descompacte o arquivo baixado em seu **CTAT Workspace**.
   > Nota: Se você criou sua própria interface de adição de frações seguindo as etapas do tutorial [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML), você pode usá-la ao invés daquela incluída no exemplo.
 - (Opcional) Eclipse com o plugin Jess para edição de regras de produção. O Eclipse deve ser configurado de acordo com o [instruções de configuração](https://github.com/CMUCTAT/CTAT/wiki/Configuring-Eclipse-for-production-rule-editing).
@@ -44,13 +44,13 @@ O CTAT fornece um conjunto de ferramentas Jess para trabalhar com um modelo cogn
 ### Vamos começar inicializando essas ferramentas, bem como o Eclipse:
 
 1. Inicie o **CTAT for HTML and Flash**.
-2. Defina o tipo de tutor para **Cognitive Tutor (Jess)**. Todas as janelas de ferramentas Jess serão abertas. (Se você não ver as janelas de ferramentas do Jess, selecione **Window > Restore Default View**)
+2. Defina o tipo de tutor para **Cognitive Tutor (Jess)**. As janelas de ferramentas para Jess serão abertas. (Se essas janelas não estão visíveis, selecione **Window > Restore Default View**)
 
 ![Figura 1. As ferramentas Jess do CTAT.]( https://camo.githubusercontent.com/05e137388a71870dc0eda3b9f5b76bde1ad5613d/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f637461742d6a6573732d77696e646f77732e706e67)
 
-3. Abra a interface do aluno clicando em **File > Launch HTML Interface...**  e selecione o arquivo FractionAddition.html no diretório HTML do seu pacote.
+3. Abra a interface do aluno clicando em **File > Launch HTML Interface...**  e selecione o arquivo *FractionAddition.html* no diretório HTML do seu pacote.
 4. Abra o grafo de comportamento "1-3plus2-3.brd" da pasta FinalBRDs do seu pacote clicando em **File > Open Graph**.
-5. Verifique a pasta **Cognitive Model Folder** na janela *WME Editor*. Uma dica de ferramenta exibindo o caminho completo da pasta atual é mostrada quando você passa o mouse sobre o texto "Cognitive Model Folder" na parte superior da janela *WME Editor*.
+5. Verifique a pasta **Cognitive Model Folder** na janela *WME Editor*. O caminho completo da pasta atual é mostrado quando você passa o mouse sobre o texto "Cognitive Model Folder" na parte superior da janela *WME Editor*.
 
    > Nota: Por padrão, a pasta *Cognitive Model* é definida para você sempre que um grafo de comportamento é aberto; O CTAT procura uma pasta "CognitiveModel" no seu pacote. Ela contém o arquivo de regras de produção (productionRules.pr), modelos de memória de trabalho (wmeTypes.clp) e o arquivo de memória de trabalho para o grafo de comportamento que você está usando (1-3plus2-3.wme).
 
