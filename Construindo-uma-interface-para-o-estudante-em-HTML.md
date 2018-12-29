@@ -1,4 +1,4 @@
-# Construindo uma interface para o estudante em HTML que realiza adição de frações
+# Construindo uma interface de estudante em HTML para adição de frações
 
 ## Índice
 
@@ -6,7 +6,7 @@
 2. [Crie um pacote](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#crie-um-pacote)
 3. [Adicionando componentes do CTAT](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#adicionando-componentes-no-ctat)
 4. [Visualize seu tutor](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#visualize-seu-tutor)
-5. [Salve a interface do seu tutor](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML/_edit#salve-a-interface-do-seu-tutor)
+5. [Salve a interface do seu tutor](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#salve-a-interface-do-seu-tutor)
 6. [Próximos passos](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#pr%C3%B3ximos-passos)
 
 ## Introdução
