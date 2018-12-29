@@ -1,4 +1,4 @@
-# Criando um tutor rastreador de padrões que realiza adição de frações
+# Criando um tutor rastreador de padrões para adição de frações
 
 ## Índice
 
