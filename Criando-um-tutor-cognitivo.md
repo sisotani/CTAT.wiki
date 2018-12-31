@@ -18,23 +18,23 @@
 8. [Janela *Why not*](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#why-not)
 9. [Conclusão](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#conclus%C3%A3o)
 
-Neste tutorial, você aprenderá a criar e modificar regras de produção para um tutor de adição de fração. Você usará as ferramentas Jess do CTAT juntamente com os materiais de adição de frações fornecidos no software para analisar e modificar seu modelo cognitivo.
+Neste tutorial, você aprenderá a criar e modificar regras de produção para um tutor de adição de frações. Você usará as ferramentas Jess do CTAT juntamente com os materiais de adição de frações fornecidos no software para analisar e modificar seu modelo cognitivo.
 
-> Nota: Os tutores em Jess dependem do modelo tracer baseado em Java. O modelo tracer está incluído no ambiente do Authoring Tools e no Serviço de Tutoria Java. Um modelo tracer baseado em JavaScript ainda não está disponível.
+> Nota: Os tutores em Jess dependem do modelo tracer baseado em Java. Ele está incluído no ambiente do Authoring Tools e no Serviço de Tutoria Java. Um modelo tracer baseado em JavaScript ainda não está disponível.
 
 ### Pré-requisitos:
 
 - CTAT 4.2+
 - O exemplo de adição de frações que contém arquivos de interface, BRD e Jess.
   - Copie o exemplo em Jess do tutor FractionAddition para a sua pasta **CTAT Workspace**:
-    - Se você tem o CTAT 4.3 ou posterior, copie a pasta **HTML FractionAddition** do diretório de sua instalação `Cognitive Tutor Authoring Tools\Projects\` para `CTAT \ FractionAddition`, ou
-    - Baixe o exemplo: [FractionAddition.zip](http://ctat.pact.cs.cmu.edu/downloads/examples/FractionAddition.zip) e descompacte o arquivo baixado em seu **CTAT Workspace**.
-  > Nota: Se você criou sua própria interface de adição de frações seguindo as etapas do tutorial [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML), você pode usá-la ao invés daquela incluída no exemplo.
+    - Se você tem o CTAT 4.3 ou posterior, copie a pasta **HTML FractionAddition** do diretório de sua instalação `Cognitive Tutor Authoring Tools\Projects\` para `CTAT\FractionAddition`, ou
+    - Baixe o exemplo: [FractionAddition.zip](http://ctat.pact.cs.cmu.edu/downloads/examples/FractionAddition.zip) e descompacte o arquivo em seu **CTAT Workspace**.
+  > Nota: Se você criou sua própria interface de adição de frações seguindo as etapas do tutorial [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML), você pode usá-la ao invés da incluída no exemplo.
 - (Opcional) Eclipse com o plugin Jess para edição de regras de produção. O Eclipse deve ser configurado de acordo com o [instruções de configuração](https://github.com/CMUCTAT/CTAT/wiki/Configuring-Eclipse-for-production-rule-editing).
 
 ## As ferramentas Jess do CTAT
 
-O CTAT fornece um conjunto de ferramentas Jess para trabalhar com um modelo cognitivo e tutor. Nesta parte do tutorial, examinaremos um modelo completo para adição de fração usando as seguintes ferramentas:
+O CTAT fornece um conjunto de ferramentas Jess para compor um modelo cognitivo e tutor. Nesta parte do tutorial, examinaremos um modelo completo para adição de fração usando as seguintes ferramentas:
 
 - Editor de Memória de Trabalho
 - Árvore de Conflito
@@ -44,15 +44,15 @@ O CTAT fornece um conjunto de ferramentas Jess para trabalhar com um modelo cogn
 ### Vamos começar inicializando essas ferramentas, bem como o Eclipse:
 
 1. Inicie o **CTAT for HTML and Flash**.
-2. Defina o tipo de tutor para **Cognitive Tutor (Jess)**. As janelas de ferramentas para Jess serão abertas. (Se essas janelas não estão visíveis, selecione **Window > Restore Default View**)
+2. Defina o tipo de tutor para **Cognitive Tutor (Jess)**. As janelas de ferramentas para Jess serão abertas. (Se as janelas de ferramentas para Jess não estiverem visíveis, selecione **Window > Restore Default View**)
 
 ![Figura 1. As ferramentas Jess do CTAT.]( https://camo.githubusercontent.com/05e137388a71870dc0eda3b9f5b76bde1ad5613d/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f637461742d6a6573732d77696e646f77732e706e67)
 
 3. Abra a interface do aluno clicando em **File > Launch HTML Interface...**  e selecione o arquivo *FractionAddition.html* no diretório HTML do seu pacote.
 4. Abra o grafo de comportamento "1-3plus2-3.brd" da pasta FinalBRDs do seu pacote clicando em **File > Open Graph**.
-5. Verifique a pasta **Cognitive Model Folder** na janela *WME Editor*. O caminho completo da pasta atual é mostrado quando você passa o mouse sobre o texto "Cognitive Model Folder" na parte superior da janela *WME Editor*.
+5. Verifique a pasta **Cognitive Model Folder** na janela *WME Editor*. O caminho completo da pasta atual é exibido ao passar o mouse sobre o texto "Cognitive Model Folder" na parte superior da janela *WME Editor*.
 
-   > Nota: Por padrão, a pasta *Cognitive Model* é definida para você sempre que um grafo de comportamento é aberto; O CTAT procura uma pasta "CognitiveModel" no seu pacote. Ela contém o arquivo de regras de produção (productionRules.pr), modelos de memória de trabalho (wmeTypes.clp) e o arquivo de memória de trabalho para o grafo de comportamento que você está usando (1-3plus2-3.wme).
+   > Nota: Por padrão, a pasta *Cognitive Model* é definida para você sempre que um grafo de comportamento é aberto (o CTAT procura uma pasta "CognitiveModel" no seu pacote). Ela contém o arquivo de regras de produção (productionRules.pr), modelos de memória de trabalho (wmeTypes.clp) e o arquivo de memória de trabalho para o grafo de comportamento que você está usando (1-3plus2-3.wme).
 
 6. Inicialize o Eclipse se você já configurou o plug-in para editor Jess.
 
@@ -60,7 +60,7 @@ O CTAT fornece um conjunto de ferramentas Jess para trabalhar com um modelo cogn
 
 A janela **Working Memory Editor** é uma das ferramentas Jess disponíveis no CTAT. Pode ser usada para inspecionar e modificar o conteúdo da memória de trabalho de um modelo cognitivo ou uma coleção de fatos.
 
-Quando você abre o grafo "1-3plus2-3.brd" no modo Jess, os arquivos do modelo cognitivo são carregados e a memória de trabalho é preenchida para esse problema. Você deve ver algumas mensagens informando que os arquivos Jess foram carregados com sucesso:
+Quando você abre o grafo "1-3plus2-3.brd" no modo Jess, os arquivos do modelo cognitivo são carregados e a memória de trabalho é preenchida para esse problema. Serão exibidas algumas mensagens informando que os arquivos Jess foram carregados com sucesso:
 
 ```
 *****Engine Cleared*****
@@ -69,53 +69,53 @@ Reading productionRules.pr (C:\Users\user1\CTAT\FractionAddition\CognitiveModel\
 Reading 1-3plus2-3.wme (C:\Users\user1\CTAT\FractionAddition\CognitiveModel\1-3plus2-3.wme)
 ```
 
-> Note que o arquivo "1-3plus2-3.wme" foi carregado porque corresponde ao nome do grafo de comportamento que você abriu.
+> Note que o arquivo "1-3plus2-3.wme" foi carregado com sucesso pois possuiu o mesmo nome do grafo de comportamento em execução.
 
-A janela **Working Memory Editor** mostra os "fatos" ou o conteúdo da memória de trabalho para o problema atual. Você perceberá que alguns desses fatos espelham o conjunto de componentes na interface do aluno. Por que a memória de trabalho espelharia a interface? A estrutura de um problema frequentemente (embora nem sempre) segue a interface. Este conceito deve se tornar mais claro à medida que você avança no tutorial.
+A janela **Working Memory Editor** mostra os "fatos" ou o conteúdo da memória de trabalho para o problema atual. Você perceberá que alguns desses fatos espelham o conjunto de componentes na interface do aluno. Por que a memória de trabalho espelharia a interface? A estrutura de um problema frequentemente segue a interface (embora nem sempre). Este conceito deve se tornar mais claro à medida que você avança no tutorial.
 
-Na memória de trabalho há sempre um fato principal chamado `problem` (problema), e todos os outros estão ligados a ele. Por exemplo, o fato `problem` tem um slot chamado `given-fractions` (frações dadas) que contém fatos correspondentes aos componentes *CTATTextInput* na interface. Os fatos para os componentes *CTATTextInput* são representados na memória de trabalho pelo template e fatos do `textField`.
+Na memória de trabalho há sempre um fato principal chamado `problem` (problema), e todos os outros estão conectados a ele. Por exemplo, o fato `problem` tem um slot chamado `given-fractions` (frações dadas) que contém fatos correspondentes aos componentes *CTATTextInput* na interface. Os componentes *CTATTextInput* são representados na memória de trabalho pelo template e fatos do `textField`.
 
 ![Figura 2. Working Memory Editor mostrando template e fatos de frações.]( https://camo.githubusercontent.com/024efe6d99ecac12da4baa33be55457d9cab6a16/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f776f726b696e672d6d656d6f72792d656469746f722d6672616374696f6e2e706e67)
 
-Mas componentes *CTATTextInput* sozinhos não são úteis em um modelo cognitivo. Mais importante é o conceito de uma fração, uma coleção de fatos `textField` em uma unidade que representa uma fração. Para criar frações, estendemos a memória de trabalho para incluir um tipo de template para frações. Você pode ver o problema atual expandindo o modelo e clicando nos vários fatos da fração no painel superior (consulte a **Figura 2**). Esses fatos contêm referências aos componentes na interface. Para encontrar um valor específico, precisamos seguir essas referências para o componente *CTATTextInput*.
+Porém, componentes *CTATTextInput* sozinhos não são úteis em um modelo cognitivo. O mais importante é o conceito *fração, ou seja, uma coleção de fatos `textField` em uma unidade que representa uma fração. Para criá-las, estendemos a memória de trabalho para incluir um tipo de template para frações. Você pode visualizar o problema atual expandindo o template e clicando nos vários fatos de fração no painel superior (consulte a **Figura 2**). Esses fatos contêm referências aos componentes na interface. Para encontrar um valor específico, precisamos seguir essas referências para o componente *CTATTextInput*.
 
-Por exemplo, como o estado inicial para o problema 1/3 + 2/3 tem 1, 3, 2 e 3 inseridos nos componentes *CTATTextInput* da interface, você pode visualizar esses valores no Working Memory Editor clicando no textField template, e os fatos dentro dele (por exemplo, firstNumGiven, firstDenGiven). Esses fatos são referenciados a partir dos vários fatos fracionários: dentro do modelo de fração, clique em dada fração1; Este slot de numerador tem um valor de "<Fact-4>", que mapeia para o componente de interface firstNumGiven (que por sua vez contém o valor de "1").
+Por exemplo, como o estado inicial para o problema 1/3 + 2/3 tem 1, 3, 2 e 3 inseridos nos componentes *CTATTextInput* da interface, você pode visualizar esses valores no Working Memory Editor clicando no textField template, e os fatos dentro dele (por exemplo, firstNumGiven, firstDenGiven). Esses fatos são referenciados a partir dos vários fatos fracionários: dentro do *fraction template*, clique em given-fraction1; Este slot de numerador tem um valor de "<Fact-4>", que correlaciona para o componente de interface firstNumGiven (que por sua vez contém o valor de "1").
 
 > Dica: Um clique com o botão direito do mouse (Windows) ou CTRL + clique (Mac) sobre um fato no *slot value* leva você até o fato no Working Memory Editor. Pressionando CTRL- [ você volta ao fato anterior.
 
 Você pode fazer bastante com o **Working Memory Editor** além de apenas visualizar os fatos. A partir daqui, você pode editar o estado inicial e salvá-lo (útil quando o estado inicial que as ferramentas geram para você não é suficiente).
 
-## Examinando modelos, fatos e regras de produção no Eclipse
+## Examinando templates, fatos e regras de produção no Eclipse
 
-O Working Memory Editor visualiza a memória de trabalho e torna os fatos que ela contém facilmente acessíveis. Mas onde está esse conjunto inicial de dados armazenados? E se quisermos fazer uma revisão maior e mais poderosa da memória de trabalho ou dos tipos de fatos?
+O *Working Memory Editor* visualiza a memória de trabalho e torna os fatos que ela contém facilmente acessíveis. Mas onde está armazenado este conjunto inicial de dados? E se quisermos fazer uma revisão maior e mais poderosa da memória de trabalho ou dos tipos de fatos?
 
 > Nota : Se você não estiver usando o Jess Editor no Eclipse, poderá usar um editor de texto simples. A edição de arquivos Jess no Eclipse é recomendada, mas não obrigatória.
 
 ### Tipos de memória de trabalho (templates)
 
-Os tipos, ou templates, para fatos são armazenados no arquivo **wmeTypes.clp**, que pode ser gerado do CTAT durante a criação de um problema. Podemos abrir o arquivo no Eclipse para ver seu conteúdo. Para adição de fração, esse arquivo foi modificado para incluir novos templates, como `add-fractions-goal`, `convert-fraction-goal` e `fraction`. O tipo `problem` também foi alterado para consistir em `given-fractions`, `converted-fractions` e `answer-fractions`. Referimos a este processo como *augmenting working memory* (ampliação da memória de trabalho).
+Os tipos (ou templates)cpara fatos são armazenados no arquivo **wmeTypes.clp**, que pode ser gerado do CTAT durante a criação de um problema. Podemos abrir o arquivo no Eclipse para ver seu conteúdo. Para adição de fração, esse arquivo foi modificado para incluir novos templates, como `add-fractions-goal`, `convert-fraction-goal` e `fraction`. O tipo `problem` também foi alterado para consistir em `given-fractions`, `converted-fractions` e `answer-fractions`. Referimos a este processo como *augmenting working memory* (ampliação da memória de trabalho).
 
-No Eclipse, todas as instruções de template ficam recolhidas por padrão. Você expande cada instrução clicando no ícone "+" ao lado do início de cada instrução de template.
+No Eclipse, todas as instruções de template ficam recolhidas por padrão. Você pode expandir cada instrução clicando no ícone "+" ao lado do início de cada instrução de template.
 
-### Afirmações de fatos, atribuições de slots
+### Declarações de fatos e atribuições de slots
 
-O conjunto inicial de variáveis e fatos usados na memória de trabalho é definido em um arquivo chamado *{problem-name}.wme*. Este arquivo deve ter o mesmo nome de problema que o arquivo BRD que o acompanha.
+O conjunto inicial de variáveis e fatos usados na memória de trabalho é definido em um arquivo chamado *{problem-name}.wme*. Este arquivo deve ter o mesmo nome do arquivo BRD que o acompanha.
 
-Abra o arquivo no Eclipse IDE para ver seu conteúdo. Embora a abrangência da sintaxe da linguagem Jess esteja além do escopo deste tutorial, você deve observar as asserções de fato para os vários tipos de fração e as atribuições de slots para cada uma.
+Abra o arquivo no IDE do Eclipse para ver seu conteúdo. Embora a abrangência da sintaxe da linguagem Jess esteja além do escopo deste tutorial, você deve observar as declarações de fato para os vários tipos de fração e as atribuições de slots para cada uma.
 
 > Nota: Se você não estiver usando o Jess Editor no Eclipse, poderá usar um editor de texto simples. A edição de arquivos Jess no Eclipse é recomendada, mas não obrigatória.
 
-Como wmeTypes.clp, o arquivo .wme pode ser gerado pelo CTAT para auxiliar na modelagem cognitiva. Como veremos mais adiante, modificar a lista de fatos que aparecerão na memória de trabalho também é útil.
+Assim como o wmeTypes.clp, o arquivo .wme pode ser gerado pelo CTAT para auxiliar na modelagem cognitiva. Veremos mais adiante que também é útil modificar a lista de fatos que aparecerão na memória de trabalho.
 
 ### Regras de produção
 
-Agora que exploramos os dois principais arquivos Jess para suportar a memória de trabalho, podemos nos aprofundar no cerne do modelo cognitivo: o arquivo de regras de produção.
+Agora que exploramos os dois principais arquivos Jess que sustentam a memória de trabalho, podemos nos aprofundar no cerne do modelo cognitivo: o arquivo de regras de produção.
 
-Arquivos de regras de produção nos tutores do CTAT têm o nome *productionRules.pr* e deve residir no mesmo diretório que o restante dos arquivos de modelo cognitivo. Você pode abrir um arquivo de regras de produção selecionando-o no IDE do Eclipse.
+Arquivos de regras de produção nos tutores do CTAT têm o nome *productionRules.pr* e residem no mesmo diretório que o restante dos arquivos de modelo cognitivo. Você pode abrir um arquivo de regras de produção selecionando-o no IDE do Eclipse.
 
-> Dica: Se você não vê um arquivo no Eclipse, tente atualizar o programar. Selecione o projeto no Eclipse que contém os arquivos do CTAT e pressione F5 no teclado.
+> Dica: Se o arquivo não abrir, tente atualizar o programar. Selecione o projeto no Eclipse que contém os arquivos do CTAT e pressione F5 no teclado.
 
-As regras de produção para adição de fração são prefaciadas pelo nome da regra e uma versão em inglês da regra de produção de Jess. A versão em inglês é pseudo-código, ou uma descrição algorítmica do que a regra faz. Esta versão em inglês tem duas partes: **IF** (se) e **THEN** (então). **IF** corresponde ao lado esquerdo (LHS) da regra; **THEN** corresponde ao lado direito (RHS). Boas versões em inglês de regras ajudam não apenas durante a criação e depuração, mas quando alguém que não está familiarizado com a regra tenta entendê-la. 
+As regras de produção para adição de fração são prefaciadas pelo nome da regra e uma versão em inglês da regra de produção em Jess. Esta versão é um pseudo-código, ou uma descrição algorítmica do que a regra faz. Ela possui duas partes: **IF** (se) e **THEN** (então). **IF** corresponde ao lado esquerdo (LHS) da regra; **THEN** corresponde ao lado direito (RHS). Boas versões de regras ajudam não apenas durante a criação e depuração, mas quando alguém que não está familiarizado e tenta entendê-la. 
 
 Revisitaremos o arquivo de regras de produção depois de experimentar o tutor de adição de fração.
 
