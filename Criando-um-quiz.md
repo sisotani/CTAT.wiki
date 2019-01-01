@@ -40,7 +40,7 @@ Ao contrário dos tutores, não é necessário demonstrar etapas incorretas ou d
 
 ## Escolha uma política de feedback
 
-O CTAT suporta várias políticas de feedback. A política definida por padrão para todos os novos grafos é **Show All Feedback**. Existem três políticas de feedback que ocultam todo o feedback do aluno. Destas três, **Hide All Feedback** e  **Hide feedback but require all steps** são usados com mais frequência em quiz e testes:
+O CTAT suporta várias políticas de feedback. A política definida por padrão para todos os novos grafos é **Show All Feedback**. Existem três políticas de feedback que ocultam todo o feedback do aluno. Destas três, **Hide All Feedback** e **Hide feedback but require all steps** são usados com mais frequência em quiz e testes:
 
 - **Hide All Feedback**: os grafos de comportamento que têm esse conjunto de políticas não exibem feedback para o aluno. Ocultar o feedback determina que: 
   - Mensagens de erro e mensagens de sucesso não sejam exibidas. 
@@ -69,4 +69,4 @@ O feedback de supressão é controlado definindo a **Feedback Policy** no grafo 
 
 - Você pode fazer uma cópia do grafo existente, nomeá-lo para indicar que é um quiz (por exemplo, problem1-quiz.brd) e definir a política de feedback para suprimir o feedback; ou
 - Criar um novo grafo, demonstrando as respostas corretas e definindo a política de feedback. Você pode adicionar habilidades aos links, se desejar. Você não precisa demonstrar etapas incorretas ou definir mensagens de dicas.
-Leia [Escolha uma política de feedback](https://github.com/CMUCTAT/CTAT/wiki/Creating-a-Quiz#choose-a-feedback-policy) para obter uma descrição das políticas de feedback e como configurá-las em seu grafo. 
+Leia [Escolha uma política de feedback](https://github.com/CMUCTAT/CTAT/wiki/Creating-a-Quiz#choose-a-feedback-policy) para obter uma descrição das políticas de feedback e como configurá-las em seu grafo.
