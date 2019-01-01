@@ -19,8 +19,8 @@ Neste tutorial você irá criar uma interface para estudante a fim de resolver p
 
 A interface finalizada é mostrada abaixo. Este é um projeto de interface (de muitos projetos possíveis) para resolver problemas de adição de frações. Sinta-se à vontade para seguir este modelo, expandi-lo ou criar algo completamente diferente.
 
-![A interface de adição de fração finalizada.](https://camo.githubusercontent.com/3eae1053ec7a9411d920b6e33c0b452a050f437d/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d75695f6275696c642d66696e69736865642e706e67)
- 
+![A interface de adição de frações finalizada.](https://camo.githubusercontent.com/3eae1053ec7a9411d920b6e33c0b452a050f437d/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d75695f6275696c642d66696e69736865642e706e67)
+
 ## Crie um pacote
 
 O primeiro passo na construção de uma interface para o estudante é abrir o **CTAT HTML Editor** em uma guia ou janela separada do navegador. Faça login no Google Drive ou Dropbox.
@@ -86,7 +86,7 @@ Segunda fração de resposta | ansNumFinal1 | ansDenFinal1
 
 Após adicionar os componentes de entrada de texto e posicioná-los no plano, sua interface ficará parecida com a mostrada abaixo.
  
-![A interface do estudante após adicionar componentes de entrada de texto ao plano.](https://camo.githubusercontent.com/940af7da367f445020b28460d4be6eb3761c05d4/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f7061727469616c2d6672616374696f6e2d6164646974696f6e2e706e67)
+![A interface de estudante após adicionar componentes de entrada de texto ao plano.](https://camo.githubusercontent.com/940af7da367f445020b28460d4be6eb3761c05d4/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f7061727469616c2d6672616374696f6e2d6164646974696f6e2e706e67)
 
 A seguir, vamos adicionar textos de instruções, linhas, e os botões de dica e conclusão.
 
@@ -133,7 +133,7 @@ Ordem de tabulação é a sequência em que o "foco" é dado a cada componente d
 
 > Importante: A ordem de tabulação dos componentes na interface do seu tutor não apenas orienta o aluno através do problema - é fundamental para garantir que as informações sejam enviadas ao inserir a entrada. **Quando criados no editor, os componentes do CTAT têm um valor padrão de tabulação igual a "1"**.
 
-Defina a ordem de tabulação para cada componente com o qual o aluno irá interagir para completar o problema. Para o tutor de adição de fração, isso inclui todos os componentes *Text Input* e o *Done Button* (botão de conclusão). Você não precisa definir uma ordem de tabulação para os componentes *Text Field*, pois eles são usados apenas para exibir texto.
+Defina a ordem de tabulação para cada componente com o qual o aluno irá interagir para completar o problema. Para o tutor de adição de frações, isso inclui todos os componentes *Text Input* e o *Done Button* (botão de conclusão). Você não precisa definir uma ordem de tabulação para os componentes *Text Field*, pois eles são usados apenas para exibir texto.
 
 ![Definindo uma ordem de tabulação.](https://camo.githubusercontent.com/dd107e21304f1e3583ff6ebde0aee1cf02874783/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f7461622d6f726465722d70726f70657274792e706e67)
 
@@ -172,5 +172,5 @@ Construir uma interface é o primeiro passo para desenvolver um tutor. A próxim
 
 Saiba mais:
 
-- [Criando um tutor rastreador de padrões para adição de fração](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es) 
-- [Construindo um tutor cognitivo para adição de fração](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo)
+- [Criando um tutor rastreador de padrões para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es) 
+- [Construindo um tutor cognitivo para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo)
