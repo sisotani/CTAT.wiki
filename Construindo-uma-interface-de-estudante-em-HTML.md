@@ -13,7 +13,7 @@
 
 > Nota: Muitas das informações apresentadas aqui são também demonstradas neste [tutorial animado passo-a-passo](https://gracegsy.github.io/CTAT%20Prototype/tutorial-html-interface.html).
 
-Neste tutorial você irá criar uma interface para o aluno a fim de resolver problemas de adição de frações. Você utilizará o *CTAT HTML Editor* para construir sua interface.
+Neste tutorial você irá criar uma interface para estudante a fim de resolver problemas de adição de frações. Você utilizará o *CTAT HTML Editor* para construir sua interface.
 
 > Importante: Se você nunca usou o *CTAT HTML Editor*, por favor veja os requisitos e instruções no [Guia de início rápido](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido). Para usar o editor é necessária uma conta do Google Drive ou Dropbox.
 
@@ -23,7 +23,7 @@ A interface finalizada é mostrada abaixo. Este é um projeto de interface (de m
  
 ## Crie um pacote
 
-O primeiro passo na construção de uma interface para o aluno é abrir o **CTAT HTML Editor** em uma guia ou janela separada do navegador. Faça login no Google Drive ou Dropbox.
+O primeiro passo na construção de uma interface para o estudante é abrir o **CTAT HTML Editor** em uma guia ou janela separada do navegador. Faça login no Google Drive ou Dropbox.
 
 Depois de iniciar o editor, crie um novo pacote para a interface:
 
@@ -86,13 +86,13 @@ Segunda fração de resposta | ansNumFinal1 | ansDenFinal1
 
 Após adicionar os componentes de entrada de texto e posicioná-los no plano, sua interface ficará parecida com a mostrada abaixo.
  
-![A interface do aluno após adicionar componentes de entrada de texto ao plano.](https://camo.githubusercontent.com/940af7da367f445020b28460d4be6eb3761c05d4/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f7061727469616c2d6672616374696f6e2d6164646974696f6e2e706e67)
+![A interface do estudante após adicionar componentes de entrada de texto ao plano.](https://camo.githubusercontent.com/940af7da367f445020b28460d4be6eb3761c05d4/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f7061727469616c2d6672616374696f6e2d6164646974696f6e2e706e67)
 
 A seguir, vamos adicionar textos de instruções, linhas, e os botões de dica e conclusão.
 
 ### Adicionando texto e linhas de instrução
 
-Adicione texto à interface do aluno usando o componente **Text Field** do CTAT.
+Adicione texto à interface do estudante usando o componente **Text Field** do CTAT.
 
 #### Para adicionar texto usando o Text Field:
 
@@ -148,11 +148,11 @@ Para visualizar sua interface no editor, o **CTAT for HTML and Flash** precisa e
 1. Inicie o **CTAT for HTML and Flash** para desktop.
 2. Enquanto o CTAT está sendo executado com uma nova guia *Graph* em branco, clique em **View > Launch** no editor.
 
-A interface do aluno aparecerá na janela *Student Interface* do navegador e um indicador na guia *Graph* do CTAT deverá mudar de preto para verde.
+A interface do estudante aparecerá na janela *Student Interface* do navegador e um indicador na guia *Graph* do CTAT deverá mudar de preto para verde.
 
 A imagem abaixo mostra a interface do tutor quando é iniciada pelo editor.
  
-![Visualizando a interface do aluno.](https://camo.githubusercontent.com/b5568ac4df7562a2f9d60daa5e0fbb886247b8ff/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d75695f6275696c642d707265766965772e706e67)
+![Visualizando a interface do estudante.](https://camo.githubusercontent.com/b5568ac4df7562a2f9d60daa5e0fbb886247b8ff/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d75695f6275696c642d707265766965772e706e67)
 
 ## Salve a interface do seu tutor
 
@@ -162,7 +162,7 @@ A imagem abaixo mostra a interface do tutor quando é iniciada pelo editor.
    - O arquivo de interface é salvo na pasta HTML do pacote MyFractionAddition.
    - Um arquivo CSS (Cascading Style Sheet) chamado **fractionAddition-styles.css** é salvo na pasta **HTML / Assets** do seu pacote. Este arquivo de folha de estilo contém informações sobre as fontes, bordas e outros atributos visuais definidos para os componentes na sua interface.
  
-![Salvando a interface do aluno no pacote MyFractionAddition.](https://camo.githubusercontent.com/ed31681c6d4b034eb3e502b92ea2dc854739e3d9/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f736176652d746f2d7061636b6167652d6469616c6f672e706e67)
+![Salvando a interface do estudante no pacote MyFractionAddition.](https://camo.githubusercontent.com/ed31681c6d4b034eb3e502b92ea2dc854739e3d9/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f736176652d746f2d7061636b6167652d6469616c6f672e706e67)
 
 > Importante: Quando a sua interface é salva, passam a existir **dois** arquivos *.html*: um chamado **fractionAddition.ed.html** e o outro **fractionAddition.html**. O primeiro contém informações extras que o editor precisa para permitir que você continue a editar mais tarde; o segundo não possui esses adicionais e é adequado para uso fora do editor.
 
