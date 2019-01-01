@@ -127,29 +127,29 @@ A Árvore do Conflito pode ser melhor entendida por demonstração. Então, vamo
 
 1. Com o problema 1/3 + 2/3 aberto, defina o CTAT para o modo **Test Tutor**. Certifique-se também de que o tipo de tutor está definido como **Cognitive Tutor (Jess)**.
 
-2. Na interface, insira o valor "3" como o numerador da fração de resposta na parte inferior.
+2. Na parte inferior da interface, insira o valor "3" como o numerador da fração de resposta.
 
 ![Figura 3. A Árvore de Conflitos após inserir o numerador da fração de resposta.]( https://camo.githubusercontent.com/b757ec0a69be98cae9770c4b92bf8c3a42c8619f/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d636f6e666c6963742d747265652e706e67)
 
 O número 3 deve ficar verde, pois 3 é um numerador válido para a fração de resposta. Na Árvore de Conflitos, um número de linhas deve aparecer como mostrado na Figura 3.
 
-Podemos ver que a regra de mesmos denominadores disparou a sequência, já que é o primeiro item na cadeia principal. Mas   porque essa regra foi bem sucedida e quais eram seus efeitos? Podemos descobrir clicando na regra **same denominators** (mesmos denominadores).
+Podemos ver que a regra de mesmos denominadores disparou a sequência, já que é o primeiro item na cadeia principal. Mas   porque essa regra? Quais foram seus efeitos? Podemos descobrir clicando em **same-denominators**.
 
-Clicar na regra **same denominators** traz uma nova janela colorida chamada **Why Not?**. O texto verde acima da tabela *Name / Value* no meio informa que o LHS da regra foi bem sucedido. Na metade superior da janela, a definição da regra é exibida, com as variáveis destacadas. Passe o cursor do mouse sobre a variável **?d**. Uma dica informa que o valor é 3. As linhas 5 e 6 da regra representam um padrão que testa se ambos os denominadores são o mesmo valor. (Nós vamos explicar adiante a janela "Why not" com mais detalhes.)
+Ao clicar na regra **same-denominators**, uma nova janela colorida chamada **Why Not?** é aberta. O texto verde acima da tabela *Name / Value* informa que o LHS da regra foi bem sucedido. Na metade superior da janela, a definição da regra é exibida, com as variáveis destacadas. Passe o cursor do mouse sobre a variável **?d**. Uma dica informa que o valor é 3. As linhas 5 e 6 da regra representam um padrão que testa se ambos os denominadores são o mesmo valor. (Nós vamos explicar adiante a janela "Why not" com mais detalhes.)
 
-Qual foi o efeito da ativação desta regra? Nós olhamos para o lado direito da regra -- o código de Jess após o delimitador  => -- e percebemos que um novo sub-objetivo foi criado: **add-fractions-goal**. Este objetivo agora está visível no *Working Memory Editor* sob o template `add-fractions-goal`.
+Qual foi o efeito da ativação desta regra? Podemos analisar o lado direito da regra (o código em Jess após o delimitador  **=>**) e perceber que um novo sub-objetivo foi criado: **add-fractions-goal**. Este objetivo agora está visível no *Working Memory Editor* sob o template `add-fractions-goal`.
 
-A cadeia de ativações de regras não parou por aí. Como você pode ver na Árvore de Conflitos, a regra **add-numerators**   também foi ativada. Além disso, três verificações verdes apareceram à esquerda do nome da regra nas colunas S, A e I (Selection, Action e Input). Clicar em qualquer uma das verificações mostra mais informações sobre o modelo durante a etapa anterior: a previsão da regra e o valor inserido pelo aluno. De acordo com os add-numerators de regra, o modelo previu uma entrada de 3 no componente ansNum1 e o aluno (você, nesse caso) inseriu 3 no mesmo componente.
+A cadeia de ativação de regras não parou por aí. Como você pode ver na Árvore do Conflitos, a regra **add-numerators**   também foi ativada. Além disso, três símbolos de verificação verdes apareceram à esquerda do nome da regra nas colunas S, A e I (Selection, Action e Input). Clicar em qualquer um desses símbolos mostra mais informações sobre o modelo durante a etapa anterior: a previsão da regra e o valor inserido pelo aluno. De acordo com a regra add-numerators, o modelo previu uma entrada de 3 no componente ansNum1 e o aluno (você, nesse caso) inseriu 3 no mesmo componente.
 
-Vamos inserir um valor incorreto para ver o que o modelo faz. Digite 4 como o denominador da fração de resposta. O valor fica vermelho e a Árvore de Conflitos é atualizada com novas informações. As verificações verdes aparecem à esquerda da primeira regra de *copy-answer-denominator* nas colunas S e A, e um X vermelho aparece na coluna I. Se você clicar em qualquer um desses, verá que o modelo previu a entrada 3, mas demonstramos 4, uma incompatibilidade clara.
+Vamos inserir um valor incorreto para ver o que o modelo faz. Digite 4 como o denominador da fração de resposta. O valor ficará vermelho e a Árvore do Conflitos será atualizada com novas informações. Os símbolos de verificação verdes aparecem à esquerda da primeira regra de *copy-answer-denominator* nas colunas S e A, e um X vermelho aparece na coluna I. Se você clicar em qualquer um desses, verá que o modelo previu a entrada 3, mas inserimos 4, uma incompatibilidade clara.
 
 Substitua o denominador incorreto na interface com o valor correto, 3. Três verificações verdes aparecem ao lado da regra copy-answer-denominator; o modelo corresponde à entrada do aluno.
 
 Também podemos ver como as dicas são definidas para um problema. Clique no *Hint Button* para ver uma dica. Neste ponto do tutor, se clicarmos no nome da regra na Árvore de Conflitos, vemos que a dica é definida no RHS da regra. (ele ainda faz referência a algumas variáveis).
 
-Quando você terminar de explorar as ferramentas com esse problema, poderá fechar a interface e o grafo. Clique em "Não" no prompt para salvar o grafo.
+Quando você terminar de explorar as ferramentas para esse problema, poderá fechar a interface e o grafo. Clique em "No" no prompt para salvar o grafo.
 
-> Dica: Você notará que os links são adicionados ao grafo quando você insere a entrada na interface do aluno que corresponde a uma regra. Um grafo para um problema de modelo cognitivo não requer links, mas os links no grafo podem ser úteis quando você está testando um modelo cognitivo.
+> Dica: Você notará que os links são adicionados ao grafo quando você inserir uma a entrada na interface do aluno que corresponde a uma regra. Um grafo para um modelo cognitivo não requer links, mas eles podem ser úteis quando você está testando um problema.
 
 ## Crie um novo problema
 
@@ -158,7 +158,7 @@ Agora estamos prontos para criar um novo problema de adição de frações. Vamo
 1. No Windows Explorer ou no Finder, duplique o arquivo **1-4plus3-16.wme** e salve-o no mesmo diretório (`\ FractionAddition \ CognitiveModel`).
 2. Dê ao arquivo duplicado o nome de **1-4plus3-8.wme**.
 3. Abra o novo arquivo no Eclipse.
-4. Modifique a **?var11** com nome de secDenGiven, para ter um valor de 8:
+4. Modifique a **?var11** para secDenGiven e valor 8:
 
 ```
 ; MAIN::textArea
@@ -174,29 +174,29 @@ Agora podemos criar um novo problema no CTAT:
 
 1. Clique em **File > New > New Graph**.
 2. Com a nova janela Graph selecionada, abra a interface do aluno novamente selecionando **File > Launch HTML Interface...** (Se você ainda tem a interface aberta para o problema 1/3 + 2/3, você pode fechá-la.)
-3. Na interface do aluno, insira as frações 1/4 e 3/8 como frações dadas.
-   > Certifique-se de separar o último campo, ou ele não será gravado como parte do estado inicial!
+3. Na interface do aluno, insira as frações 1/4 e 3/8 como *given fractions*.
+   > Certifique-se de sair do último campo após inserir as informações, ou ele não será gravado como parte do estado inicial!
 4. No CTAT, clique em **Graph > Create Start State**.
 5. Digite o nome **1-4plus3-8**.
 6. Clique em **File > Save Graph As** e nomeie o grafo como **1-4plus3-8**.
 
-Agora você deve ter um problema de trabalho para 1/4 + 3/8. Você pode testar o modelo no modo **Test Tutor** para verificar se funciona.
+Agora você deve ter um problema funcionando para 1/4 + 3/8. Você pode testar o modelo no modo **Test Tutor** para verificar o funcionamento.
 
 ## Escrevendo uma regra de produção para uma nova estratégia
 
 Agora vamos descobrir uma fraqueza do modelo atual e criar uma nova regra de produção para resolvê-la.
 
 1. Converta a primeira fração, 1/4, digitando 2 para o numerador e 8 para o denominador
-2. Pule para a fração de resposta e digite 5, o numerador correto, como mostrado na **Figura 4**. O modelo considera essa entrada incorreta.
+2. Pule para a fração de resposta e digite 5 (o numerador correto) como mostrado na **Figura 4**. O modelo considera essa entrada incorreta.
 
 ![Figura 4: O modelo atual requer que todas as frações sejam convertidas, mesmo que já se tenha o LCD como seu denominador.]( https://camo.githubusercontent.com/b56f485514fc1915558c53b9e06abc1454e08cf7/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f312d342b332d385f6572726f722e706e67)
 
-O que está acontecendo aqui? O modelo atual não tem entendimento de frações onde um denominador é um múltiplo do outro. Em vez disso, ele entende 1/4 e 3/8 como duas frações que precisam ser convertidas!
+O que aconteceu? O modelo atual não tem entendimento de frações onde um denominador é múltiplo do outro. Em vez disso, ele entende 1/4 e 3/8 como duas frações que precisam ser convertidas!
 Vamos agora criar uma nova regra chamada um **one-denominator-mutiple-of-other** (um denominador múltiplo do outro).
 
 ### Escreva a regra
 
-O primeiro passo na criação da regra um **one-denominator-mutiple-of-other** é começar com uma regra semelhante e que já existe como um modelo. A regra mais semelhante em productionRules.pr é **determine-lcd**. No Eclipse, copie essa regra inteira para o espaço abaixo dela. Em seguida, modifique o nome da regra para ser nossa nova regra **one-denominator-mutiple-of-other**. Faça isso no comentário na parte superior da regra e na linha que começa com **(defrule**.
+O primeiro passo na criação da regra **one-denominator-mutiple-of-other** é começar com uma semelhante e que já existe como um modelo. A regra mais semelhante em productionRules.pr é **determine-lcd**. No Eclipse, copie essa regra inteira para o espaço abaixo dela. Em seguida, modifique o nome da regra para ser nossa nova regra **one-denominator-mutiple-of-other**. Faça isso no comentário na parte superior da regra e na linha que começa com **(defrule**.
 
 ### Pseudo-código / versão em inglês
 
@@ -218,15 +218,15 @@ Em seguida, modificamos a versão em inglês para corresponder à funcionalidade
 As principais diferenças são:
 
 * frações são agora variáveis;
-* A saliência da regra é um pouco maior para compensar a regra excessivamente geral *determine-lcd*;
+* A abrangência da regra é um pouco maior para compensar a regra excessivamente geral *determine-lcd*;
 * testamos que os denominadores não são iguais entre si;
-* testamos que um dos denominadores se divide uniformemente no outro sem nenhum resto usando a operação mod;
+* usando a operação mod, testamos que um dos denominadores se divide uniformemente no outro sem nenhum resto;
 * apenas uma fração deve ser convertida; e
 * as duas frações a serem adicionadas são a fração com o denominador maior e a nova fração convertida
 
-### Versão do código Jess
+### Versão do código em Jess
 
-Agora você vai escrever o novo código Jess para a regra copiando e colando.
+Agora você vai escrever o novo código em Jess para a regra copiando e colando.
 
 ```
 (defrule one-denominator-multiple-of-other
@@ -258,7 +258,7 @@ Agora você vai escrever o novo código Jess para a regra copiando e colando.
 
 Salve sua nova regra selecionando **File > Save** no Eclipse.
 
-Recarregue o arquivo de regras de produção modificado clicando no CTAT em **Graph > Jump to Start State**. O CTAT avalia a validade do arquivo sempre que você entrar novamente no estado inicial do grafo.
+No CTAT, recarregue o arquivo de regras de produção modificado clicando em **Graph > Jump to Start State**. O CTAT avalia a validade do arquivo sempre que você entrar novamente no estado inicial do grafo.
 
 Com a Árvore de Conflitos e a interface do aluno visíveis, você está pronto para testar sua regra. Como antes, insira 2 como o numerador da fração convertida. A entrada deve ficar verde, mas mais importante, a Árvore de Conflito deve mostrar que a regra **one-denominator-mutiple-of-other** que você acabou de adicionar foi ativada.
 
@@ -266,13 +266,13 @@ Continue resolvendo o problema, pausando para examinar a Árvore de Conflito ap�
 
 ## Why Not
 
-Muitas vezes, ao testar suas regras de produção, uma regra específica que você espera funcionar não dará certo. Neste caso, podemos invocar a janela "Why not" (Por quê não?) para nos dar mais informações. Na seção anterior, tínhamos um modelo funcional em que todas as regras que esperávamos funcionar eram bem sucedidas. Vamos expandir o modelo com um erro lógico.
+Muitas vezes, ao testar suas regras de produção, uma regra específica que você espera funcionar não terá êxito. Neste caso, podemos invocar a janela "Why not" (Por quê não?) para nos dar mais informações. Na seção anterior, tínhamos um modelo funcional em que todas as regras que esperávamos funcionar eram bem sucedidas. Vamos expandir o modelo com um erro lógico.
 
-No Eclipse, substitua o operador de módulo **mod** com **/**, o operador para divisão, na regra **one-denominator-mutiple-of-other**. Salve seu arquivo de regras de produção e retorne ao estado inicial.
+No Eclipse, substitua o operador de módulo **mod** por **/** (o operador para divisão) na regra **one-denominator-mutiple-of-other**. Salve seu arquivo de regras de produção e retorne ao estado inicial.
 
-Em seguida, teste o modelo com falha inserindo 2/8 para a primeira fração convertida e 5 como o numerador da fração de resposta. Você notará que a entrada fica vermelha e a regra **one-denominator-mutiple-of-other** não funciona. Mas por que não?
+Em seguida, teste o modelo com falha inserindo 2/8 para a primeira fração convertida e 5 como o numerador da fração de resposta. Você irá notar que a entrada ficou vermelha e a regra **one-denominator-mutiple-of-other** não funciona. Mas por que não?
 
-Para iniciar a janela **Why Not?**, primeiro clique no texto **Chain** no topo da Árvore de Conflitos para nos mostrar uma lista de todas as regras de produção no modelo. Nós então selecionamos um denominator-multiple-of-other desta lista (veja a **Figura 5**).
+Para iniciar a janela **Why Not?**, primeiro clique em **Chain** no topo da Árvore do Conflitos para nos mostrar uma lista de todas as regras de produção no modelo. Nós então selecionamos **one-denominator-multiple-of-other** desta lista (veja a **Figura 5**).
 
 ![Figura 5. Perguntando Why not? da Árvore do Conflito]( https://camo.githubusercontent.com/fa5453abeaab39e644f10285383109c5700483cc/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d636f6e666c6963742d7768796e6f742e706e67)
 
@@ -284,9 +284,9 @@ In line 9: (= 0 (/ ?d1 ?d2)) did not return TRUE.
 
 Isso significa que o teste nesta linha retornou falso, portanto, a regra não pôde ser ativada completamente. Isso faz sentido, pois um denominador dividido pelo outro denominador igual produziria 1, não 0. Podemos ver que nessa operação, o valor de retorno foi FALSO; Passar o mouse sobre a parte destacada da regra na metade superior da janela nos mostra isso. Esta informação também é exibida na última linha da janela *Why Not?*.
  
-Figura 6. Why not? one-denominator-mutiple-of-other (um denominador múltiplo de outro)
+![Figura 6. Why not? one-denominator-mutiple-of-other (um denominador múltiplo de outro)](https://camo.githubusercontent.com/183ceef3f5c707024bb34154c8b2da25a9f82216/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d7768796e6f742d64657465726d696e655f72662e706e67)
 
-Altere suas regras de produção de volta para usar o operador **mod**. Teste se suas regras de produção funcionam novamente retornando ao estado inicial e avaliando o tutor no modo **Test Tutor**.
+Restaure suas regras de produção iniciais para usar o operador **mod**. Teste se funcionam novamente retornando ao estado inicial e avaliando o tutor no modo **Test Tutor**.
 
 ## Conclusão
 
