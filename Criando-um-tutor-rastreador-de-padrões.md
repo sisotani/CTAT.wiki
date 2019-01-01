@@ -5,7 +5,7 @@
 1. [Introdução](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#introdu%C3%A7%C3%A3o)
 2. [Execute a interface do aluno e o CTAT](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padrões#execute-a-interface-do-aluno-e-o-ctat)
 3. [Crie um estado inicial](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#crie-um-estado-inicial)
-4. [[Demonstrar soluções](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#demonstrar-solu%C3%A7%C3%B5es)
+4. [Demonstrar soluções](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#demonstrar-solu%C3%A7%C3%B5es)
 5. [Anotar etapas da solução](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#anotar-etapas-da-solu%C3%A7%C3%A3o)
    1. [Etapas Incorretas](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#etapas-incorretas)
    2. [Mensagens de sugestão](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#mensagens-de-sugest%C3%A3o)
