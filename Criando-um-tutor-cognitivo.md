@@ -4,18 +4,18 @@
 
 1. [As ferramentas Jess do CTAT](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#as-ferramentas-jess-do-ctat)
 2. [Examinando a Memória de Trabalho](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#examinando-a-mem%C3%B3ria-de-trabalho)
-3. [Examinando templates, fatos e regra de produção no Eclipse](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#examinando-modelos-fatos-e-regras-de-produ%C3%A7%C3%A3o-no-eclipse)
+3. [Examinando templates, fatos e regra de produção no Eclipse](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#examinando-templates-fatos-e-regras-de-produ%C3%A7%C3%A3o-no-eclipse)
    1. [Tipos de memória de trabalho (templates)](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#tipos-de-mem%C3%B3ria-de-trabalho-templates)
-   2. [Declaração de fatos e atribuições de slots](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#afirma%C3%A7%C3%B5es-de-fatos-atribui%C3%A7%C3%B5es-de-slots)
+   2. [Declaração de fatos e atribuições de slots](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#declara%C3%A7%C3%B5es-de-fatos-e-atribui%C3%A7%C3%B5es-de-slots)
    3. [Regras de produção](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#regras-de-produ%C3%A7%C3%A3o)
 4. [A árvore do conflito](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#a-%C3%A1rvore-do-conflito)
 5. [Crie um novo problema](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#crie-um-novo-problema)
 6. [Escrevendo uma regra de produção para uma nova estratégia](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#escrevendo-uma-regra-de-produ%C3%A7%C3%A3o-para-uma-nova-estrat%C3%A9gia)
    1. [Escreva a regra](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#escreva-a-regra)
    2. [Pseudo-código / versão em inglês](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#pseudo-c%C3%B3digo--vers%C3%A3o-em-ingl%C3%AAs)
-   3. [Versão do código em Jess](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#vers%C3%A3o-do-c%C3%B3digo-jess)
+   3. [Versão do código em Jess](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#vers%C3%A3o-do-c%C3%B3digo-em-jess)
 7. [Avaliar e testar a regra](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#avaliar-e-testar-a-regra)
-8. [Janela *Why not*](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#why-not)
+8. [Janela *Why not*](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#janela-why-not)
 9. [Conclusão](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo#conclus%C3%A3o)
 
 Neste tutorial, você aprenderá a criar e modificar regras de produção para um tutor de adição de frações. Você usará as ferramentas Jess do CTAT juntamente com os materiais de adição de frações fornecidos no software para analisar e modificar seu modelo cognitivo.
@@ -119,7 +119,7 @@ As regras de produção para adição de fração são prefaciadas pelo nome da 
 
 Revisitaremos o arquivo de regras de produção depois de experimentar o tutor de adição de fração.
 
-### A árvore do conflito
+## A árvore do conflito
 
 Quando o aluno executa uma etapa na interface, o algoritmo de rastreamento de padrão procura uma sequência de ativações de regras que produza a mesma ação que o aluno. Esta pesquisa é representada visualmente na Árvore de Conflito.
 
@@ -264,7 +264,7 @@ Com a Árvore de Conflitos e a interface do aluno visíveis, você está pronto 
 
 Continue resolvendo o problema, pausando para examinar a Árvore de Conflito após cada etapa. Certifique-se de ignorar a conversão da segunda fração, pois esse é o caso de teste que produziu um erro no modelo anterior.
 
-## Why Not
+## Janela *Why Not*
 
 Muitas vezes, ao testar suas regras de produção, uma regra específica que você espera funcionar não terá êxito. Neste caso, podemos invocar a janela "Why not" (Por quê não?) para nos dar mais informações. Na seção anterior, tínhamos um modelo funcional em que todas as regras que esperávamos funcionar eram bem sucedidas. Vamos expandir o modelo com um erro lógico.
 
