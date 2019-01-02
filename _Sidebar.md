@@ -10,10 +10,10 @@
   - [Criando um quiz][quiz]
 
 
-[quickstart]: https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido
-[baixar]: https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#baixe-e-instale-o-aplicativo-ctat-behavior-recorder
-[tutorial]: https://github.com/ravilapieri/CTAT/wiki/Tutoriais-do-CTAT
-[interfaceest]: https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-de-estudante-em-HTML
-[rastreador]: https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es
-[cognitivo]: https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo
-[quiz]: https://github.com/ravilapieri/CTAT/wiki/Criando-um-Quiz
+[quickstart]: https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido
+[baixar]: https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#baixe-e-instale-o-aplicativo-ctat-behavior-recorder
+[tutorial]: https://github.com/sisotani/CTAT/wiki/Tutoriais-do-CTAT
+[interfaceest]: https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-estudante-em-HTML
+[rastreador]: https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es
+[cognitivo]: https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-cognitivo
+[quiz]: https://github.com/sisotani/CTAT/wiki/Criando-um-Quiz
