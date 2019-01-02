@@ -37,6 +37,7 @@ Ao contrário dos tutores, não é necessário demonstrar etapas incorretas ou d
 (Leia [Escolha uma política de feedback](https://github.com/CMUCTAT/CTAT/wiki/Creating-a-Quiz#choose-a-feedback-policy).)
 
 ![Figura: Interface de um quiz com política de feedback definida como **Hide All Feedback**.](https://camo.githubusercontent.com/b68ad9248efdbadd3ee96cbbd073299c7458c221/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6672616374696f6e2d6164646974696f6e2d7175697a2d637461742e706e67)
+###### Interface de um quiz com política de feedback definida como **Hide All Feedback**.
 
 ## Escolha uma política de feedback
 
@@ -49,7 +50,8 @@ O CTAT suporta várias políticas de feedback. A política definida por padrão 
   - Os alunos podem inserir informações em qualquer ordem e podem alterar suas respostas quantas vezes quiserem; somente a resposta final é enviada como entrada do aluno quando o botão de conclusão (*Done*) é clicado. 
   - Usando **Hide All Feedback**, pode ser interessante solicitar ao aluno a confirmação de conclusão das respostas antes que elas sejam enviadas. Este prompt pode ser ativado a partir do menu **Graph > Confirm Done**.
 
-![ Figura: Solicite ao aluno que confirme que concluiu o problema.]( https://camo.githubusercontent.com/76796cfed3249dad6c599e02463bab8e8ba20364/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f7175697a2d636f6e6669726d2d646f6e652e706e67)
+![Figura: Solicite ao aluno que confirme a conclusão do problema.]( https://camo.githubusercontent.com/76796cfed3249dad6c599e02463bab8e8ba20364/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f7175697a2d636f6e6669726d2d646f6e652e706e67)
+###### Figura: Solicite ao aluno que confirme a conclusão do problema.
 
 - **Hide feedback but require all steps**: complementando o comportamento para **Hide All Feedback**, esta política também exige que o aluno forneça uma resposta a todas as perguntas antes de enviar. Se o aluno pressionar o botão de conclusão (Done) mas não tiver respondido a todas as perguntas, uma mensagem será exibida na janela de dica informando ao aluno que ele deve inserir um valor para cada pergunta. (Se a interface HTML não incluir uma janela de dica, essa mensagem será exibida em uma janela pop-up.)
 
@@ -61,6 +63,7 @@ O CTAT suporta várias políticas de feedback. A política definida por padrão 
 2. Selecione **Graph > Feedback Policy** na barra de menus do CTAT.
 
 ![Figura: Definindo uma política de feedback.]( https://camo.githubusercontent.com/3d41f9e062abb5a87ac668d83c04a1f80eca43cd/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f637461742d666565646261636b2d706f6c6963792e706e67)
+###### Figura: Definindo uma política de feedback.
 
 ## Converta um tutor em um quiz
 
