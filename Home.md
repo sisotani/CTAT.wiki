@@ -7,7 +7,7 @@ Este material foi traduzido e editado para o Português por pesquisadores da [Un
 
 ## Recursos
 
-- [Guia de Início Rápido](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido) para obter instruções sobre como baixar, instalar e configurar um tutor no CTAT.
+- [Guia de Início Rápido](https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido) para obter instruções sobre como baixar, instalar e configurar um tutor no CTAT.
 - [Perguntas frequentes](https://github.com/CMUCTAT/CTAT/wiki/FAQ).
 - [Grupo de usuários do Google](https://groups.google.com/forum/#!forum/ctat-users) para ajuda e dúvidas com o CTAT.
 
@@ -21,7 +21,7 @@ Este material foi traduzido e editado para o Português por pesquisadores da [Un
 -  Novas ações para os components HTML que permitem adicionar e remover classes CSS através de etapas executadas pelo tutor.
 - Várias correções no Authoring Tools, componentes HTML, e o *exemple tracer* (rastreador de padrões) em JavaScript.
 
-Leia mais nas [notas de lançamento](https://github.com/CMUCTAT/CTAT/wiki/Release-Notes). Faça o download da última versão do CTAT [aqui](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#baixe-e-instale-o-aplicativo-ctat-behavior-recorder).
+Leia mais nas [notas de lançamento](https://github.com/CMUCTAT/CTAT/wiki/Release-Notes). Faça o download da última versão do CTAT [aqui](https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#baixe-e-instale-o-aplicativo-ctat-behavior-recorder).
 
 ### Documentação do CTAT realocada
 
@@ -37,4 +37,4 @@ Leia mais nas [notas de lançamento](https://github.com/CMUCTAT/CTAT/wiki/Releas
 - Suporte melhorado para edição de grafos com a interface em HTML do tutor.
 - Correções nos componentes HTML.
 
-Leia mais nas [notas de lançamento](https://github.com/CMUCTAT/CTAT/wiki/Release-Notes). Faça o download da última versão do CTAT [aqui](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#baixe-e-instale-o-aplicativo-ctat-behavior-recorder).
+Leia mais nas [notas de lançamento](https://github.com/CMUCTAT/CTAT/wiki/Release-Notes). Faça o download da última versão do CTAT [aqui](https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#baixe-e-instale-o-aplicativo-ctat-behavior-recorder).
