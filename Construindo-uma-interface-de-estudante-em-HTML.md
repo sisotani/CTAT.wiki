@@ -15,7 +15,7 @@
 
 Neste tutorial você irá criar uma interface para estudante a fim de resolver problemas de adição de frações. Você utilizará o *CTAT HTML Editor* para construir sua interface.
 
-> Importante: Se você nunca usou o *CTAT HTML Editor*, por favor veja os requisitos e instruções no [Guia de início rápido](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido). Para usar o editor é necessária uma conta do Google Drive ou Dropbox.
+> Importante: Se você nunca usou o *CTAT HTML Editor*, veja os requisitos e instruções no [Guia de início rápido](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido). Para usar o editor é necessária uma conta do Google Drive ou Dropbox.
 
 A interface finalizada é mostrada abaixo. Este é um projeto de interface (de muitos projetos possíveis) para resolver problemas de adição de frações. Sinta-se à vontade para seguir este modelo, expandi-lo ou criar algo completamente diferente.
 
@@ -36,7 +36,7 @@ A área branca vazia no meio do editor é o plano de fundo da sua nova interface
  
 ![O painel *Componentes* do **CTAT HTML Editor**.](https://camo.githubusercontent.com/c0de32d410495a68e9d2c2f189f38abe89165ab2/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d636f6d706f6e656e742d70616e656c2e706e67)
 
-Se você não visualizar a lista de componentes no painel, clique no sinal de mais ("+") para expandi-lo. No painel, existem duas categorias de componentes: **CTAT Composite** e **CTAT Standard**. Esses são os componentes incluídos no CTAT que permitem que a interface HTML se comunique com o *CTAT Behavior Recorder*. Os componentes da última categoria, HTML, não são do CTAT; eles são componentes padrões HTML que não fazem parte dos sistemas tutores, mas às vezes são úteis em interfaces.
+Se você a lista de componentes no painel não estiver visível, clique no sinal de mais ("+") para expandi-lo. Existem duas categorias de componentes: **CTAT Composite** e **CTAT Standard**. Esses são os componentes incluídos no CTAT que permitem que a interface HTML se comunique com o *CTAT Behavior Recorder*. Os componentes da última categoria, HTML, não são do CTAT; eles são componentes padrões HTML que não fazem parte dos sistemas tutores, mas às vezes são úteis em interfaces.
 
 ## Adicionando componentes no CTAT
 
@@ -44,14 +44,14 @@ Para construir uma interface, selecione um componente e solte-o no plano de fund
 
 Para adicionar componentes à interface do seu tutor, você pode:
 
-- Selecionar um componente no painel *Components*, mover o mouse para a área de plano de fundo e soltar o componente; ou
+- Selecionar um componente no painel *Components*, mover o mouse para a área de plano de fundo e soltá-lo; ou
 - Selecionar um componente no menu **Insert > CTAT Components**.
 
 ### Redimensione a interface
 
 Você pode alterar as dimensões do seu tutor para o valor que quiser. (Nossa experiência sugere que uma boa regra prática é fazer uma interface de tutor com no máximo 920 pixels de largura por 720 pixels de altura.) Para alterar as dimensões do tutor, clique no plano de fundo para selecioná-lo; você deve ver *Background* na parte superior à direita do painel *Properties*. Em seguida, use o mouse para redimensionar o plano de fundo ou role até a parte inferior do painel de propriedades para alterar os valores de largura e altura na caixa **Position / Size**.
 
-Por padrão, o editor posiciona e dimensiona os componentes usando uma grade de 20 x 20 pixels. Você pode desativar a opção **Snap to Grid** (encaixar na grade) clicando no ícone da grade na barra de ferramentas ou selecionando **Disable Snap to Grid** do menu *Edit*.
+Por padrão, o editor posiciona e dimensiona os componentes usando uma grade de 20 x 20 pixels. Você pode desativar a opção **Snap to Grid** (encaixar na grade) clicando no ícone da grade na barra de ferramentas ou selecionando **Disable Snap to Grid** no menu *Edit*.
  
 ![Ícone **Snap to Grid** na barra de ferramentas.](https://camo.githubusercontent.com/cfb2055af5f8e29d0dc2e3b68700e9c56f68ff6b/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469746f722d746f6f6c6261722d736e61702d69636f6e2e706e67)
 
@@ -88,7 +88,7 @@ Após adicionar os componentes de entrada de texto e posicioná-los no plano, su
  
 ![A interface de estudante após adicionar componentes de entrada de texto ao plano.](https://camo.githubusercontent.com/940af7da367f445020b28460d4be6eb3761c05d4/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f7061727469616c2d6672616374696f6e2d6164646974696f6e2e706e67)
 
-A seguir, vamos adicionar textos de instruções, linhas, e os botões de dica e conclusão.
+A seguir, vamos adicionar textos de instruções, linhas, e os botões de dica e de conclusão.
 
 ### Adicionando texto e linhas de instrução
 
@@ -97,7 +97,7 @@ Adicione texto à interface do estudante usando o componente **Text Field** do C
 #### Para adicionar texto usando o Text Field:
 
 1. Clique no item *Text Field* no painel *Components* e solte-o no plano de fundo.
-2. Clique duas vezes no *Text Field* criado e digite o texto desejado.
+2. Clique duas vezes no *Text Field* recém-criado e digite o texto desejado.
 3. Defina os parâmetros do componente no painel *Properties*, como o alinhamento do texto, font-face e o tamanho da fonte.
 
 Você pode adicionar textos como *Given Fractions* (frações dadas), *Converted Fractions* (frações convertidas) e *Simplified Answer* (resposta simplificada), assim como os símbolos + e =. Você também pode querer dar um título ao seu tutor e fornecer algumas instruções breves para o aluno. Assim como os componentes de entrada de texto, você pode definir propriedades para um campo de texto e em seguida copiar/colar para criar os outros.
@@ -116,7 +116,7 @@ Da mesma forma, você pode adicionar linhas para dividir frações usando o comp
 
 ### Adicione um botão de conclusão, um botão de dica e uma janela de dica
 
-Agora que você incluiu os componentes específicos de uma interface que realiza adição de frações, é necessário adicionar componentes que permitam que o aluno indique quando terminou o problema, que solicite dicas quando precisar de ajuda e que receba o feedback do tutor quando cometer erros. O editor fornece um componente do tipo *Composite* (composto) chamado **Hint Widget**, que inclui uma *Hint Window* (janela de dica), um *Hint Button* (botão de dica) e um *Done Button* (botão de conclusão).
+Agora que você incluiu os componentes específicos de uma interface que realiza adição de frações, é necessário adicionar componentes que permitam que o aluno indique quando terminou o problema, que solicite dicas quando precisar de ajuda e que receba o feedback do tutor quando cometer erros. O editor fornece um componente do tipo *Composite* (componente composto) chamado **Hint Widget**, que inclui uma *Hint Window* (janela de dica), um *Hint Button* (botão de dica) e um *Done Button* (botão de conclusão).
 
 1. No painel *Components*, clique no item **Hint Widget** (na categoria **CTAT Composite**) e solte-o no plano de fundo.
 2. Usando o painel *Properties*, defina os parâmetros do componente conforme desejado, como bordas, tamanho da fonte e font-face. (Obs: o texto da *Hint Window* é sempre alinhado à esquerda.)
@@ -145,7 +145,7 @@ Por exemplo, você pode definir o índice de tabulação dos quatro componentes 
 
 Para visualizar sua interface no editor, o **CTAT for HTML and Flash** precisa estar em execução.
 
-1. Inicie o **CTAT for HTML and Flash** para desktop.
+1. Inicie o **CTAT for HTML and Flash**.
 2. Enquanto o CTAT está sendo executado com uma nova guia *Graph* em branco, clique em **View > Launch** no editor.
 
 A interface do estudante aparecerá na janela *Student Interface* do navegador e um indicador na guia *Graph* do CTAT deverá mudar de preto para verde.
