@@ -2,16 +2,16 @@
 
 ## Índice
 
-1. [Introdução](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#introdu%C3%A7%C3%A3o)
-2. [Execute a interface do estudante e o CTAT](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padrões#execute-a-interface-do-estudante-e-o-ctat)
-3. [Crie um estado inicial](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#crie-um-estado-inicial)
-4. [Demonstrar soluções](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#demonstrar-solu%C3%A7%C3%B5es)
-5. [Anotar etapas da solução](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#anotar-etapas-da-solu%C3%A7%C3%A3o)
-   1. [Etapas Incorretas](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#etapas-incorretas)
-   2. [Mensagens de sugestão](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#mensagens-de-sugest%C3%A3o)
-   3. [Rótulos de skills (habilidades)](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#r%C3%B3tulos-de-skills-habilidades)
-   4. [Salve suas alterações](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#salve-suas-altera%C3%A7%C3%B5es)
-6. [Teste seu tutor](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#teste-seu-tutor)
+1. [Introdução](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#introdu%C3%A7%C3%A3o)
+2. [Execute a interface do estudante e o CTAT](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padrões#execute-a-interface-do-estudante-e-o-ctat)
+3. [Crie um estado inicial](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#crie-um-estado-inicial)
+4. [Demonstrar soluções](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#demonstrar-solu%C3%A7%C3%B5es)
+5. [Anotar etapas da solução](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#anotar-etapas-da-solu%C3%A7%C3%A3o)
+   1. [Etapas Incorretas](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#etapas-incorretas)
+   2. [Mensagens de sugestão](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#mensagens-de-sugest%C3%A3o)
+   3. [Rótulos de skills (habilidades)](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#r%C3%B3tulos-de-skills-habilidades)
+   4. [Salve suas alterações](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#salve-suas-altera%C3%A7%C3%B5es)
+6. [Teste seu tutor](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#teste-seu-tutor)
 
 > Nota: Muitas das informações apresentadas aqui são também demonstradas neste [tutorial animado passo-a-passo](https://gracegsy.github.io/CTAT%20Prototype/tutorial-example-tracing.html).
 
@@ -19,7 +19,7 @@
 
 - CTAT 4.2+
 - Uma interface completa em HTML para adição de frações:
-  - Se você criou sua própria interface de adição de frações seguindo as etapas do tutorial [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML), você pode usá-la. Ou,
+  - Se você criou sua própria interface de adição de frações seguindo as etapas do tutorial [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML), você pode usá-la. Ou,
   - Se você tem o CTAT 4.3 ou posterior instalado, copie o conteúdo da pasta **HTML FractionAddition** do diretório de sua instalação `Cognitive Tutor Authoring Tools\Projects\` para CTAT\MyFractionAddition. Ou,
   - Se você instalou o CTAT 4.2.x, um exemplo de uma interface de adição de frações está disponível para download [aqui](https://github.com/CMUCTAT/CTAT/blob/master/Examples/FractionAddition.html). Clique no botão **Raw**, e em seguida salve a página do navegador em uma pasta de pacote no seu CTAT Workspace (por exemplo, `<ctatworkspace>\MyFractionAddition\HTML\FractionAddition.html`).
 
