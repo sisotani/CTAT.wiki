@@ -2,12 +2,12 @@
 
 ## Índice
 
-1. [Introdução](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#introdu%C3%A7%C3%A3o)
-2. [Crie um pacote](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#crie-um-pacote)
-3. [Adicionando componentes do CTAT](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#adicionando-componentes-no-ctat)
-4. [Visualize seu tutor](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#visualize-seu-tutor)
-5. [Salve a interface do seu tutor](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#salve-a-interface-do-seu-tutor)
-6. [Próximos passos](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#pr%C3%B3ximos-passos)
+1. [Introdução](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#introdu%C3%A7%C3%A3o)
+2. [Crie um pacote](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#crie-um-pacote)
+3. [Adicionando componentes do CTAT](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#adicionando-componentes-no-ctat)
+4. [Visualize seu tutor](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#visualize-seu-tutor)
+5. [Salve a interface do seu tutor](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#salve-a-interface-do-seu-tutor)
+6. [Próximos passos](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML#pr%C3%B3ximos-passos)
 
 ## Introdução
 
@@ -15,7 +15,7 @@
 
 Neste tutorial você irá criar uma interface para estudante a fim de resolver problemas de adição de frações. Você utilizará o *CTAT HTML Editor* para construir sua interface.
 
-> Importante: Se você nunca usou o *CTAT HTML Editor*, veja os requisitos e instruções no [Guia de início rápido](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido). Para usar o editor é necessária uma conta do Google Drive ou Dropbox.
+> Importante: Se você nunca usou o *CTAT HTML Editor*, veja os requisitos e instruções no [Guia de início rápido](https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido). Para usar o editor é necessária uma conta do Google Drive ou Dropbox.
 
 A interface finalizada é mostrada abaixo. Este é um projeto de interface (de muitos projetos possíveis) para resolver problemas de adição de frações. Sinta-se à vontade para seguir este modelo, expandi-lo ou criar algo completamente diferente.
 
@@ -182,5 +182,5 @@ Construir uma interface é o primeiro passo para desenvolver um tutor. A próxim
 
 Saiba mais:
 
-- [Criando um tutor rastreador de padrões para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es) 
-- [Construindo um tutor cognitivo para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo)
+- [Criando um tutor rastreador de padrões para adição de frações](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es) 
+- [Construindo um tutor cognitivo para adição de frações](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-cognitivo)
