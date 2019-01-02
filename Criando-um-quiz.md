@@ -11,7 +11,7 @@ Para criar um quiz do início, é preciso produzir uma nova interface em HTML e 
 - As interfaces não requerem um *Hint Button* (botão que fornece dicas) ou uma *Hint Window* (janela de texto que fornece o feedback ao aluno).
 - Os grafos de comportamento só precisam de conexões para as etapas corretas.
 
-Se você nunca criou uma interface em HTML no CTAT, poderá usar o **CTAT HTML Editor** para construir sua interface (ou você pode criar seu arquivo .html manualmente usando os componentes HTML do CTAT). As instruções para usar o editor de HTML podem ser encontradas [aqui](https://github.com/CMUCTAT/CTAT/wiki/CTAT-HTML-Editor). Se você nunca criou um grafo de comportamento antes, leia primeiro o artigo [Criando um tutor rastreador de padrões](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es).
+Se você nunca criou uma interface em HTML no CTAT, poderá usar o **CTAT HTML Editor** para construir sua interface (ou você pode criar seu arquivo .html manualmente usando os componentes HTML do CTAT). As instruções para usar o editor de HTML podem ser encontradas [aqui](https://github.com/CMUCTAT/CTAT/wiki/CTAT-HTML-Editor). Se você nunca criou um grafo de comportamento antes, leia primeiro o artigo [Criando um tutor rastreador de padrões](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es).
 
 ## Crie uma nova interface em HTML
 
