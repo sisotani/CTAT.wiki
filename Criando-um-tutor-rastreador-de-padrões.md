@@ -21,7 +21,7 @@
 - Uma interface completa em HTML para adição de frações:
   - Se você criou sua própria interface de adição de frações seguindo as etapas do tutorial [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML), você pode usá-la. Ou,
   - Se você tem o CTAT 4.3 ou posterior instalado, copie o conteúdo da pasta **HTML FractionAddition** do diretório de sua instalação `Cognitive Tutor Authoring Tools\Projects\` para CTAT\MyFractionAddition. Ou,
-  - Se você instalou o CTAT 4.2.x, um exemplo de uma interface de adição de frações está disponível para download [aqui](https://github.com/CMUCTAT/CTAT/blob/master/Examples/FractionAddition.html). Clique no botão **Raw**, e em seguida salve a página do navegador em uma pasta de pacote no seu CTAT Workspace (por exemplo, `<ctatworkspace> \ MyFractionAddition \ HTML \ FractionAddition.html`).
+  - Se você instalou o CTAT 4.2.x, um exemplo de uma interface de adição de frações está disponível para download [aqui](https://github.com/CMUCTAT/CTAT/blob/master/Examples/FractionAddition.html). Clique no botão **Raw**, e em seguida salve a página do navegador em uma pasta de pacote no seu CTAT Workspace (por exemplo, `<ctatworkspace>\MyFractionAddition\HTML\FractionAddition.html`).
 
 ## Introdução
 
@@ -42,7 +42,8 @@ A primeira etapa na criação de um tutor rastreador de padrões é iniciar a in
 3. Posicione a CTAT e a interface em HTML de adição de frações para que ambas as janelas fiquem visíveis.
   >  Você deve abrir a interface do estudante em HTML usando a opção do menu de ferramentas **Launch HTML Interface**. Isso permitirá que a interface do estudante em HTML se comunique com o CTAT.
 
-![ Figura: Posicionando lado a lado a interface de estudante em HTML para adição de frações e o 'CTAT for HTML and Flash'.](https://camo.githubusercontent.com/2cd11ce612ecb52639738bf33adfeb60b6159a88/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f6672616374696f6e5f6164646974696f6e5f617574686f72696e675f68746d6c2e706e67)
+![Figura: Posicionando lado a lado a interface de estudante em HTML para adição de frações e o 'CTAT for HTML and Flash'.](https://camo.githubusercontent.com/2cd11ce612ecb52639738bf33adfeb60b6159a88/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f6672616374696f6e5f6164646974696f6e5f617574686f72696e675f68746d6c2e706e67)
+###### Figura: Posicionando lado a lado a interface de estudante em HTML para adição de frações e o 'CTAT for HTML and Flash'.
 
 ## Crie um estado inicial
 
@@ -52,6 +53,7 @@ Para tornar este estado o *start state* para o problema em questão, selecione *
 
 ![Inicie o nó de estado inicial na janela Graph.
 .]( https://camo.githubusercontent.com/32f217087fd5d3f53fbc150021ee77febc4be5b6/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f73746172742d73746174652e706e67)
+###### Figura: Inicie o nó de estado inicial na janela *Graph*.
 
 > Nota: Quando você cria um nó de estado inicial todos os valores inseridos na interface são salvos no grafo. O nó *start state* representa o estado da interface no momento em que o nó foi criado (nesse caso, o estado inicial do problema para resolver 1/4 + 1/6).
 
@@ -61,15 +63,18 @@ Depois de criar um estado inicial, apresente as respostas corretas e as resposta
 
 O **Author Mode** no CTAT mudará para **Demonstrate** após a criação do estado inicial (veja abaixo).
 
-![ Figura: 'Author Mode' configurado para 'Demonstrate'.]( https://camo.githubusercontent.com/298d3d1c74128181d7d3261d246756987023092a/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f637461742d617574686f725f6d6f64652d64656d6f6e7374726174652e706e67)
+![Figura: Author Mode configurado para Demonstrate.]( https://camo.githubusercontent.com/298d3d1c74128181d7d3261d246756987023092a/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f637461742d617574686f725f6d6f64652d64656d6f6e7374726174652e706e67)
+###### Figura: 'Author Mode' configurado para 'Demonstrate'.
 
 Agora você pode demonstrar uma solução correta para o problema. O 'Behavior Recorder' registra cada etapa demonstrada em seu grafo como um "link" (a linha que conecta dois nós). Nele, as ações são representadas por links e os estados são representados por nós.
 
-![Figura: Um caminho de solução demonstrado.]( https://camo.githubusercontent.com/823c98cccf86eccaf8b62d73b95351b19dd3b679/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6f6e652d706174682e706e67)
+![Figura: Demonstração de um caminho de solução.]( https://camo.githubusercontent.com/823c98cccf86eccaf8b62d73b95351b19dd3b679/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6f6e652d706174682e706e67)
+###### Figura: Demonstração de um caminho de solução.
 
 Você pode demonstrar um caminho de solução alternativo (que é correto, mas não é o preferencial) clicando no nó do estado inicial no grafo de comportamento e demonstrando as etapas da solução para esse caminho. Para 1/4 + 1/6, você pode demonstrar uma solução onde o aluno multiplica os denominadores para obter um denominador comum igual a 24. Esta solução é válida, mas não preferencial, já que '24' não é o menor denominador comum. Caminhos preferenciais no grafo mostram linhas grossas de arestas, enquanto caminhos não preferenciais mostram uma linha fina.
 
 ![Figura: Demonstração de um caminho de solução alternativo.]( https://camo.githubusercontent.com/0e18585a905aaa459e6e467b1f64a661f00c68e4/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f74776f2d70617468732e706e67)
+###### Figura: Demonstração de um caminho de solução alternativo.
 
 Se você esquecer de incluir uma etapa da solução, clique no nó que precede essa etapa (você verá a atualização da interface do estudante para refletir o estado desse nó) e em seguida demonstre sua etapa.
 
@@ -78,6 +83,7 @@ Se você esquecer de incluir uma etapa da solução, clique no nó que precede e
 Para demonstrar uma ação de conclusão, clique no último estado de um caminho de solução no gráfico para torná-lo o estado atual. Em seguida, clique no botão **Done** na interface do estudante.
 
 ![Figura: Etapa de conclusão no final de um caminho da solução.]( https://camo.githubusercontent.com/6e67cc61ea64ddb34f1c7bb21d8ff0f873f1bfdc/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f64656d6f6e7374726174652d646f6e652d737465702e706e67)
+###### Figura: Etapa de conclusão no final de um caminho da solução.
 
 ## Anotar etapas da solução
 
@@ -92,14 +98,17 @@ Primeiro, clique no estado inicial no grafo; isso irá redefinir a interface par
 Por padrão, o *behavior recorder* assume que qualquer etapa de solução demonstrada representa uma etapa correta. Ao demonstrar ações incorretas, você precisa marcá-las explicitamente como comportamento incorreto. Assim, clique com o botão direito no rótulo no link que foi criado para a entrada "10" e selecione **Change Action Type > Incorrect Action (Bug)**.
 
 ![Figura: Configurando uma ação incorreta.]( https://camo.githubusercontent.com/6eca6e9c061b356cdbb258be134f6c1f16d248d4/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f696e636f72726563742d616374696f6e2e706e67)
+###### Figura: Configurando uma ação incorreta.
 
 No prompt para editar a mensagem de erro, insira uma mensagem relacionada à incorreção, que será vista pelo aluno quando executar essa ação.
 
 ![Figura: Configurando uma mensagem para uma ação incorreta.]( https://camo.githubusercontent.com/cef13c9479b884113fb1e99b3a30fc3f78774edf/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469742d6275672d6d6573736167652e706e67)
+###### Figura: Configurando uma mensagem para uma ação incorreta.
 
 A etiqueta no link muda de verde para vermelho para indicar que é uma etapa incorreta. Observe que quando um aluno executa uma ação incorreta, não avançará além do link incorreto; o estado pai (neste caso, o estado "1-4 + 1-6") permanece como o estado atual, permitindo que o aluno insira a entrada correta.
 
 ![Figura: Link incorreto.]( https://camo.githubusercontent.com/b0ad87d4415935932751a9158a02ec2ddc94096a/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f696e636f72726563742d6c696e6b2d6c6162656c2e706e67)
+###### Figura: Link incorreto.
 
 Você pode repetir este processo para qualquer ação incorreta.
 
@@ -110,6 +119,7 @@ Você pode anexar dicas aos links que representam ações corretas. Essas dicas 
 Para definir uma mensagem de sugestão, clique em uma etiqueta verde de ação exibida em uma aresta. No menu de contexto, selecione **Edit Hint and Success Messages**. Aqui você pode definir dicas que serão mostradas ao aluno quando clicar no Hint Button (botão de dica).
 
 ![Figura: Editando dicas para um link.]( https://camo.githubusercontent.com/a61dae12de09cc2a8af6445faf49fdcc04770779/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f62722d656469745f68696e74732e706e67)
+###### Figura: Editando dicas para um link.
 
 > Nota: Você não pode "demonstrar" uma dica clicando no Hint Button.
 
@@ -122,10 +132,12 @@ Para visualizar e editar habilidades, você precisa ativar a exibição do nome 
 Para editar um nome de habilidade para uma etapa, clique com o botão direito do mouse no rótulo do nome da habilidade para esse link e selecione **Edit Skill Name**. Uma caixa de diálogo intitulada "Edit skill name 'unnamed'" será exibida.
 
 ![Figura: O menu de contexto da habilidade.]( https://camo.githubusercontent.com/6f2710a390d4739272c46378d5df62318789fd61/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f736b696c6c2d6c6162656c2d706f7075702d6d656e752e706e67)
+###### Figura: O menu de contexto da *skill*.
 
 Na janela **Edit Skill Name**, digite um nome para sua habilidade e para o conjunto de habilidades. O campo "Skill set" refere-se à categoria da habilidade, como "adição de frações". Se sua interface inclui uma CTAT Skill Window, você também pode inserir um rótulo que será exibido para o aluno; caso contrário, o nome da habilidade será exibido.
 
 ![Figura: Definindo um nome de habilidade, nome do conjunto e rótulo para a janela de habilidades.]( https://camo.githubusercontent.com/fbe899da68ce0ba090dfce14566b20e1a3a21369/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469742d736b696c6c2d6e616d652d6469616c6f672e706e67)
+###### Figura: Definindo um nome de habilidade, nome do conjunto e rótulo para a janela de habilidades
 
 As caixas de diálogo de nomes de habilidades subsequentes permitirão que você escolha em uma lista de habilidades existentes que você definiu.
 
@@ -138,6 +150,7 @@ Selecione **File > Save Graph** (ou use o atalho de teclado Ctrl-S ou Cmd -S) pa
 Agora você pode testar o tutor que criou. Defina o "Author Mode" do CTAT para **Test Tutor**.
 
 ![Figura: Configurando o Author Mode para testar o tutor.]( https://camo.githubusercontent.com/c8982432c37da27494f76c4277c06081bdd0ad2b/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f637461742d617574686f722d6d6f64652d746573742e706e67)
+###### Figura: Configurando o *Author Mode* para testar o tutor.
 
 Para testar seu tutor desde o início, clique no estado inicial do grafo de comportamento; então, interaja com a interface do estudante.
 
