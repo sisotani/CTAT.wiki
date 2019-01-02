@@ -20,6 +20,7 @@ Neste tutorial você irá criar uma interface para estudante a fim de resolver p
 A interface finalizada é mostrada abaixo. Este é um projeto de interface (de muitos projetos possíveis) para resolver problemas de adição de frações. Sinta-se à vontade para seguir este modelo, expandi-lo ou criar algo completamente diferente.
 
 ![A interface de adição de frações finalizada.](https://camo.githubusercontent.com/3eae1053ec7a9411d920b6e33c0b452a050f437d/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d75695f6275696c642d66696e69736865642e706e67)
+##### A interface de adição de frações finalizada.
 
 ## Crie um pacote
 
@@ -34,7 +35,8 @@ Uma pasta do pacote chamada *MyFractionAddition* é criada na pasta **CTAT** do 
 
 A área branca vazia no meio do editor é o plano de fundo da sua nova interface. Agora você está pronto para adicionar componentes do CTAT à sua interface. Todos os componentes do CTAT estão disponíveis no painel *Components* no canto superior esquerdo da janela do editor.
  
-![O painel *Componentes* do **CTAT HTML Editor**.](https://camo.githubusercontent.com/c0de32d410495a68e9d2c2f189f38abe89165ab2/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d636f6d706f6e656e742d70616e656c2e706e67)
+![O painel Components do CTAT HTML Editor.](https://camo.githubusercontent.com/c0de32d410495a68e9d2c2f189f38abe89165ab2/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d636f6d706f6e656e742d70616e656c2e706e67)
+##### O painel *Components* do CTAT HTML Editor.
 
 Se você a lista de componentes no painel não estiver visível, clique no sinal de mais ("+") para expandi-lo. Existem duas categorias de componentes: **CTAT Composite** e **CTAT Standard**. Esses são os componentes incluídos no CTAT que permitem que a interface HTML se comunique com o *CTAT Behavior Recorder*. Os componentes da última categoria, HTML, não são do CTAT; eles são componentes padrões HTML que não fazem parte dos sistemas tutores, mas às vezes são úteis em interfaces.
 
@@ -53,7 +55,8 @@ Você pode alterar as dimensões do seu tutor para o valor que quiser. (Nossa ex
 
 Por padrão, o editor posiciona e dimensiona os componentes usando uma grade de 20 x 20 pixels. Você pode desativar a opção **Snap to Grid** (encaixar na grade) clicando no ícone da grade na barra de ferramentas ou selecionando **Disable Snap to Grid** no menu *Edit*.
  
-![Ícone **Snap to Grid** na barra de ferramentas.](https://camo.githubusercontent.com/cfb2055af5f8e29d0dc2e3b68700e9c56f68ff6b/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469746f722d746f6f6c6261722d736e61702d69636f6e2e706e67)
+![Ícone Snap to Grid na barra de ferramentas.](https://camo.githubusercontent.com/cfb2055af5f8e29d0dc2e3b68700e9c56f68ff6b/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469746f722d746f6f6c6261722d736e61702d69636f6e2e706e67)
+##### Ícone *Snap to Grid* na barra de ferramentas.
 
 ### Adicione os componentes de entrada de texto no CTAT
 
@@ -68,6 +71,7 @@ Para adicionar um componente de entrada de texto:
 4. **Digite um nome de identificação descritivo e exclusivo para o componente (veja abaixo)**.
  
 ![Adicionando e configurando um componente de entrada de texto.](https://camo.githubusercontent.com/e6be60e0a744dd270813d45751bd26157da8f6da/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d6164642d746578742d696e7075742e706e67)
+##### Adicionando e configurando um componente de entrada de texto.
 
 > Importante: Certifique-se de inserir um valor de identificação (ID) exclusivo para cada componente em sua interface. O ID do componente é seu identificador no processo de tutoria. Se houver um ID duplicado, seu tutor não saberá com qual componente o aluno está interagindo e não funcionará corretamente.
 
@@ -87,6 +91,7 @@ Segunda fração de resposta | ansNumFinal1 | ansDenFinal1
 Após adicionar os componentes de entrada de texto e posicioná-los no plano, sua interface ficará parecida com a mostrada abaixo.
  
 ![A interface de estudante após adicionar componentes de entrada de texto ao plano.](https://camo.githubusercontent.com/940af7da367f445020b28460d4be6eb3761c05d4/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f7061727469616c2d6672616374696f6e2d6164646974696f6e2e706e67)
+##### A interface de estudante após adicionar componentes de entrada de texto ao plano.
 
 A seguir, vamos adicionar textos de instruções, linhas, e os botões de dica e de conclusão.
 
@@ -112,7 +117,8 @@ Da mesma forma, você pode adicionar linhas para dividir frações usando o comp
 4. Arraste a linha para posicioná-la entre duas das caixas que representam uma fração.
 5. Com a linha selecionada, clique no item **Send to back** da barra de ferramenta (seta para baixo) para garantir que a linha não esteja no topo das caixas de texto com as quais os alunos precisarão interagir.
  
-![A interface depois de adicionar texto e linhas.](https://camo.githubusercontent.com/d073c9f4690ce7ddc573ca47e19c781092eb3fa6/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d75695f6275696c642d7061727469616c2e706e67)
+![A interface após adicionar texto e linhas.](https://camo.githubusercontent.com/d073c9f4690ce7ddc573ca47e19c781092eb3fa6/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d75695f6275696c642d7061727469616c2e706e67)
+##### A interface após adicionar texto e linhas.
 
 ### Adicione um botão de conclusão, um botão de dica e uma janela de dica
 
@@ -124,6 +130,7 @@ Agora que você incluiu os componentes específicos de uma interface que realiza
 > Nota: Uma interface de tutor pode ter apenas uma *Hint Window*, um *Hint Button* e um *Done Button*. Por padrão, o *Hint Button* recebe a identificação "hint" e o *Done Button* recebe o ID "done". Quando você define um ID para o *Widget Hint*, ele é atribuído à *Hint Window*.
  
 ![A interface após adicionar um Hint Widget.](https://camo.githubusercontent.com/84bdd7c1084284f80da8f1426122b1daa2c46745/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d75695f6275696c642d7061727469616c2d68696e742d7769646765742e706e67)
+##### A interface após adicionar um *Hint Widget*.
 
 > Dica: O CTAT fornece componentes individuais para *Hint Window*, *Hint Button* e *Done Button* sob a categoria **CTAT Standard**. Você pode usá-los ao invés do *Widget Hint* se preferir um layout diferente.
 
@@ -136,6 +143,7 @@ Ordem de tabulação é a sequência em que o "foco" é dado a cada componente d
 Defina a ordem de tabulação para cada componente com o qual o aluno irá interagir para completar o problema. Para o tutor de adição de frações, isso inclui todos os componentes *Text Input* e o *Done Button* (botão de conclusão). Você não precisa definir uma ordem de tabulação para os componentes *Text Field*, pois eles são usados apenas para exibir texto.
 
 ![Definindo uma ordem de tabulação.](https://camo.githubusercontent.com/dd107e21304f1e3583ff6ebde0aee1cf02874783/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f7461622d6f726465722d70726f70657274792e706e67)
+##### Definindo uma ordem de tabulação.
 
 Por exemplo, você pode definir o índice de tabulação dos quatro componentes *Text Input* em *Given Fractions* de "1" a "4". Em seguida, se quiser que o aluno insira primeiro os denominadores menos comuns, você pode definir o índice de tabulação dos dois componentes *Text Input* do denominador em *Converted Fractions* como "5" e "6", e assim por diante.
 
@@ -153,6 +161,7 @@ A interface do estudante aparecerá na janela *Student Interface* do navegador e
 A imagem abaixo mostra a interface do tutor quando é iniciada pelo editor.
  
 ![Visualizando a interface do estudante.](https://camo.githubusercontent.com/b5568ac4df7562a2f9d60daa5e0fbb886247b8ff/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f68746d6c2d75695f6275696c642d707265766965772e706e67)
+##### Visualizando a interface do estudante.
 
 ## Salve a interface do seu tutor
 
@@ -162,7 +171,8 @@ A imagem abaixo mostra a interface do tutor quando é iniciada pelo editor.
    - O arquivo de interface é salvo na pasta HTML do pacote MyFractionAddition.
    - Um arquivo CSS (Cascading Style Sheet) chamado **fractionAddition-styles.css** é salvo na pasta **HTML / Assets** do seu pacote. Este arquivo de folha de estilo contém informações sobre as fontes, bordas e outros atributos visuais definidos para os componentes na sua interface.
  
-![Salvando a interface do estudante no pacote MyFractionAddition.](https://camo.githubusercontent.com/ed31681c6d4b034eb3e502b92ea2dc854739e3d9/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f736176652d746f2d7061636b6167652d6469616c6f672e706e67)
+![Salvando a interface de estudante no pacote *MyFractionAddition*.](https://camo.githubusercontent.com/ed31681c6d4b034eb3e502b92ea2dc854739e3d9/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f736176652d746f2d7061636b6167652d6469616c6f672e706e67)
+##### Salvando a interface de estudante no pacote *MyFractionAddition*.
 
 > Importante: Quando a sua interface é salva, passam a existir **dois** arquivos *.html*: um chamado **fractionAddition.ed.html** e o outro **fractionAddition.html**. O primeiro contém informações extras que o editor precisa para permitir que você continue a editar mais tarde; o segundo não possui esses adicionais e é adequado para uso fora do editor.
 
