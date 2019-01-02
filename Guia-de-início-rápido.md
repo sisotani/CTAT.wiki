@@ -2,13 +2,13 @@
 
 ## Índice
 
-1. [Faça o download do CTAT Behavior Recorder](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#baixe-e-instale-o-aplicativo-ctat-behavior-recorder)
-2. [Instalação e Inicialização](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#instala%C3%A7%C3%A3o-e-inicializa%C3%A7%C3%A3o)
-3. [Carregando o CTAT HTML Editor](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#carregando-o-ctat-html-editor)
-4. [Criando seu primeiro tutor](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#criando-seu-primeiro-tutor)
-5. [Adicionando arquivos, recursos e mais tutores ao seu pacote](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#adicionando-arquivos-recursos-e-mais-tutores-ao-seu-pacote)
-6. [Exportando seu pacote para implantação](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#exportando-seu-pacote-para-implanta%C3%A7%C3%A3o)
-7. [Requisitos](https://github.com/ravilapieri/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#requisitos)
+1. [Faça o download do CTAT Behavior Recorder](https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#baixe-e-instale-o-aplicativo-ctat-behavior-recorder)
+2. [Instalação e Inicialização](https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#instala%C3%A7%C3%A3o-e-inicializa%C3%A7%C3%A3o)
+3. [Carregando o CTAT HTML Editor](https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#carregando-o-ctat-html-editor)
+4. [Criando seu primeiro tutor](https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#criando-seu-primeiro-tutor)
+5. [Adicionando arquivos, recursos e mais tutores ao seu pacote](https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#adicionando-arquivos-recursos-e-mais-tutores-ao-seu-pacote)
+6. [Exportando seu pacote para implantação](https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#exportando-seu-pacote-para-implanta%C3%A7%C3%A3o)
+7. [Requisitos](https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#requisitos)
 
 ![](https://github.com/CMUCTAT/CTAT/wiki/images/ctat-overview.png)
 
