@@ -9,7 +9,7 @@
 5. [Anotar etapas da solução](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#anotar-etapas-da-solu%C3%A7%C3%A3o)
    1. [Etapas Incorretas](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#etapas-incorretas)
    2. [Mensagens de sugestão](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#mensagens-de-sugest%C3%A3o)
-   3. [Rótulos de skills (habilidades)](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#r%C3%B3tulos-de-skills-habilidade)
+   3. [Rótulos de skills (habilidades)](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#r%C3%B3tulos-de-skills-habilidades)
    4. [Salve suas alterações](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#salve-suas-altera%C3%A7%C3%B5es)
 6. [Teste seu tutor](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es#teste-seu-tutor)
 
@@ -125,7 +125,7 @@ Para definir uma mensagem de sugestão, clique em uma etiqueta verde de ação e
 
 ### Rótulos de skills (habilidades)
 
-Nesta etapa, você adicionará nomes de *skills* (também conhecidas como nomes de regras de produção ou rótulos de componentes de conhecimento) aos links no grafo de comportamento. Os nomes das *skills* (habilidades) correspondem às habilidades que o aluno precisa realizar para completar o problema. Posteriormente, se você criar regras de produção para seu tutor, criará regras de produção que correspondem a cada nome de habilidade. Ao criar um tutor rastreador de padrões você não precisa de regras de produção, mas os nomes das *skills* também serão usados para rastrear o conhecimento. Para mais informações sobre habilidades, leia [Atributos de Habilidade e Comportamento](https://github.com/CMUCTAT/CTAT/wiki/Skill-Attributes-and-Behavior).
+Nesta etapa, você adicionará nomes de *skills* (também conhecidas como nomes de regras de produção ou rótulos de componentes de conhecimento) aos links no grafo de comportamento. Os nomes das *skills* correspondem às habilidades que o aluno precisa realizar para completar o problema. Posteriormente, se você criar regras de produção para seu tutor, criará regras de produção que correspondem a cada nome de habilidade. Ao criar um tutor rastreador de padrões você não precisa de regras de produção, mas os nomes das *skills* também serão usados para rastrear o conhecimento. Para mais informações sobre habilidades, leia [Atributos de Habilidade e Comportamento](https://github.com/CMUCTAT/CTAT/wiki/Skill-Attributes-and-Behavior).
 
 Para visualizar e editar *skills*, você precisa ativar a exibição do nome da habilidade. Isso permite que você visualize os rótulos de habilidades para cada link. Para fazer isso, selecione **View > Show Skill Labels** no menu do CTAT. Algumas etiquetas "unnamed" (sem nome) aparecerão no grafo. Esses rótulos são os nomes das habilidades.
 
