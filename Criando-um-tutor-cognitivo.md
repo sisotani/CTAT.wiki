@@ -47,6 +47,7 @@ O CTAT fornece um conjunto de ferramentas Jess para compor um modelo cognitivo e
 2. Defina o tipo de tutor para **Cognitive Tutor (Jess)**. As janelas de ferramentas para Jess serão abertas. (Se as janelas de ferramentas para Jess não estiverem visíveis, selecione **Window > Restore Default View**)
 
 ![Figura 1. As ferramentas Jess do CTAT.]( https://camo.githubusercontent.com/05e137388a71870dc0eda3b9f5b76bde1ad5613d/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f637461742d6a6573732d77696e646f77732e706e67)
+###### Figura 1. As ferramentas Jess do CTAT.
 
 3. Abra a interface do estudante clicando em **File > Launch HTML Interface...**  e selecione o arquivo *FractionAddition.html* no diretório HTML do seu pacote.
 4. Abra o grafo de comportamento "1-3plus2-3.brd" da pasta FinalBRDs do seu pacote clicando em **File > Open Graph**.
@@ -76,6 +77,7 @@ A janela **Working Memory Editor** mostra os "fatos" ou o conteúdo da memória 
 Na memória de trabalho há sempre um fato principal chamado `problem` (problema), e todos os outros estão conectados a ele. Por exemplo, o fato `problem` tem um slot chamado `given-fractions` (frações dadas) que contém fatos correspondentes aos componentes *CTATTextInput* na interface. Os componentes *CTATTextInput* são representados na memória de trabalho pelo template e fatos do `textField`.
 
 ![Figura 2. Working Memory Editor mostrando template e fatos de frações.]( https://camo.githubusercontent.com/024efe6d99ecac12da4baa33be55457d9cab6a16/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f776f726b696e672d6d656d6f72792d656469746f722d6672616374696f6e2e706e67)
+###### Figura 2. *Working Memory Editor* mostrando template e fatos de frações.
 
 Porém, componentes *CTATTextInput* sozinhos não são úteis em um modelo cognitivo. O mais importante é o conceito *fração*, ou seja, uma coleção de fatos `textField` em uma unidade que representa uma fração. Para criá-las, estendemos a memória de trabalho para incluir um tipo de template para frações. Você pode visualizar o problema atual expandindo o template e clicando nos vários fatos de fração no painel superior (consulte a **Figura 2**). Esses fatos contêm referências aos componentes na interface. Para encontrar um valor específico, precisamos seguir essas referências para o componente *CTATTextInput*.
 
@@ -130,6 +132,7 @@ A árvore do conflito pode ser melhor entendida por demonstração. Então, vamo
 2. Na parte inferior da interface, insira o valor "3" como o numerador da fração de resposta.
 
 ![Figura 3. *Conflict Tree* após inserir o numerador da fração de resposta.]( https://camo.githubusercontent.com/b757ec0a69be98cae9770c4b92bf8c3a42c8619f/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d636f6e666c6963742d747265652e706e67)
+###### Figura 3. *Conflict Tree* após inserir o numerador da fração de resposta.
 
 O número 3 deve ficar verde, pois 3 é um numerador válido para a fração de resposta. Na janela *Conflict Tree*, um número de linhas deve aparecer como mostrado na Figura 3.
 
@@ -190,6 +193,7 @@ Agora vamos descobrir uma fraqueza do modelo atual e criar uma nova regra de pro
 2. Pule para a fração de resposta e digite 5 (o numerador correto) como mostrado na **Figura 4**. O modelo considera essa entrada incorreta.
 
 ![Figura 4: O modelo atual requer que todas as frações sejam convertidas, mesmo que já se tenha o LCD como seu denominador.]( https://camo.githubusercontent.com/b56f485514fc1915558c53b9e06abc1454e08cf7/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f312d342b332d385f6572726f722e706e67)
+###### Figura 4: O modelo atual requer que todas as frações sejam convertidas, mesmo que já se tenha o LCD como seu denominador.
 
 O que aconteceu? O modelo atual não tem entendimento de frações onde um denominador é múltiplo do outro. Em vez disso, ele entende 1/4 e 3/8 como duas frações que precisam ser convertidas!
 Vamos agora criar uma nova regra chamada um **one-denominator-mutiple-of-other** (um denominador múltiplo do outro).
@@ -275,6 +279,7 @@ Em seguida, teste o modelo com falha inserindo 2/8 para a primeira fração conv
 Para iniciar a janela **Why Not?**, primeiro clique em **Chain** no topo da Conflict Tree para mostrar uma lista de todas as regras de produção no modelo. Nós então selecionamos **one-denominator-multiple-of-other** desta lista (veja a **Figura 5**).
 
 ![Figura 5. Janela Why not? da árvore do conflito.]( https://camo.githubusercontent.com/fa5453abeaab39e644f10285383109c5700483cc/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d636f6e666c6963742d7768796e6f742e706e67)
+###### Figura 5. Janela *Why not?* da árvore do conflito.
 
 A janela Why not? aparece com o seguinte texto em vermelho:
 
@@ -284,7 +289,8 @@ In line 9: (= 0 (/ ?d1 ?d2)) did not return TRUE.
 
 Isso significa que o teste nesta linha retornou falso, portanto, a regra não pôde ser ativada completamente. Isso faz sentido, pois um denominador dividido pelo outro denominador igual produziria 1, não 0. Podemos ver que nessa operação o valor de retorno foi FALSO; passar o mouse sobre a parte destacada da regra na metade superior da janela nos mostra isso. Esta informação também é exibida na última linha da janela *Why Not?*.
  
-![Figura 6. Why not? one-denominator-mutiple-of-other (um denominador múltiplo de outro)](https://camo.githubusercontent.com/183ceef3f5c707024bb34154c8b2da25a9f82216/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d7768796e6f742d64657465726d696e655f72662e706e67)
+![Figura 6. Why not? Regra *one-denominator-mutiple-of-other* (um denominador múltiplo de outro)](https://camo.githubusercontent.com/183ceef3f5c707024bb34154c8b2da25a9f82216/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d7768796e6f742d64657465726d696e655f72662e706e67)
+###### Figura 6. Why not? Regra *one-denominator-mutiple-of-other* (um denominador múltiplo de outro)
 
 Restaure suas regras de produção iniciais para usar o operador **mod**. Teste se funcionam novamente retornando ao estado inicial e avaliando o tutor no modo **Test Tutor**.
 
