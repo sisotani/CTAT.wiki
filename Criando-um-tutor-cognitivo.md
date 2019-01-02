@@ -20,7 +20,7 @@
 
 Neste tutorial, você aprenderá a criar e modificar regras de produção para um tutor de adição de frações. Você usará as ferramentas Jess do CTAT juntamente com os materiais de adição de frações fornecidos no software para analisar e modificar seu modelo cognitivo.
 
-> Nota: Os tutores em Jess dependem do modelo rastreador baseado em Java. Ele está incluído no ambiente do Authoring Tools e no Serviço de Tutoria Java. Um modelo rastreador baseado em JavaScript ainda não está disponível.
+> Nota: Os tutores em Jess dependem de um modelo rastreador baseado em Java. Ele está incluído no ambiente do Authoring Tools e no Serviço de Tutoria Java. Um modelo rastreador baseado em JavaScript ainda não está disponível.
 
 ### Pré-requisitos:
 
@@ -29,8 +29,8 @@ Neste tutorial, você aprenderá a criar e modificar regras de produção para u
   - Copie o exemplo em Jess do tutor FractionAddition para a sua pasta **CTAT Workspace**:
     - Se você tem o CTAT 4.3 ou posterior, copie a pasta **HTML FractionAddition** do diretório de sua instalação `Cognitive Tutor Authoring Tools\Projects\` para `CTAT\FractionAddition`, ou
     - Baixe o exemplo: [FractionAddition.zip](http://ctat.pact.cs.cmu.edu/downloads/examples/FractionAddition.zip) e descompacte o arquivo em seu **CTAT Workspace**.
-  > Nota: Se você criou sua própria interface de adição de frações seguindo as etapas do tutorial [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-para-o-estudante-em-HTML), você pode usá-la ao invés da incluída no exemplo.
-- (Opcional) Eclipse com o plugin Jess para edição de regras de produção. O Eclipse deve ser configurado de acordo com o [instruções de configuração](https://github.com/CMUCTAT/CTAT/wiki/Configuring-Eclipse-for-production-rule-editing).
+  > Nota: Se você criou sua própria interface de adição de frações seguindo as etapas do tutorial [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-de-estudante-em-HTML), você pode usá-la ao invés da incluída no exemplo.
+- (Opcional) Eclipse com plug-in para Jess para edição de regras de produção. O Eclipse deve ser configurado de acordo com o [instruções de configuração](https://github.com/CMUCTAT/CTAT/wiki/Configuring-Eclipse-for-production-rule-editing).
 
 ## As ferramentas Jess do CTAT
 
@@ -50,11 +50,11 @@ O CTAT fornece um conjunto de ferramentas Jess para compor um modelo cognitivo e
 
 3. Abra a interface do estudante clicando em **File > Launch HTML Interface...**  e selecione o arquivo *FractionAddition.html* no diretório HTML do seu pacote.
 4. Abra o grafo de comportamento "1-3plus2-3.brd" da pasta FinalBRDs do seu pacote clicando em **File > Open Graph**.
-5. Verifique a pasta **Cognitive Model Folder** na janela *WME Editor*. O caminho completo da pasta atual é exibido ao passar o mouse sobre o texto "Cognitive Model Folder" na parte superior da janela *WME Editor*.
+5. Verifique a pasta **Cognitive Model Folder** na janela *WME Editor*. O caminho completo da pasta atual é exibido ao passar o mouse sobre o texto "Cognitive Model Folder" na parte superior da janela.
 
    > Nota: Por padrão, a pasta *Cognitive Model* é definida para você sempre que um grafo de comportamento é aberto (o CTAT procura uma pasta "CognitiveModel" no seu pacote). Ela contém o arquivo de regras de produção (productionRules.pr), modelos de memória de trabalho (wmeTypes.clp) e o arquivo de memória de trabalho para o grafo de comportamento que você está usando (1-3plus2-3.wme).
 
-6. Inicialize o Eclipse se você já configurou o plug-in para editor Jess.
+6. Inicialize o Eclipse se você já configurou o plug-in para edição em Jess.
 
 ## Examinando a memória de trabalho
 
@@ -79,31 +79,31 @@ Na memória de trabalho há sempre um fato principal chamado `problem` (problema
 
 Porém, componentes *CTATTextInput* sozinhos não são úteis em um modelo cognitivo. O mais importante é o conceito *fração*, ou seja, uma coleção de fatos `textField` em uma unidade que representa uma fração. Para criá-las, estendemos a memória de trabalho para incluir um tipo de template para frações. Você pode visualizar o problema atual expandindo o template e clicando nos vários fatos de fração no painel superior (consulte a **Figura 2**). Esses fatos contêm referências aos componentes na interface. Para encontrar um valor específico, precisamos seguir essas referências para o componente *CTATTextInput*.
 
-Por exemplo, como o estado inicial para o problema 1/3 + 2/3 tem 1, 3, 2 e 3 inseridos nos componentes *CTATTextInput* da interface, você pode visualizar esses valores no *Working Memory Editor* clicando no textField template, e os fatos dentro dele (por exemplo, firstNumGiven, firstDenGiven). Esses fatos são referenciados a partir dos vários fatos fracionários: dentro do *fraction template*, clique em given-fraction1; Este slot de numerador tem um valor de "<Fact-4>", que correlaciona para o componente de interface firstNumGiven (que por sua vez contém o valor de "1").
+Por exemplo, como o estado inicial para o problema 1/3 + 2/3 tem 1, 3, 2 e 3 inseridos nos componentes *CTATTextInput* da interface, você pode visualizar esses valores no *Working Memory Editor* clicando no template do *textField*, e nos fatos dentro dele (por exemplo, firstNumGiven, firstDenGiven). Esses fatos são referenciados a partir dos vários fatos fracionários. Dentro do *fraction template*, clique em given-fraction1; este slot de numerador tem um valor de "<Fact-4>", que o correlaciona com o componente de interface firstNumGiven (que por sua vez contém o valor de "1").
 
 > Dica: Um clique com o botão direito do mouse (Windows) ou CTRL + clique (Mac) sobre um fato no *slot value* leva você até o fato no Working Memory Editor. Pressionando CTRL- [ você volta ao fato anterior.
 
-Você pode fazer bastante com o **Working Memory Editor** além de apenas visualizar os fatos. A partir daqui, você pode editar o estado inicial e salvá-lo (útil quando o estado inicial que as ferramentas geram para você não é suficiente).
+Você pode fazer bastante com o **Working Memory Editor** além de apenas visualizar os fatos. Você pode editar o estado inicial e salvá-lo a partir dele (útil quando o estado inicial que as ferramentas geram para você não é suficiente).
 
 ## Examinando templates, fatos e regras de produção no Eclipse
 
 O *Working Memory Editor* visualiza a memória de trabalho e torna os fatos que ela contém facilmente acessíveis. Mas onde está armazenado este conjunto inicial de dados? E se quisermos fazer uma revisão maior e mais poderosa da memória de trabalho ou dos tipos de fatos?
 
-> Nota: Se você não estiver usando o Jess Editor no Eclipse, poderá usar um editor de texto simples. A edição de arquivos Jess no Eclipse é recomendada, mas não obrigatória.
+> Nota: Se você não estiver usando o editor para Jess no Eclipse, poderá usar um editor de texto simples. A edição de arquivos Jess no Eclipse é recomendada, mas não obrigatória.
 
 ### Tipos de memória de trabalho (templates)
 
-Os tipos (ou templates) para fatos são armazenados no arquivo **wmeTypes.clp**, que pode ser gerado do CTAT durante a criação de um problema. Podemos abrir o arquivo no Eclipse para ver seu conteúdo. Para adição de frações, esse arquivo foi modificado para incluir novos templates, como `add-fractions-goal`, `convert-fraction-goal` e `fraction`. O tipo `problem` também foi alterado para consistir em `given-fractions`, `converted-fractions` e `answer-fractions`. Referimos a este processo como *augmenting working memory* (ampliação da memória de trabalho).
+Os tipos (ou templates) para fatos são armazenados no arquivo **wmeTypes.clp**, que pode ser gerado no CTAT durante a criação de um problema. Podemos abrir o arquivo no Eclipse para ver seu conteúdo. Para adição de frações, esse arquivo foi modificado para incluir novos templates, como `add-fractions-goal`, `convert-fraction-goal` e `fraction`. O tipo `problem` também foi alterado e passou a consistir em `given-fractions`, `converted-fractions` e `answer-fractions`. Referimos a este processo como *augmenting working memory* (ampliação da memória de trabalho).
 
-No Eclipse, todas as instruções de template ficam recolhidas por padrão. Você pode expandir cada instrução clicando no ícone "+" ao lado do início de cada instrução de template.
+No Eclipse, todas as instruções de template ficam recolhidas por padrão. Você pode expadi-las clicando no ícone "+" ao lado do início de cada instrução de template.
 
 ### Declarações de fatos e atribuições de slots
 
 O conjunto inicial de variáveis e fatos usados na memória de trabalho é definido em um arquivo chamado *{problem-name}.wme*. Este arquivo deve ter o mesmo nome do arquivo BRD que o acompanha.
 
-Abra o arquivo no IDE do Eclipse para ver seu conteúdo. Embora a abrangência da sintaxe da linguagem Jess esteja além do escopo deste tutorial, você deve observar as declarações de fato para os vários tipos de fração e as atribuições de slots para cada uma.
+Abra o arquivo no IDE Eclipse para ver seu conteúdo. Embora a abrangência na sintaxe da linguagem Jess esteja além do escopo deste tutorial, você deve observar as declarações de fatos para os vários tipos de fração e as atribuições de slots para cada uma delas.
 
-> Nota: Se você não estiver usando o Jess Editor no Eclipse, poderá usar um editor de texto simples. A edição de arquivos Jess no Eclipse é recomendada, mas não obrigatória.
+> Nota: Se você não estiver usando o editor para Jess no Eclipse, poderá usar um editor de texto simples. A edição de arquivos Jess no Eclipse é recomendada, mas não obrigatória.
 
 Assim como o wmeTypes.clp, o arquivo .wme pode ser gerado pelo CTAT para auxiliar na modelagem cognitiva. Veremos mais adiante que também é útil modificar a lista de fatos que aparecerão na memória de trabalho.
 
@@ -111,35 +111,35 @@ Assim como o wmeTypes.clp, o arquivo .wme pode ser gerado pelo CTAT para auxilia
 
 Agora que exploramos os dois principais arquivos Jess que sustentam a memória de trabalho, podemos nos aprofundar no cerne do modelo cognitivo: o arquivo de regras de produção.
 
-Arquivos de regras de produção nos tutores do CTAT têm o nome *productionRules.pr* e residem no mesmo diretório que o restante dos arquivos de modelo cognitivo. Você pode abrir um arquivo de regras de produção selecionando-o no IDE do Eclipse.
+Arquivos de regras de produção nos tutores do CTAT têm o nome *productionRules.pr* e residem no mesmo diretório que o restante dos arquivos de modelo cognitivo. Você pode abrir um arquivo de regras de produção selecionando-o no IDE Eclipse.
 
 > Dica: Se o arquivo não abrir, tente atualizar o programar. Selecione o projeto no Eclipse que contém os arquivos do CTAT e pressione F5 no teclado.
 
-As regras de produção para adição de frações são prefaciadas pelo nome da regra e uma versão em inglês da regra de produção em Jess. Esta versão é um pseudocódigo, ou uma descrição algorítmica do que a regra faz. Ela possui duas partes: **IF** (se) e **THEN** (então). **IF** corresponde ao lado esquerdo (LHS) da regra; **THEN** corresponde ao lado direito (RHS). Boas versões de regras ajudam não apenas durante a criação e depuração, mas quando alguém que não está familiarizado e tenta entendê-la. 
+As regras de produção para adição de frações são prefaciadas pelo nome e por uma versão em inglês da regra em Jess. Esta versão é um pseudocódigo, ou uma descrição algorítmica do que a regra faz. Ela possui duas partes: **IF** (se) e **THEN** (então). **IF** corresponde ao lado esquerdo (LHS) da regra; **THEN** corresponde ao lado direito (RHS). Boas versões de regras ajudam não apenas durante a criação e depuração, mas também quando alguém que não está familiarizado e tenta entendê-la. 
 
 Revisitaremos o arquivo de regras de produção depois de experimentar o tutor de adição de frações.
 
 ## A árvore do conflito
 
-Quando o aluno executa uma etapa na interface, o algoritmo de rastreamento de padrão procura uma sequência de ativações de regras que produza a mesma ação que o aluno. Esta pesquisa é representada visualmente na Árvore de Conflito.
+Quando o aluno executa uma etapa na interface, o algoritmo de rastreamento de padrão procura uma sequência de ativações de regras que produza a mesma ação que o aluno. Esta pesquisa é representada visualmente na **Conflict Tree** (árvore de conflito).
 
-A Árvore do Conflito pode ser melhor entendida por demonstração. Então, vamos inserir um valor na interface e examinar a Árvore de Conflitos:
+A árvore do conflito pode ser melhor entendida por demonstração. Então, vamos inserir um valor na interface e examinar a Árvore de Conflitos:
 
-1. Com o problema 1/3 + 2/3 aberto, defina o CTAT para o modo **Test Tutor**. Certifique-se também de que o tipo de tutor está definido como **Cognitive Tutor (Jess)**.
+1. Com o problema 1/3 + 2/3 aberto, defina o CTAT para o modo **Test Tutor**. Certifique-se também de que tutor está definido como **Cognitive Tutor (Jess)**.
 
 2. Na parte inferior da interface, insira o valor "3" como o numerador da fração de resposta.
 
-![Figura 3. A Árvore de Conflitos após inserir o numerador da fração de resposta.]( https://camo.githubusercontent.com/b757ec0a69be98cae9770c4b92bf8c3a42c8619f/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d636f6e666c6963742d747265652e706e67)
+![Figura 3. A Árvore do Conflito após inserir o numerador da fração de resposta.]( https://camo.githubusercontent.com/b757ec0a69be98cae9770c4b92bf8c3a42c8619f/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d636f6e666c6963742d747265652e706e67)
 
-O número 3 deve ficar verde, pois 3 é um numerador válido para a fração de resposta. Na Árvore de Conflitos, um número de linhas deve aparecer como mostrado na Figura 3.
+O número 3 deve ficar verde, pois 3 é um numerador válido para a fração de resposta. Na Árvore do Conflito, um número de linhas deve aparecer como mostrado na Figura 3.
 
-Podemos ver que a regra de mesmos denominadores disparou a sequência, já que é o primeiro item na cadeia principal. Mas   porque essa regra? Quais foram seus efeitos? Podemos descobrir clicando em **same-denominators**.
+Podemos ver que a regra de mesmos denominadores disparou a sequência, já que é o primeiro item na cadeia principal. Mas por que essa regra específica? Quais foram seus efeitos? Podemos descobrir clicando em **same-denominators**.
 
-Ao clicar na regra **same-denominators**, uma nova janela colorida chamada **Why Not?** é aberta. O texto verde acima da tabela *Name / Value* informa que o LHS da regra foi bem sucedido. Na metade superior da janela, a definição da regra é exibida, com as variáveis destacadas. Passe o cursor do mouse sobre a variável **?d**. Uma dica informa que o valor é 3. As linhas 5 e 6 da regra representam um padrão que testa se ambos os denominadores são o mesmo valor. (Nós vamos explicar adiante a janela "Why not" com mais detalhes.)
+Ao clicar na regra **same-denominators**, uma nova janela colorida chamada **Why Not?** é aberta. O texto verde acima da tabela *Name/Value* informa que o LHS da regra foi bem sucedido. Na metade superior da janela, a definição da regra é exibida, com as variáveis destacadas. Passe o cursor do mouse sobre a variável **?d**. Uma dica informa que o valor é 3. As linhas 5 e 6 da regra representam um padrão que testa se ambos os denominadores são o mesmo valor. (Nós vamos explicar adiante a janela "Why not" com mais detalhes.)
 
 Qual foi o efeito da ativação desta regra? Podemos analisar o lado direito da regra (o código em Jess após o delimitador  **=>**) e perceber que um novo sub-objetivo foi criado: **add-fractions-goal**. Este objetivo agora está visível no *Working Memory Editor* sob o template `add-fractions-goal`.
 
-A cadeia de ativação de regras não parou por aí. Como você pode ver na Árvore do Conflitos, a regra **add-numerators**   também foi ativada. Além disso, três símbolos de verificação verdes apareceram à esquerda do nome da regra nas colunas S, A e I (Selection, Action e Input). Clicar em qualquer um desses símbolos mostra mais informações sobre o modelo durante a etapa anterior: a previsão da regra e o valor inserido pelo aluno. De acordo com a regra add-numerators, o modelo previu uma entrada de 3 no componente ansNum1 e o aluno (você, nesse caso) inseriu 3 no mesmo componente.
+A cadeia de ativação de regras não parou por aí. Como você pode ver na Árvore do Conflito, a regra **add-numerators** também foi ativada. Além disso, três símbolos de verificação verdes apareceram à esquerda do nome da regra nas colunas S, A e I (Selection, Action e Input). Clicar em qualquer um desses símbolos mostra mais informações sobre o modelo durante a etapa anterior: a previsão da regra e o valor inserido pelo aluno. De acordo com a regra add-numerators, o modelo previu uma entrada de 3 no componente ansNum1 e o aluno (você, nesse caso) inseriu 3 no mesmo componente.
 
 Vamos inserir um valor incorreto para ver o que o modelo faz. Digite 4 como o denominador da fração de resposta. O valor ficará vermelho e a Árvore do Conflitos será atualizada com novas informações. Os símbolos de verificação verdes aparecem à esquerda da primeira regra de *copy-answer-denominator* nas colunas S e A, e um X vermelho aparece na coluna I. Se você clicar em qualquer um desses, verá que o modelo previu a entrada 3, mas inserimos 4, uma incompatibilidade clara.
 
