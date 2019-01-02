@@ -4,9 +4,9 @@ Para criar tutores em HTML utilizando o CTAT você precisa das ferramentas de cr
 
 Depois das configurações iniciais, você pode prosseguir nos seguintes tutoriais:
 
-- [Construindo uma interface de estudante em HTML para adição de fração](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-de-estudante-em-HTML) usando o CTAT HTML Editor. Veja o [tutorial animado passo-a-passo](http://cmuctat.github.io/CTAT/tutorial-html-interface.html).
-- [Criando um tutor rastreador de padrões para adição de fração](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es). Veja o [tutorial animado passo-a-passo](https://gracegsy.github.io/CTAT%20Prototype/tutorial-example-tracing.html).
+- [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-de-estudante-em-HTML) usando o CTAT HTML Editor. Veja o [tutorial animado passo-a-passo](http://cmuctat.github.io/CTAT/tutorial-html-interface.html).
+- [Criando um tutor rastreador de padrões para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es). Veja o [tutorial animado passo-a-passo](https://gracegsy.github.io/CTAT%20Prototype/tutorial-example-tracing.html).
 - [Criando um Quiz](https://github.com/ravilapieri/CTAT/wiki/Criando-um-Quiz).
-- [Criando um Tutor Cognitivo para adição de fração](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo).
+- [Criando um Tutor Cognitivo para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Criando-um-tutor-cognitivo).
 
 Se você preferir não usar o *CTAT HTML Editor*, consulte a página [Criando manualmente um tutor em HTML](https://github.com/CMUCTAT/CTAT/wiki/Creating-an-HTML-Tutor-Manually) para obter instruções sobre como editar diretamente arquivos **.html** para criar uma interface de tutor.
