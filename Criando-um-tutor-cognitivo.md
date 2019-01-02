@@ -30,14 +30,14 @@ Neste tutorial, você aprenderá a criar e modificar regras de produção para u
     - Se você tem o CTAT 4.3 ou posterior, copie a pasta **HTML FractionAddition** do diretório de sua instalação `Cognitive Tutor Authoring Tools\Projects\` para `CTAT\FractionAddition`, ou
     - Baixe o exemplo: [FractionAddition.zip](http://ctat.pact.cs.cmu.edu/downloads/examples/FractionAddition.zip) e descompacte o arquivo em seu **CTAT Workspace**.
   > Nota: Se você criou sua própria interface de adição de frações seguindo as etapas do tutorial [Construindo uma interface de estudante em HTML para adição de frações](https://github.com/ravilapieri/CTAT/wiki/Construindo-uma-interface-de-estudante-em-HTML), você pode usá-la ao invés da incluída no exemplo.
-- (Opcional) Eclipse com plug-in para Jess para edição de regras de produção. O Eclipse deve ser configurado de acordo com o [instruções de configuração](https://github.com/CMUCTAT/CTAT/wiki/Configuring-Eclipse-for-production-rule-editing).
+- (Opcional) Eclipse com plug-in para edição em Jess para edição de regras de produção. O Eclipse deve ser configurado de acordo com o [instruções de configuração](https://github.com/CMUCTAT/CTAT/wiki/Configuring-Eclipse-for-production-rule-editing).
 
 ## As ferramentas Jess do CTAT
 
 O CTAT fornece um conjunto de ferramentas Jess para compor um modelo cognitivo e tutor. Nesta parte do tutorial, examinaremos um modelo completo para adição de frações usando as seguintes ferramentas:
 
-- Editor de Memória de Trabalho
-- Árvore de Conflito
+- Working Memory Editor (editor de memória de trabalho)
+- Conflict Tree (árvore do conflito)
 - Janela *Why Not?*
 - Eclipse
 
@@ -58,7 +58,7 @@ O CTAT fornece um conjunto de ferramentas Jess para compor um modelo cognitivo e
 
 ## Examinando a memória de trabalho
 
-A janela **Working Memory Editor** é uma das ferramentas Jess disponíveis no CTAT. Pode ser usada para inspecionar e modificar o conteúdo da memória de trabalho de um modelo cognitivo ou uma coleção de fatos.
+A janela **Working Memory Editor** é uma das ferramentas para Jess disponíveis no CTAT. Pode ser usada para inspecionar e modificar o conteúdo da memória de trabalho de um modelo cognitivo ou uma coleção de fatos.
 
 Quando você abre o grafo "1-3plus2-3.brd" no modo Jess, os arquivos do modelo cognitivo são carregados e a memória de trabalho é preenchida para esse problema. Serão exibidas algumas mensagens informando que os arquivos Jess foram carregados com sucesso:
 
@@ -79,11 +79,11 @@ Na memória de trabalho há sempre um fato principal chamado `problem` (problema
 
 Porém, componentes *CTATTextInput* sozinhos não são úteis em um modelo cognitivo. O mais importante é o conceito *fração*, ou seja, uma coleção de fatos `textField` em uma unidade que representa uma fração. Para criá-las, estendemos a memória de trabalho para incluir um tipo de template para frações. Você pode visualizar o problema atual expandindo o template e clicando nos vários fatos de fração no painel superior (consulte a **Figura 2**). Esses fatos contêm referências aos componentes na interface. Para encontrar um valor específico, precisamos seguir essas referências para o componente *CTATTextInput*.
 
-Por exemplo, como o estado inicial para o problema 1/3 + 2/3 tem 1, 3, 2 e 3 inseridos nos componentes *CTATTextInput* da interface, você pode visualizar esses valores no *Working Memory Editor* clicando no template do *textField*, e nos fatos dentro dele (por exemplo, firstNumGiven, firstDenGiven). Esses fatos são referenciados a partir dos vários fatos fracionários. Dentro do *fraction template*, clique em given-fraction1; este slot de numerador tem um valor de "<Fact-4>", que o correlaciona com o componente de interface firstNumGiven (que por sua vez contém o valor de "1").
+Por exemplo, como o estado inicial para o problema 1/3 + 2/3 tem 1, 3, 2 e 3 inseridos nos componentes *CTATTextInput* da interface, você pode visualizar esses valores no *Working Memory Editor* clicando no template do *textField*, e nos fatos dentro dele (por exemplo, firstNumGiven, firstDenGiven). Esses fatos são referenciados a partir de vários fatos fracionários. Dentro do *fraction template*, clique em given-fraction1; este slot de numerador tem um valor de "<Fact-4>", que o correlaciona com o componente de interface firstNumGiven (que por sua vez contém o valor de "1").
 
 > Dica: Um clique com o botão direito do mouse (Windows) ou CTRL + clique (Mac) sobre um fato no *slot value* leva você até o fato no Working Memory Editor. Pressionando CTRL- [ você volta ao fato anterior.
 
-Você pode fazer bastante com o **Working Memory Editor** além de apenas visualizar os fatos. Você pode editar o estado inicial e salvá-lo a partir dele (útil quando o estado inicial que as ferramentas geram para você não é suficiente).
+Você pode fazer bastante com o **Working Memory Editor** além de apenas visualizar os fatos. Você pode editar o estado inicial e salvá-lo a partir do WME (útil quando o estado inicial que as ferramentas geram para você não é suficiente).
 
 ## Examinando templates, fatos e regras de produção no Eclipse
 
@@ -93,7 +93,7 @@ O *Working Memory Editor* visualiza a memória de trabalho e torna os fatos que 
 
 ### Tipos de memória de trabalho (templates)
 
-Os tipos (ou templates) para fatos são armazenados no arquivo **wmeTypes.clp**, que pode ser gerado no CTAT durante a criação de um problema. Podemos abrir o arquivo no Eclipse para ver seu conteúdo. Para adição de frações, esse arquivo foi modificado para incluir novos templates, como `add-fractions-goal`, `convert-fraction-goal` e `fraction`. O tipo `problem` também foi alterado e passou a consistir em `given-fractions`, `converted-fractions` e `answer-fractions`. Referimos a este processo como *augmenting working memory* (ampliação da memória de trabalho).
+Os tipos (ou templates) para fatos são armazenados no arquivo **wmeTypes.clp**, que pode ser gerado no CTAT durante a criação de um problema. Podemos abrir o arquivo no Eclipse para ver seu conteúdo. Esse arquivo foi modificado para incluir novos templates para adição de frações, como `add-fractions-goal`, `convert-fraction-goal` e `fraction`. O tipo `problem` também foi alterado e passou a consistir em `given-fractions`, `converted-fractions` e `answer-fractions`. Referimos a este processo como *augmenting working memory* (ampliação da memória de trabalho).
 
 No Eclipse, todas as instruções de template ficam recolhidas por padrão. Você pode expadi-las clicando no ícone "+" ao lado do início de cada instrução de template.
 
@@ -113,7 +113,7 @@ Agora que exploramos os dois principais arquivos Jess que sustentam a memória d
 
 Arquivos de regras de produção nos tutores do CTAT têm o nome *productionRules.pr* e residem no mesmo diretório que o restante dos arquivos de modelo cognitivo. Você pode abrir um arquivo de regras de produção selecionando-o no IDE Eclipse.
 
-> Dica: Se o arquivo não abrir, tente atualizar o programar. Selecione o projeto no Eclipse que contém os arquivos do CTAT e pressione F5 no teclado.
+> Dica: Se o arquivo não abrir, tente atualizar o programa. Selecione o projeto no Eclipse que contém os arquivos do CTAT e pressione F5 no teclado.
 
 As regras de produção para adição de frações são prefaciadas pelo nome e por uma versão em inglês da regra em Jess. Esta versão é um pseudocódigo, ou uma descrição algorítmica do que a regra faz. Ela possui duas partes: **IF** (se) e **THEN** (então). **IF** corresponde ao lado esquerdo (LHS) da regra; **THEN** corresponde ao lado direito (RHS). Boas versões de regras ajudam não apenas durante a criação e depuração, mas também quando alguém que não está familiarizado e tenta entendê-la. 
 
@@ -123,39 +123,39 @@ Revisitaremos o arquivo de regras de produção depois de experimentar o tutor d
 
 Quando o aluno executa uma etapa na interface, o algoritmo de rastreamento de padrão procura uma sequência de ativações de regras que produza a mesma ação que o aluno. Esta pesquisa é representada visualmente na **Conflict Tree** (árvore de conflito).
 
-A árvore do conflito pode ser melhor entendida por demonstração. Então, vamos inserir um valor na interface e examinar a Árvore de Conflitos:
+A árvore do conflito pode ser melhor entendida por demonstração. Então, vamos inserir um valor na interface e examinar a janela *Conflict Tree*:
 
 1. Com o problema 1/3 + 2/3 aberto, defina o CTAT para o modo **Test Tutor**. Certifique-se também de que tutor está definido como **Cognitive Tutor (Jess)**.
 
 2. Na parte inferior da interface, insira o valor "3" como o numerador da fração de resposta.
 
-![Figura 3. A Árvore do Conflito após inserir o numerador da fração de resposta.]( https://camo.githubusercontent.com/b757ec0a69be98cae9770c4b92bf8c3a42c8619f/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d636f6e666c6963742d747265652e706e67)
+![Figura 3. *Conflict Tree* após inserir o numerador da fração de resposta.]( https://camo.githubusercontent.com/b757ec0a69be98cae9770c4b92bf8c3a42c8619f/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d636f6e666c6963742d747265652e706e67)
 
-O número 3 deve ficar verde, pois 3 é um numerador válido para a fração de resposta. Na Árvore do Conflito, um número de linhas deve aparecer como mostrado na Figura 3.
+O número 3 deve ficar verde, pois 3 é um numerador válido para a fração de resposta. Na janela *Conflict Tree*, um número de linhas deve aparecer como mostrado na Figura 3.
 
-Podemos ver que a regra de mesmos denominadores disparou a sequência, já que é o primeiro item na cadeia principal. Mas por que essa regra específica? Quais foram seus efeitos? Podemos descobrir clicando em **same-denominators**.
+Podemos ver que a regra de mesmos denominadores disparou a sequência, já que é o primeiro item na cadeia principal. Mas por que essa regra? Quais foram seus efeitos? Podemos descobrir clicando em **same-denominators**.
 
 Ao clicar na regra **same-denominators**, uma nova janela colorida chamada **Why Not?** é aberta. O texto verde acima da tabela *Name/Value* informa que o LHS da regra foi bem sucedido. Na metade superior da janela, a definição da regra é exibida, com as variáveis destacadas. Passe o cursor do mouse sobre a variável **?d**. Uma dica informa que o valor é 3. As linhas 5 e 6 da regra representam um padrão que testa se ambos os denominadores são o mesmo valor. (Nós vamos explicar adiante a janela "Why not" com mais detalhes.)
 
 Qual foi o efeito da ativação desta regra? Podemos analisar o lado direito da regra (o código em Jess após o delimitador  **=>**) e perceber que um novo sub-objetivo foi criado: **add-fractions-goal**. Este objetivo agora está visível no *Working Memory Editor* sob o template `add-fractions-goal`.
 
-A cadeia de ativação de regras não parou por aí. Como você pode ver na Árvore do Conflito, a regra **add-numerators** também foi ativada. Além disso, três símbolos de verificação verdes apareceram à esquerda do nome da regra nas colunas S, A e I (Selection, Action e Input). Clicar em qualquer um desses símbolos mostra mais informações sobre o modelo durante a etapa anterior: a previsão da regra e o valor inserido pelo aluno. De acordo com a regra add-numerators, o modelo previu uma entrada de 3 no componente ansNum1 e o aluno (você, nesse caso) inseriu 3 no mesmo componente.
+A cadeia de ativação de regras não parou por aí. Como você pode ver na janela *Conflict Tree*, a regra **add-numerators** também foi ativada. Além disso, três símbolos de verificação verdes apareceram à esquerda do nome da regra nas colunas S, A e I (Selection, Action e Input). Clicar em qualquer um desses símbolos mostra mais informações sobre o modelo durante a etapa anterior: a previsão da regra e o valor inserido pelo aluno. De acordo com a regra *add-numerators*, o modelo previu uma entrada de 3 no componente ansNum1 e o aluno (você, nesse caso) inseriu 3 no mesmo componente.
 
-Vamos inserir um valor incorreto para ver o que o modelo faz. Digite 4 como o denominador da fração de resposta. O valor ficará vermelho e a Árvore do Conflitos será atualizada com novas informações. Os símbolos de verificação verdes aparecem à esquerda da primeira regra de *copy-answer-denominator* nas colunas S e A, e um X vermelho aparece na coluna I. Se você clicar em qualquer um desses, verá que o modelo previu a entrada 3, mas inserimos 4, uma incompatibilidade clara.
+Vamos inserir um valor incorreto para ver o que o modelo faz. Digite 4 como o denominador da fração de resposta. O valor ficará vermelho e a *Conflict Tree* será atualizada com novas informações. Símbolos de verificação verdes aparecerão à esquerda da primeira regra de *copy-answer-denominator* nas colunas S e A, e um X vermelho aparecerá na coluna I. Se você clicar em qualquer um deles, verá que o modelo previu a entrada 3, mas inserimos 4, uma incompatibilidade clara.
 
-Substitua o denominador incorreto na interface com o valor correto, 3. Três verificações verdes aparecem ao lado da regra copy-answer-denominator; o modelo corresponde à entrada do aluno.
+Substitua o denominador incorreto na interface com o valor correto, 3. Três verificações verdes aparecem ao lado da regra *copy-answer-denominator*; o modelo corresponde à entrada do aluno.
 
-Também podemos ver como as dicas são definidas para um problema. Clique no *Hint Button* para ver uma dica. Neste ponto do tutor, se clicarmos no nome da regra na Árvore de Conflitos, vemos que a dica é definida no RHS da regra. (ele ainda faz referência a algumas variáveis).
+Também podemos ver como as dicas são definidas para um problema. Clique no *Hint Button* para ver uma dica. Neste ponto do tutor, se clicarmos no nome da regra na *Conflict Tree*, vemos que a dica é definida no RHS da regra (ele ainda faz referência a algumas variáveis).
 
 Quando você terminar de explorar as ferramentas para esse problema, poderá fechar a interface e o grafo. Clique em "No" no prompt para salvar o grafo.
 
-> Dica: Você notará que os links são adicionados ao grafo quando você inserir uma a entrada na interface do estudante que corresponde a uma regra. Um grafo para um modelo cognitivo não requer links, mas eles podem ser úteis quando você está testando um problema.
+> Dica: Você notará que links são adicionados ao grafo quando você insere uma entrada na interface do estudante que corresponde a uma regra. Um grafo para um modelo cognitivo não requer links, mas eles podem ser úteis quando você está testando um problema.
 
 ## Crie um novo problema
 
 Agora estamos prontos para criar um novo problema de adição de frações. Vamos criar um novo BRD para o problema 1/4 + 3/8, bem como um novo arquivo WME. Para fazer isso, podemos usar um arquivo .WME de um problema existente como um modelo.
 
-1. No Windows Explorer ou no Finder, duplique o arquivo **1-4plus3-16.wme** e salve-o no mesmo diretório (`\ FractionAddition \ CognitiveModel`).
+1. No Windows Explorer ou no Finder, duplique o arquivo **1-4plus3-16.wme** e salve-o no mesmo diretório (`\FractionAddition\CognitiveModel`).
 2. Dê ao arquivo duplicado o nome de **1-4plus3-8.wme**.
 3. Abra o novo arquivo no Eclipse.
 4. Modifique a **?var11** para secDenGiven e valor 8:
@@ -173,9 +173,9 @@ Agora estamos prontos para criar um novo problema de adição de frações. Vamo
 Agora podemos criar um novo problema no CTAT:
 
 1. Clique em **File > New > New Graph**.
-2. Com a nova janela Graph selecionada, abra a interface do estudante novamente selecionando **File > Launch HTML Interface...** (Se você ainda tem a interface aberta para o problema 1/3 + 2/3, você pode fechá-la.)
+2. Com a nova janela *Graph* selecionada, abra a interface do estudante novamente selecionando **File > Launch HTML Interface...** (Se você ainda tem a interface aberta para o problema 1/3 + 2/3, você pode fechá-la.)
 3. Na interface do estudante, insira as frações 1/4 e 3/8 como *given fractions*.
-   > Certifique-se de sair do último campo após inserir as informações, ou ele não será gravado como parte do estado inicial!
+   > Certifique-se de sair do último campo após inserir as informações, ou ele não será salvo como parte do estado inicial!
 4. No CTAT, clique em **Graph > Create Start State**.
 5. Digite o nome **1-4plus3-8**.
 6. Clique em **File > Save Graph As** e nomeie o grafo como **1-4plus3-8**.
@@ -196,11 +196,11 @@ Vamos agora criar uma nova regra chamada um **one-denominator-mutiple-of-other**
 
 ### Escreva a regra
 
-O primeiro passo na criação da regra **one-denominator-mutiple-of-other** é começar com uma semelhante e que já existe como um modelo. A regra mais semelhante em productionRules.pr é **determine-lcd**. No Eclipse, copie essa regra inteira para o espaço abaixo dela. Em seguida, modifique o nome da regra para ser nossa nova regra **one-denominator-mutiple-of-other**. Faça isso no comentário na parte superior da regra e na linha que começa com **(defrule**.
+O primeiro passo na criação da regra **one-denominator-mutiple-of-other** é começar usando uma similar que já existe como um modelo. A regra mais semelhante em productionRules.pr é **determine-lcd**. No Eclipse, copie essa regra inteira para o espaço abaixo dela. Em seguida, modifique o nome da regra para ser nossa nova regra **one-denominator-mutiple-of-other**. Faça isso no comentário na parte superior da regra e na linha que começa com **(defrule**.
 
 ### Pseudocódigo / versão em inglês
 
-Em seguida, modificamos a versão em inglês para corresponder à funcionalidade desejada da nova regra. Usamos os recursos de correspondência de padrões de Jess para definir uma regra de pseudocódigo sucinta:
+Em seguida, modificamos a versão em inglês para corresponder à funcionalidade desejada da nova regra. Usamos os recursos de correspondência de padrões em Jess para definir uma regra de pseudocódigo sucinta:
 
 ```
 ;; ONE-DENOMINATOR-MULTIPLE-OF-OTHER
@@ -260,21 +260,21 @@ Salve sua nova regra selecionando **File > Save** no Eclipse.
 
 No CTAT, recarregue o arquivo de regras de produção modificado clicando em **Graph > Jump to Start State**. O CTAT avalia a validade do arquivo sempre que você entrar novamente no estado inicial do grafo.
 
-Com a Árvore de Conflitos e a interface do estudante visíveis, você está pronto para testar sua regra. Como antes, insira 2 como o numerador da fração convertida. A entrada deve ficar verde, mas mais importante, a Árvore de Conflito deve mostrar que a regra **one-denominator-mutiple-of-other** que você acabou de adicionar foi ativada.
+Com ajanela *Conflict Tree* e a interface do estudante visíveis, você está pronto para testar sua regra. Como antes, insira 2 como o numerador da fração convertida. A entrada deve ficar verde, mas mais importante, a árvore do conflito deve mostrar que a regra **one-denominator-mutiple-of-other** que você acabou de adicionar foi ativada.
 
-Continue resolvendo o problema, pausando para examinar a Árvore de Conflito após cada etapa. Certifique-se de ignorar a conversão da segunda fração, pois esse é o caso de teste que produziu um erro no modelo anterior.
+Continue resolvendo o problema, pausando para examinar a *Conflict Tree* após cada etapa. Certifique-se de ignorar a conversão da segunda fração, pois esse é o caso de teste que produziu um erro no modelo anterior.
 
 ## Janela *Why Not*
 
-Muitas vezes, ao testar suas regras de produção, uma regra específica que você espera funcionar não terá êxito. Neste caso, podemos invocar a janela "Why not" (Por quê não?) para nos dar mais informações. Na seção anterior, tínhamos um modelo funcional em que todas as regras que esperávamos funcionar eram bem sucedidas. Vamos expandir o modelo com um erro lógico.
+Muitas vezes, ao testar suas regras de produção, uma regra específica que você espera funcionar não terá êxito. Neste caso, podemos invocar a janela "Why not" (Por quê não?) para nos dar mais informações. Na seção anterior, tínhamos um modelo funcional em que todas as regras que esperávamos funcionar eram bem sucedidas. Vamos expandir esse modelo com um erro lógico.
 
 No Eclipse, substitua o operador de módulo **mod** por **/** (o operador para divisão) na regra **one-denominator-mutiple-of-other**. Salve seu arquivo de regras de produção e retorne ao estado inicial.
 
 Em seguida, teste o modelo com falha inserindo 2/8 para a primeira fração convertida e 5 como o numerador da fração de resposta. Você irá notar que a entrada ficou vermelha e a regra **one-denominator-mutiple-of-other** não funciona. Mas por que não?
 
-Para iniciar a janela **Why Not?**, primeiro clique em **Chain** no topo da Árvore do Conflitos para nos mostrar uma lista de todas as regras de produção no modelo. Nós então selecionamos **one-denominator-multiple-of-other** desta lista (veja a **Figura 5**).
+Para iniciar a janela **Why Not?**, primeiro clique em **Chain** no topo da Conflict Tree para mostrar uma lista de todas as regras de produção no modelo. Nós então selecionamos **one-denominator-multiple-of-other** desta lista (veja a **Figura 5**).
 
-![Figura 5. Perguntando Why not? da Árvore do Conflito]( https://camo.githubusercontent.com/fa5453abeaab39e644f10285383109c5700483cc/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d636f6e666c6963742d7768796e6f742e706e67)
+![Figura 5. Janela Why not? da árvore do conflito.]( https://camo.githubusercontent.com/fa5453abeaab39e644f10285383109c5700483cc/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d636f6e666c6963742d7768796e6f742e706e67)
 
 A janela Why not? aparece com o seguinte texto em vermelho:
 
@@ -282,7 +282,7 @@ A janela Why not? aparece com o seguinte texto em vermelho:
 In line 9: (= 0 (/ ?d1 ?d2)) did not return TRUE.
 ```
 
-Isso significa que o teste nesta linha retornou falso, portanto, a regra não pôde ser ativada completamente. Isso faz sentido, pois um denominador dividido pelo outro denominador igual produziria 1, não 0. Podemos ver que nessa operação, o valor de retorno foi FALSO; Passar o mouse sobre a parte destacada da regra na metade superior da janela nos mostra isso. Esta informação também é exibida na última linha da janela *Why Not?*.
+Isso significa que o teste nesta linha retornou falso, portanto, a regra não pôde ser ativada completamente. Isso faz sentido, pois um denominador dividido pelo outro denominador igual produziria 1, não 0. Podemos ver que nessa operação o valor de retorno foi FALSO; passar o mouse sobre a parte destacada da regra na metade superior da janela nos mostra isso. Esta informação também é exibida na última linha da janela *Why Not?*.
  
 ![Figura 6. Why not? one-denominator-mutiple-of-other (um denominador múltiplo de outro)](https://camo.githubusercontent.com/183ceef3f5c707024bb34154c8b2da25a9f82216/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6a6573732d7768796e6f742d64657465726d696e655f72662e706e67)
 
