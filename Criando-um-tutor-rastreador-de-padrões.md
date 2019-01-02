@@ -143,7 +143,7 @@ As caixas de diálogo de nomes de *skills** subsequentes permitirão que você e
 
 ### Salve suas alterações
 
-Selecione **File > Save Graph** (ou use o atalho de teclado Ctrl-S ou Cmd -S) para salvar o grafo de comportamento em um diretório na sua CTAT Workspace (por exemplo, `<ctatworkspace> \ MyFractionAddition \ FinalBRDs \ `).
+Selecione **File > Save Graph** (ou use o atalho de teclado Ctrl-S ou Cmd -S) para salvar o grafo de comportamento em um diretório na sua CTAT Workspace (por exemplo, `<ctatworkspace>\MyFractionAddition\FinalBRDs\`).
 
 ## Teste seu tutor
 
