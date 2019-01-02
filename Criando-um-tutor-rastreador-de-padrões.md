@@ -156,4 +156,4 @@ Para testar seu tutor desde o início, clique no estado inicial do grafo de comp
 
 Para testar a partir de qualquer outra etapa do problema, clique no estado desejado no grafo de comportamento - a interface do estudante será atualizada para refletir o estado de solução de problemas - e, em seguida, interaja com a interface do estudante.
 
-Você pode alternar entre os modos **Demonstrate** e **Test Tutor** ao mesmo tempo em que testa e aprimora gradativamente o seu tutor.
+Você pode alternar entre os modos **Demonstrate** e **Test Tutor**enquanto testa e aprimora gradativamente o seu tutor.
