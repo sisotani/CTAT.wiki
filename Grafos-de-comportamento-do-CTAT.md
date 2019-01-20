@@ -1,12 +1,12 @@
 # Grafos de comportamento do CTAT
 
 ## Índice
-1. [Primeiros passos com grafos de comportamento](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-no-CTAT#primeiros-passos-com-grafos-de-comportamento)
-2. [Trabalhando com arquivos de grafo de comportamento (BRD)](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-no-CTAT#trabalhando-com-arquivos-de-grafo-de-comportamento-brd)
-   1. [Propriedades de um grafo de comportamento](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-no-CTAT#propriedades-de-um-grafo-de-comportamento)
-   2. [Links de um grafo de comportamento](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-no-CTAT#links-de-um-grafo-de-comportamento)
-   3. [Navegando em um grafo de comportamento (BRD) no *Behavior Recorder*](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-no-CTAT#navegando-em-um-grafo-de-comportamento-brd-no-behavior-recorder)
-   4. [Edição de um grafo de comportamento](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-no-CTAT#edi%C3%A7%C3%A3o-de-um-grafo-de-comportamento)
+1. [Primeiros passos com grafos de comportamento](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-Do-CTAT#primeiros-passos-com-grafos-de-comportamento)
+2. [Trabalhando com arquivos de grafo de comportamento (BRD)](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-do-CTAT#trabalhando-com-arquivos-de-grafo-de-comportamento-brd)
+   1. [Propriedades de um grafo de comportamento](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-do-CTAT#propriedades-de-um-grafo-de-comportamento)
+   2. [Links de um grafo de comportamento](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-do-CTAT#links-de-um-grafo-de-comportamento)
+   3. [Navegando em um grafo de comportamento (BRD) no *Behavior Recorder*](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-do-CTAT#navegando-em-um-grafo-de-comportamento-brd-no-behavior-recorder)
+   4. [Edição de um grafo de comportamento](https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-do-CTAT#edi%C3%A7%C3%A3o-de-um-grafo-de-comportamento)
 
 Nesta seção abordaremos os fundamentos dos grafos de comportamento criados para fornecer tutoria a uma interface de aluno.
 
