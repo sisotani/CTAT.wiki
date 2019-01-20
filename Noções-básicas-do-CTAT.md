@@ -1,25 +1,25 @@
 # Noções básicas do CTAT
 
 ## Índice
-1. [Visão geral da interface do CTAT](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#vis%C3%A3o-geral-da-interface-do-ctat)
-2. [Tipos de tutores](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#tipos-de-tutores)
-   1. [Tutores rastreadores de padrões](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#tutores-rastreadores-de-padr%C3%B5es)
-   2. [Tutor Cognitivo (Jess)](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#tutor-cognitivo-jess)
-   3. [Tutor Cognitivo (TDK)](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#tutor-cognitivo-tdk)
-   4. [Simulando o estudante](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#simulando-o-estudante)
-3. [Modos de autoria (Author Mode)](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#modos-de-autoria-author-mode)
-   1. [Set Start State](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#set-start-state)
-   2. [Demonstrate](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#demonstrate)
-   3. [Test Tutor](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#test-tutor)
-4. [Preferências do CTAT](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#prefer%C3%AAncias-do-ctat)
-   1. [Espaço de trabalho do CTAT (Workspace)](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#espa%C3%A7o-de-trabalho-do-ctat-workspace)
-   2. [Geral](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#geral)
-   3. [Janela do grafo (janela *Graph*)](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#janela-do-grafo-janela-graph)
-   4. [Novos grafos](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#novos-grafos)
-   5. [Tutores em Java](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#tutores-em-java)
-   6. [Logging](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#logging)
-   7. [Ferramentas para Jess](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#ferramentas-para-jess)
-   8. [Ferramentas externas](https://github.com/ravilapieri/test/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#ferramentas-externas)
+1. [Visão geral da interface do CTAT](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#vis%C3%A3o-geral-da-interface-do-ctat)
+2. [Tipos de tutores](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#tipos-de-tutores)
+   1. [Tutores rastreadores de padrões](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#tutores-rastreadores-de-padr%C3%B5es)
+   2. [Tutor Cognitivo (Jess)](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#tutor-cognitivo-jess)
+   3. [Tutor Cognitivo (TDK)](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#tutor-cognitivo-tdk)
+   4. [Simulando o estudante](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#simulando-o-estudante)
+3. [Modos de autoria (Author Mode)](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#modos-de-autoria-author-mode)
+   1. [Set Start State](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#set-start-state)
+   2. [Demonstrate](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#demonstrate)
+   3. [Test Tutor](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#test-tutor)
+4. [Preferências do CTAT](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#prefer%C3%AAncias-do-ctat)
+   1. [Espaço de trabalho do CTAT (Workspace)](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#espa%C3%A7o-de-trabalho-do-ctat-workspace)
+   2. [Geral](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#geral)
+   3. [Janela do grafo (janela *Graph*)](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#janela-do-grafo-janela-graph)
+   4. [Novos grafos](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#novos-grafos)
+   5. [Tutores em Java](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#tutores-em-java)
+   6. [Logging](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#logging)
+   7. [Ferramentas para Jess](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#ferramentas-para-jess)
+   8. [Ferramentas externas](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#ferramentas-externas)
 
 ## Visão geral da interface do CTAT
 
@@ -205,21 +205,22 @@ Essas opções definem como o registro das interações aluno-tutor deve funcion
 
 * **Log to Disk**: (somente para tutores em Java) Se ativada, as mensagens de log são geradas pelo servidor Java e gravadas em arquivos de disco. O local para armazenar esses arquivos é determinado pelas preferencias **Disk Logging Directory**. Se a preferência **Use Login Window** estiver ativada, os registros do disco serão nomeados usando o nome de usuário do aluno como a primeira parte do nome do arquivo; caso contrário, o nome de login do sistema será usado no nome do arquivo. Desativado por padrão.
 * **Enable Logging Service**: (somente para tutores em Flash) Se ativados, as mensagens de registro recebidas pelo *Tutoring Service* do tutor são salvas no disco. O local para armazenar esses arquivos é determinado pela preferência **Disk Logging Directory**. Ativado por padrão.
-* **Disk Logging Directory**: (somente para tutores em Java e Flash ) O nome do caminho para o diretório no qual os arquivos de registro em disco serão armazenados. Esse pode ser um caminho absoluto ou relativo (relativo ao diretório atual em que as ferramentas de criação ou o serviço de tutoria foi iniciado ). Definido como "." por padrão.
+* **Disk Logging Directory**: (somente para tutores em Java e Flash) O nome do caminho para o diretório no qual os arquivos de registro em disco serão armazenados. Esse pode ser um caminho absoluto ou relativo (relativo ao diretório atual em que o *Authoring Tools* ou o *Tutoring Service* foi iniciado). Definido como "." por padrão.
 * **Log to Remote Server**: (somente para tutores em Java) Se ativada, as mensagens de log são geradas pelo servidor Java e enviadas para uma URL do servidor de registro. Desativado por padrão.
 * **Forward Logging Service Data**: (somente para tutores em Flash) Se ativados, as mensagens de registro recebidas pelo *Tutoring Service* também são encaminhadas para um URL do servidor de registros. Ativado por padrão.
-* **Logging Server URL**: URL do servidor de registro. Para experimentos de PSLC, isso geralmente é um servidor LearnLab.
-* **Enable Author Logging**: (somente para tutores em Java e Flash ) Se definido, as ações do autor serão registradas quando o registro estiver ativado. Desativado por padrão.
+* **Logging Server URL**: URL do servidor de registro. Para experimentos de PSLC, geralmente é um servidor LearnLab.
+* **Enable Author Logging**: (somente para tutores em Java e Flash) Se definido, as ações do autor serão armazenadas quando o registro estiver ativado. Desativado por padrão.
 
 ### Ferramentas para Jess
 
-Essas opções afetam as ferramentas do Jess.
-* **Cognitive Model Folder**: O local padrão do CTAT para verificar arquivos de modelo cognitivo. A menos que seja explicitamente definido, essa pasta é definida para a pasta da qual a atual interface de estudante Java foi carregada ou para a pasta da qual o último grafo de comportamento foi carregado.
+Essas opções afetam as ferramentas para Jess.
+
+* **Cognitive Model Folder**: O local padrão do CTAT para verificar arquivos de modelo cognitivo. A menos que seja explicitamente definido, é definida como a pasta da qual a atual interface de estudante em Java foi carregada ou para a pasta da qual o último grafo de comportamento foi carregado.
 * **Chain**: Liga o encadeamento no *Jess Console*. Ativado por padrão.
-* **Firable**: ativa as opções Firable no *Jess Console*. Ativado por padrão.
-* **Break on Exceptions**: quebra [conferir] quando ocorre uma exceção no Console Jess. Ativado por padrão.
-* **Maximum Depth of Tree**: O número máximo de vezes que uma regra pode ser encadeada a outra na Árvore de Conflitos. O número padrão é 5 .
-* **Maximum Number of Bug Rules**: O número máximo de regras de bug exibidas na Árvore de Conflitos. O número padrão é 4.
+* **Firable**: ativa as opções *Firable* no *Jess Console*. Ativado por padrão.
+* **Break on Exceptions**: interrupção quando ocorre uma exceção no *Jess Console*. Ativado por padrão.
+* **Maximum Depth of Tree**: O número máximo de vezes que uma regra pode ser encadeada a outra na *Conflict Tree*. O número padrão é 5.
+* **Maximum Number of Bug Rules**: O número máximo de regras de bug exibidas na *Conflict Tree*. O número padrão é 4.
 * **Use Salience**: Se habilitado, o sistema de produção interpretará a saliência definida nas regras de produção.   Ativado por padrão. Leia a [wiki de Jess]( http://www.jessrules.com/jesswiki/view) em [dicas de uso de saliência]( http://herzberg.ca.sandia.gov/jesswiki/view?SalienceUsageTips) para maiores informações.
 
 ### Ferramentas Externas
@@ -227,5 +228,5 @@ Essas opções afetam as ferramentas do Jess.
 Preferências padrão para sistemas externos.
 
 * **Use Dialog System**: Permite a comunicação com um sistema de linguagem natural. Desativado por padrão.
-* **Invoke Browser on External URL**: invoca o navegador padrão do computador sempre que o aluno atravessa um link marcado com um URL na caixa de diálogo *Attach Dialogue*. O URL é formado pela combinação do URL externo para Link Traversal (definido abaixo) e dados específicos do link. Desativado por padrão.
+* **Invoke Browser on External URL**: invoca o navegador padrão do computador sempre que o aluno atravessa um link marcado com um URL na caixa de diálogo *Attach Dialogue*. O URL é formado pela combinação do URL externo para link traversal (definido abaixo) e dados específicos do link. Desativado por padrão.
 * **External URL for Link Traversal**: o URL base usado para links que especificam a chamada de um navegador da web. Este URL só é válido se a opção *Invoke Browser on External URL* estiver ativada. Desativado por padrão.
