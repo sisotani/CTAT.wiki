@@ -1,16 +1,16 @@
 # Implantando o seu tutor
 
 ## Índice
-1. [Implantando seu tutor](https://github.com/sisotani/CTAT/wiki/Implantando-seu-tutor#implantando-seu-tutor-1)
-   1. [Executando tutores para testes locais](https://github.com/sisotani/CTAT/wiki/Implantando-seu-tutor#executando-tutores-para-testes-locais)
-   2. [TutorShop, um LMS personalizado para tutores do CTAT](https://github.com/sisotani/CTAT/wiki/Implantando-seu-tutor#tutorshop-um-lms-personalizado-para-tutores-do-ctat)
-      1. [Crie um arquivo .zip de pacote](https://github.com/sisotani/CTAT/wiki/Implantando-seu-tutor#crie-um-arquivo-zip-de-pacote)
-      2. [Execute no TutorShop](https://github.com/sisotani/CTAT/wiki/Implantando-seu-tutor#execute-no-tutorshop)
-   3. [Implantando em outros Sistema de Gestão da Aprendizagem (LMS)](https://github.com/sisotani/CTAT/wiki/Implantando-seu-tutor#implantando-em-outros-sistema-de-gest%C3%A3o-da-aprendizagem-lms)
-      1. [SCORM (Moodle, Blackboard)](https://github.com/sisotani/CTAT/wiki/Implantando-seu-tutor#scorm-moodle-blackboard)
-      2. [LTI](https://github.com/sisotani/CTAT/wiki/Implantando-seu-tutor#lti)
-      3. [OLI](https://github.com/sisotani/CTAT/wiki/Implantando-seu-tutor#oli)
-   4. [Implantação em servidores web (Apache ou outros)](https://github.com/sisotani/CTAT/wiki/Implantando-seu-tutor#implanta%C3%A7%C3%A3o-em-servidores-web-apache-ou-outros)
+1. [Implantando seu tutor](https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor#implantando-seu-tutor-1)
+   1. [Executando tutores para testes locais](https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor#executando-tutores-para-testes-locais)
+   2. [TutorShop, um LMS personalizado para tutores do CTAT](https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor#tutorshop-um-lms-personalizado-para-tutores-do-ctat)
+      1. [Crie um arquivo .zip de pacote](https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor#crie-um-arquivo-zip-de-pacote)
+      2. [Execute no TutorShop](https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor#execute-no-tutorshop)
+   3. [Implantando em outros Sistema de Gestão da Aprendizagem (LMS)](https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor#implantando-em-outros-sistema-de-gest%C3%A3o-da-aprendizagem-lms)
+      1. [SCORM (Moodle, Blackboard)](https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor#scorm-moodle-blackboard)
+      2. [LTI](https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor#lti)
+      3. [OLI](https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor#oli)
+   4. [Implantação em servidores web (Apache ou outros)](https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor#implanta%C3%A7%C3%A3o-em-servidores-web-apache-ou-outros)
 
 ## Implantando seu tutor
 
