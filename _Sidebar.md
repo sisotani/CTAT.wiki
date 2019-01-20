@@ -8,7 +8,12 @@
   - [Criando um tutor rastreador de padrões][rastreador]
   - [Criando um tutor cognitivo][cognitivo]
   - [Criando um quiz][quiz]
-
+- [Guia do usuário do CTAT][userg]
+  - [Noções básicas do CTAT][basic]
+  - [Grafos de comportamento no CTAT][graphs]
+  - [Tutores rastreadores de padrões][rastreadorp]
+  - [Produção em massa][mass]
+- [Implantando o seu tutor][depl]
 
 [quickstart]: https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido
 [baixar]: https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#baixe-e-instale-o-aplicativo-ctat-behavior-recorder
@@ -17,3 +22,10 @@
 [rastreador]: https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es
 [cognitivo]: https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-cognitivo
 [quiz]: https://github.com/sisotani/CTAT/wiki/Criando-um-Quiz
+[userg]:https://github.com/sisotani/CTAT/wiki/Guia-do-usu%C3%A1rio-do-CTAT
+[basic]: 
+[graphs]:
+[rastreadorp]:
+[mass]:
+[depl]:
+
