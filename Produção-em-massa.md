@@ -2,14 +2,14 @@
 
 ## Índice
 
-1. [Fluxo de trabalho de produção em massa]()
-2. [Insira variáveis para criar um modelo BRD (grafo de comportamento) no CTAT]()
-    1. [Definir variáveis no arquivo de interface do aluno em HTML]()
-    2. [Demonstrar variáveis na interface do aluno concluída]()
-3. [Crie uma tabela de problemas no CTAT]()
-4. [Inserindo entradas na tabela de problemas]()
-5. [Mesclando a tabela de problemas e o modelo BRD em BRDs produzidos em massa]()
-6. [Teste e Revise]()
+1. [Fluxo de trabalho de produção em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#fluxo-de-trabalho-de-produ%C3%A7%C3%A3o-em-massa)
+2. [Insira variáveis para criar um modelo BRD (grafo de comportamento) no CTAT](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#insira-vari%C3%A1veis-para-criar-um-modelo-brd-grafo-de-comportamento-no-ctat)
+    1. [Definir variáveis no arquivo de interface do aluno em HTML](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#definir-vari%C3%A1veis-no-arquivo-de-interface-do-aluno-em-html)
+    2. [Demonstrar variáveis na interface do aluno concluída](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#demonstrar-vari%C3%A1veis-na-interface-do-aluno-conclu%C3%ADda)
+3. [Crie uma tabela de problemas no CTAT](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#crie-uma-tabela-de-problemas-no-ctat)
+4. [Inserindo entradas na tabela de problemas](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#inserindo-entradas-na-tabela-de-problemas)
+5. [Mesclando a tabela de problemas e o modelo BRD em BRDs produzidos em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#mesclando-a-tabela-de-problemas-e-o-modelo-brd-em-brds-produzidos-em-massa)
+6. [Teste e Revise](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#teste-e-revise)
 
 O CTAT fornece a capacidade de 'produção em massa' de problemas para tutores rastreadores de padrão. Usando a produção em massa, você pode economizar tempo criando um grande conjunto de problemas em uma planilha. O *Authoring Tools* do CTAT gera um grafo de comportamento para cada problema definido na planilha.
 
