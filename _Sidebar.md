@@ -23,7 +23,7 @@
 [cognitivo]: https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-cognitivo
 [quiz]: https://github.com/sisotani/CTAT/wiki/Criando-um-Quiz
 [userg]:https://github.com/sisotani/CTAT/wiki/Guia-do-usu%C3%A1rio-do-CTAT
-[basic]: 
+[basic]: https://github.com/sisotani/CTAT/wiki/Noções-básicas-do-CTAT
 [graphs]:
 [rastreadorp]:
 [mass]:
