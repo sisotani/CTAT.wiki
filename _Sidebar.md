@@ -22,10 +22,10 @@
 [rastreador]: https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es
 [cognitivo]: https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-cognitivo
 [quiz]: https://github.com/sisotani/CTAT/wiki/Criando-um-Quiz
-[userg]:https://github.com/sisotani/CTAT/wiki/Guia-do-usu%C3%A1rio-do-CTAT
+[userg]: https://github.com/sisotani/CTAT/wiki/Guia-do-usu%C3%A1rio-do-CTAT
 [basic]: https://github.com/sisotani/CTAT/wiki/Noções-básicas-do-CTAT
-[graphs]:
-[rastreadorp]:
-[mass]:
-[depl]:
+[graphs]: https://github.com/sisotani/CTAT/wiki/Grafos-de-comportamento-do-CTAT
+[rastreadorp]: https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es
+[mass]: https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa
+[depl]: https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor
 
