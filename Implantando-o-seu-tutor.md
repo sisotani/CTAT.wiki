@@ -106,7 +106,7 @@ Para implantar o pacote no LMS do *TutorShop*:
 
    > Nota : Alguns ou todos os *problems* definidos no passo anterior devem ser adicionados à guia **Problems** no *problem set*.
 
-Teste o seu problema clicando no botão verde "play" (ícone triangular) abaixo de**Actions**, na guia *Problem Sets*.
+Teste o seu problema clicando no botão verde "play" (ícone triangular) abaixo de **Actions**, na guia *Problem Sets*.
 
 ### Implantando em outros sistemas de gestão da aprendizagem (LMS)
 
