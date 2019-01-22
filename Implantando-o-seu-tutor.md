@@ -100,7 +100,7 @@ Para implantar o pacote no LMS do *TutorShop*:
 4. Encontre e clique no seu pacote na lista; observe a caixa de pesquisa no canto superior direito.
 5. Na tela de detalhes do seu pacote (por exemplo, intitulado "Package: MyTutor"), primeiro escolha a aba **Problems** e defina os problemas em seu pacote. Para o *TutorShop*, um *problem* é um emparelhamento de uma interface de estudante (arquivo .html) com um gráfico de comportamento (arquivo .brd). Dentro de um pacote, qualquer pareamento é possível; muitas vezes, vários arquivos. brd são emparelhados com uma única interface de estudante. Todos os *problems* em um pacote podem compartilhar quaisquer arquivos adicionais, como imagens e outros auxiliares, encontrados na subpasta **HTML/Assets**.
 
-   > Nota : Ao selecionar uma interface de estudante, certifique-se de utilizar o arquivo **.html **, e não o arquivo **.ed.html**.
+   > Nota : Ao selecionar uma interface de estudante, certifique-se de utilizar o arquivo **.html**, e não o arquivo **.ed.html**.
 
 6. Na aba **Problem Sets**, defina um *problem set*, que é um grupo de problemas sequenciados por um mecanismo de loop externo (pode ser aleatório, ordem fixa, adaptável ou personalizada). Todos os *problems* em um *problem set* devem estar em um único pacote.
 
