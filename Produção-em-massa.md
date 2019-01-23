@@ -18,61 +18,62 @@ O CTAT possui a capacidade de 'produção em massa' de problemas para tutores ra
 A produção em massa geralmente segue o processo descrito abaixo:
 
 ![Fluxo de trabalho de produção em massa]( https://camo.githubusercontent.com/395ec907547155643cfbedd88e5b5efb6b38f51d/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f6d61737370726f64776f726b666c6f772d736d2e706e67)
-##### Figura 1. Fluxo de trabalho de produção em massa.
+##### Figura: Fluxo de trabalho de produção em massa.
 
 Neste fluxo de trabalho, você irá:
 
 1. Inserir variáveis para criar um modelo BRD (grafo de comportamento) no CTAT.
-   1. (Opcional) Definir variáveis no arquivo da interface de estudante de HTML.
-   2. Demonstrar variáveis na interface de estudante concluída.
+   1. (Opcional) Definir variáveis no arquivo da interface de estudante em HTML.
+   2. Demonstrar variáveis na interface concluída.
 2. Criar uma tabela de problemas no *Authoring Tools*.
 3. Inserir entradas na tabela de problemas via Excel ou um editor de texto simples.
 4. Mesclar a tabela de problemas e o modelo BRD, criando BRDs para produção em massa no CTAT.
 5. Testar e Revisar.
 
-> Nota: Se você estiver usando uma planilha pré-fabricada (tabela de problemas) para criação, pule para a [etapa 3 - inserindo entradas na tabela de problemas]( https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#inserindo-entradas-na-tabela-de-problemas).
+> Nota: Se você estiver usando uma planilha pré-fabricada (tabela de problemas) para criação, pule para a [etapa 3 - inserindo entradas na tabela de problemas](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#inserindo-entradas-na-tabela-de-problemas).
 
 ## Insira variáveis para criar um modelo BRD (grafo de comportamento) no CTAT
 
-O CTAT permite definir variáveis para produção em massa no grafo de comportamento e na interface de estudante. Uma variável de produção em massa no CTAT é definida como uma cadeia que começa com `%(` (sinal de porcentagem, parênteses à esquerda) e terminando em `)%` (parêntese direito, sinal de porcentagem). Por exemplo, você pode definir `%(given_denom1)%`como uma variável para adição de fração.
+O CTAT permite definir variáveis para produção em massa no grafo de comportamento e na interface de estudante. Uma variável de produção em massa no CTAT é definida como uma cadeia que começa com `%(` (sinal de porcentagem, parênteses à esquerda) e termina em `)%` (parêntese direito, sinal de porcentagem). Por exemplo, você pode definir `%(given_denom1)%` como uma variável para adição de fração.
 
 Você pode usar variáveis para:
 
-* Ajustar componentes para ter configurações específicas para o problema no estado inicial (antes que o nó *start state* seja criado em seu grafo) e
-* Demonstrar as etapas de solução de problemas na interface de estudante (depois que o nó *start state* for criado em seu grafo).
+* Ajustar componentes para ter configurações específicas no estado inicial (antes que o nó *start state* seja criado em seu grafo) e
+* Demonstrar as etapas de solução dos problemas na interface de estudante (depois que o nó *start state* for criado em seu grafo).
 
-O modo como uma variável é utilizada para definir as configurações iniciais de um componente depende do tipo de elemento. Para os que aceitam entrada de texto, como *CTATTextArea*, *CTATTextInput* e *CTATTable*, você pode iniciar a interface a partir do *Authoring Tools* e, enquanto estiver no modo **Set Start State**, inserir um nome para variável (em vez da entrada real do aluno) como o valor no componente de texto. Mas para aqueles que não aceitam entrada de texto, como o *CTATComboBox* ou *CTATTextField*, você pode definir suas configurações iniciais usando variáveis nos atributos do componente ou adicionando etapas executadas pelo tutor ao início do grafo.
+O modo como uma variável é utilizada para definir as configurações iniciais de um componente depende do tipo de elemento. Para os que aceitam entrada de texto, como o *CTATTextArea*, *CTATTextInput* e *CTATTable*, você pode iniciar a interface a partir do *Authoring Tools* e, enquanto estiver no modo **Set Start State**, inserir um nome para variável (em vez da entrada real do aluno) como o valor no componente de texto. Mas para aqueles que não aceitam entrada de texto, como o *CTATComboBox* ou *CTATTextField*, você pode definir suas configurações iniciais usando variáveis nos atributos do componente ou adicionando etapas executadas pelo tutor no início do grafo.
 
 ### Definir variáveis no arquivo da interface de estudante em HTML
 
-Inserir variáveis na interface de estudante é útil para configurar componentes que não podem ter seus valores iniciais definidos por demonstração quando conectados às ferramentas de criação. Você pode especificar variáveis em sua interface HTML. Por exemplo, se você utilizou um *CTATTextField* e o texto precisa ser diferente para cada problema, é possível substituir o texto do componente por uma variável de produção em massa.
+Inserir variáveis na interface de estudante é útil para configurar componentes que, quando conectados às ferramentas de criação, não podem ter seus valores iniciais definidos por demonstração. Você pode especificar variáveis em sua interface HTML. Por exemplo, se você utilizou um *CTATTextField* e o texto precisa ser diferente para cada problema, é possível substituir o texto do componente por uma variável de produção em massa.
 
 Utilizando o *CTAT HTML Editor*:
 
 ![Especificando variáveis de produção em massa em sua interface](https://camo.githubusercontent.com/7cffea1392d6f5d9e55e70339bf26a978ccd7e19/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6d6173732d7661726961626c652d68746d6c2e706e67)
-##### Figura 2. Especificando variáveis de produção em massa em sua interface.
+##### Figura: Especificando variáveis de produção em massa em sua interface.
 
 Usando um editor de texto:
 
 ```<div id="statement" class="CTATTextField">%(problem_statement)%</div>```
 
-Quando você cria um estado inicial para seu grafo modelo de produção em massa, com sua interface conectada ao *Authoring Tools* (na seção [demonstrar variáveis em uma interface de estudante concluída](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#demonstrar-vari%C3%A1veis-em-um-interface-de-estudante-conclu%C3%ADda)), as variáveis são armazenadas no grafo. Mesclar seu grafo modelo e a tabela de problemas para gerar o arquivo final .brd substitui as variáveis armazenadas no grafo por valores da tabela de problemas. As variáveis são sobrepostas pelos valores no arquivo final .brd quando você conecta a interface e o grafo, para que os valores no grafo sejam exibidos ao invés das variáveis.
+Quando você cria um estado inicial para seu grafo modelo de produção em massa, com sua interface conectada ao *Authoring Tools* (na seção [demonstrar variáveis em uma interface de estudante concluída](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#demonstrar-vari%C3%A1veis-em-um-interface-de-estudante-conclu%C3%ADda)), as variáveis são armazenadas no grafo. Mesclar seu grafo modelo e a tabela de problemas para gerar o arquivo final **.brd** substitui as variáveis armazenadas no grafo por valores da tabela de problemas. As variáveis são sobrepostas pelos valores no arquivo final **.brd** quando você conecta a interface e o grafo, para que os valores no grafo sejam exibidos ao invés das variáveis.
 
-Definindo uma variável de produção em massa para itens em uma *Combo Box* em um editor de texto:
+Definindo em um editor de texto uma variável de produção em massa para itens em uma caixa de combinação (*combo box*):
 
 ```<div id="myComboBox" class="CTATComboBox" data-ctat-labels="%(list-of-values)%"></div>```
 
-Uma alternativa para inserir variáveis diretamente na interface de estudante é usar as etapas executadas pelo tutor para configurar componentes com configurações específicas do problema. As etapas executadas pelo tutor que seguem imediatamente o nó do estado inicial são executadas quando a interface é aberta em um navegador. Por exemplo, dado um *CTATComboBox* com identificador definido como "myComboBox " você pode precisar definir os itens (e número de itens) para variar com base no problema. Para configurar os itens, você poderia adicionar um link após o estado inicial com a seleção definida como "myComboBox ", a ação definida como "setLabels" e a entrada definida como uma variável, como `%(list-of-values)%`; durante a produção em massa, a variável pode ser substituída por uma cadeia de valores separada por vírgula (por exemplo, `"-------,positive,negative"`), que gera uma lista de três valores no componente.
+Uma alternativa para inserir variáveis diretamente na interface de estudante é usar as etapas executadas pelo tutor para ajustar os componentes com configurações específicas do problema. As etapas executadas pelo tutor que seguem imediatamente o nó do estado inicial são executadas quando a interface é aberta em um navegador. Por exemplo, dado um *CTATComboBox* com identificador definido como "myComboBox " você pode precisar definir os itens (e número de itens) para variar com base no problema. Para configurar os itens, você pode adicionar um link após o estado inicial com a seleção definida como "myComboBox ", a ação definida como "setLabels" e a entrada definida como uma variável, como `%(list-of-values)%`; durante a produção em massa, a variável pode ser substituída por uma cadeia de valores separada por vírgula (por exemplo, `"-------,positive,negative"`), que gera uma lista de três valores no componente.
 
 ![Configurando os itens em uma caixa de combinação de um TPA](https://camo.githubusercontent.com/7561d5b76bd163f353aec18d1940794e0549ee52/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f636f6d626f2d7365742d6c6162656c732d7470612e706e67)
-##### Figura: Configurando os itens em uma caixa de combinação de um TPA
+##### Figura: Configurando os itens em uma caixa de combinação de um TPA.
 
 Consulte a documentação de componentes HTML individuais para obter detalhes sobre o uso de variáveis de produção em massa e as ações da interface que são suportadas para as etapas executadas pelo tutor.
 
 ### Demonstrar variáveis em uma interface de estudante concluída
-Nesta fase de produção em massa, você demonstrará o comportamento de seu tutor rastreador de padrão usando uma interface concluída. Em vez de criar o conteúdo das mensagens de dica e erro, habilidades e entrada correta e incorreta do aluno, você inserirá variáveis para esses valores. Para as etapas a seguir, concentre-se em criar um grafo de comportamento que possa ser aplicado a vários problemas semelhantes.
 
-> Nota: As etapas a seguir descrevem a criação de um novo modelo de grafo de comportamento a partir do zero. Para modificar um grafo de comportamento existente, consulte [Para modificar um grafo de comportamento existente para uso com produção em massa](https://github.com/CMUCTAT/CTAT/wiki/Mass-Production#to-modify-an-existing-behavior-graph-for-use-with-mass-production) abaixo.
+Nesta fase de produção em massa, você demonstrará o comportamento do seu tutor rastreador de padrão usando uma interface concluída. Em vez de criar o conteúdo das mensagens de dica e erro, habilidades e entrada correta e incorreta do aluno, você irá inserir variáveis para esses valores. Para as etapas a seguir, concentre-se em criar um grafo de comportamento que possa ser aplicado a vários problemas semelhantes.
+
+> Nota: As etapas a seguir descrevem a criação de um novo modelo de grafo de comportamento a partir do zero. Para modificar um grafo de comportamento existente, consulte [Para modificar um grafo de comportamento existente para uso com produção em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#crie-uma-tabela-de-problemas-no-ctat) abaixo.
 
 **Para criar um novo modelo de grafo de comportamento**:
 
@@ -85,15 +86,15 @@ Nesta fase de produção em massa, você demonstrará o comportamento de seu tut
    > Dica: Ao demonstrar, concentre-se em criar um grafo de comportamento que possa ser aplicado a vários problemas semelhantes.
 
 ![Especificando variáveis de produção em massa no diálogo Edit Student Input Matching](https://camo.githubusercontent.com/ec9060d7b3f71053fa2c0cf951ed1b47733dc033/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f6d705f656469745f73747564656e745f696e7075742e706e67)
-##### Figura 3. Especificando variáveis de produção em massa no diálogo *Edit Student Input Matching*.
+##### Figura: Especificando variáveis de produção em massa no diálogo *Edit Student Input Matching*.
 
 6. Continue adicionando ao grafo de comportamento, demonstrando caminhos corretos, incorretos e alternativos.
 7. Embeleze o grafo com dicas, mensagens de erro e sucesso, e habilidades, usando nomes de variáveis, quando apropriado.
 
 ![Usando variáveis de produção em massa em dicas.](https://camo.githubusercontent.com/6a8d9abb2ba40f111b4c18628a017da83cd5b586/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6d702d7661726961626c65732d696e2d68696e74732e706e67)
-##### Figura 4. Usando variáveis de produção em massa em dicas.
+##### Figura: Usando variáveis de produção em massa em dicas.
 
-**Para modificar um grafo de comportamento existente para uso com produção em massa**:
+#### **Para modificar um grafo de comportamento existente para uso com produção em massa**:
 
 1. Se houver valores no estado inicial do seu tutor que variem por problema, modifique o estado inicial do problema para usar variáveis.
 2. Edite os links no grafo usando a caixa de diálogo *Edit Student Input Matching*. Nos campos de seleção, ação ou entrada, insira variáveis conforme desejado.
