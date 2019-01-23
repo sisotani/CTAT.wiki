@@ -110,4 +110,4 @@ Você também pode manipular o grafo diretamente.
 * **Copiando links**: Selecione vários links para copiar e colar. Para selecionar, mantenha pressionado CTRL e clique em cada um dos links para selecioná-los; ou clique e segure o mouse no plano de fundo da janela *Graph*, e arraste para selecionar os links. Então selecione **Edit > Copy Links** e **Edit > Paste Links**. Note que, quando os links são colados, eles não são conectados ao grafo existente. Mescle o primeiro nó dos links colados a outro existente para anexar os links.
 * **Reescrevendo Links**: Arraste e solte o final de um link (indicado em vermelho) para apontar para outro nó. Se a reconfiguração deixar nós "órfãos", é aconselhável excluí-los para evitar que o grafo fique confuso.
 
-> Dica: Como na maioria dos editores, o CTAT suporta os atalhos padrão de teclado para edição, como copiar, colar, desfazer e refazer.
+> Dica: Como a maioria dos editores, o CTAT suporta os atalhos padrão de teclado para edição, como copiar, colar, desfazer e refazer.
