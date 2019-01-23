@@ -12,7 +12,7 @@
    2. [Demonstrate](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#demonstrate)
    3. [Test Tutor](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#test-tutor)
 4. [Preferências do CTAT](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#prefer%C3%AAncias-do-ctat)
-   1. [Espaço de trabalho do CTAT (Workspace)](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#espa%C3%A7o-de-trabalho-do-ctat-workspace)
+   1. [Espaço de trabalho do CTAT (Workspace)](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#prefer%C3%AAncias-do-ctat-ctat-preferences)
    2. [Geral](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#geral)
    3. [Janela do grafo (janela *Graph*)](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#janela-do-grafo-janela-graph)
    4. [Novos grafos](https://github.com/sisotani/CTAT/wiki/No%C3%A7%C3%B5es-b%C3%A1sicas-do-CTAT#novos-grafos)
