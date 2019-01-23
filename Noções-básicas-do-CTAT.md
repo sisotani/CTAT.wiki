@@ -163,10 +163,10 @@ Essas opções definem o comportamento geral das ferramentas de criação.
 
 Essas opções definem as configurações padrão para edição de grafos na janela **Graph**.
 
-**Use Group Dragging**: Se ativado, arrastar um nó no grafo arrastará todos os nós filhos; caso contrário, apenas um nó será movido. Ativado por padrão.
-**Allow Changing Preferred Path**: Se ativada, os links no grafo podem ser designados como preferenciais, personalizando o caminho prioritário de solução dos problemas. Ativado por padrão.
-**Enable Link Traversal Counts**: Se habilitado, o *Behavior Recorder* contará travessias de links no modo *Demonstrate* e as exibirá no grafo. Desativado por padrão.
-**Always Link Similar States**: Ao demonstrar um caminho alternativo, você pode demonstrar uma etapa que corresponda a outra já registrada no grafo. Por padrão, o *Behavior Recorder* sempre perguntará se você deseja vincular a um estado existente semelhante ou criar um novo. Se essa preferência estiver ativada, o *Behavior Recorder* nunca perguntará se você deve ou não vincular quando detectar que o estado atual da interface do aluno corresponde a um estado existente no grafo de comportamento; em vez disso, o *Behavior Recorder* sempre vinculará as situações semelhantes. Desativado por padrão.
+* **Use Group Dragging**: Se ativado, arrastar um nó no grafo arrastará todos os nós filhos; caso contrário, apenas um nó será movido. Ativado por padrão.
+* **Allow Changing Preferred Path**: Se ativada, os links no grafo podem ser designados como preferenciais, personalizando o caminho prioritário de solução dos problemas. Ativado por padrão.
+* **Enable Link Traversal Counts**: Se habilitado, o *Behavior Recorder* contará travessias de links no modo *Demonstrate* e as exibirá no grafo. Desativado por padrão.
+* **Always Link Similar States**: Ao demonstrar um caminho alternativo, você pode demonstrar uma etapa que corresponda a outra já registrada no grafo. Por padrão, o *Behavior Recorder* sempre perguntará se você deseja vincular a um estado existente semelhante ou criar um novo. Se essa preferência estiver ativada, o *Behavior Recorder* nunca perguntará se você deve ou não vincular quando detectar que o estado atual da interface do aluno corresponde a um estado existente no grafo de comportamento; em vez disso, o *Behavior Recorder* sempre vinculará as situações semelhantes. Desativado por padrão.
 
 ### Novos grafos
 
