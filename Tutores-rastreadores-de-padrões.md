@@ -20,12 +20,12 @@ Esta seção irá guiá-lo pelas principais fases de criação de um tutor rastr
 
 Existem quatro fases principais para a criação de um tutor rastreador de padrões:
 
-1. **Demonstrar**: Na interface de estudante, defina o estado inicial do problema e demonstre exemplos de comportamento correto e incorreto para cada problema que os alunos serão tutelados. Formas alternativas de resolver um problema são registradas como caminhos separados no grafo.
+1. **Demonstrar**: Na interface de estudante, defina o estado inicial e demonstre exemplos de comportamento correto e incorreto para cada problema que os alunos serão tutelados. Formas alternativas de resolver um problema são registradas como caminhos separados no grafo.
 
-2. **Generalizar**: Defina maneiras em que o grafo do problema pode reconhecer um intervalo mais amplo de comportamento. Os métodos para isso incluem a especificação de restrições de ordenação para que os alunos possam resolver um problema em ordens diferentes daquelas em que ele foi demonstrado; melhorando a “correspondência” para generalizar as condições sob as quais uma etapa demonstrada é correspondida; e marcar determinados passos (links) no grafo como opcional.
+2. **Generalizar**: Defina maneiras para que o grafo do problema possa reconhecer um intervalo mais amplo de comportamento. Os métodos para isso incluem a especificação de restrições de ordenação, para que os alunos possam resolver um problema em ordens diferentes daquelas em que ele foi demonstrado; melhorando a “correspondência”, para generalizar as condições sob as quais uma etapa demonstrada é correspondida; e marcar determinados passos (links) no grafo como opcional.
 
 3. **Anotar**: Defina dicas para ações corretas do aluno, feedback para erros do aluno e mensagens de sucesso para ações corretas. Associar componentes do conhecimento, partes do conhecimento adquirido, com etapas no grafo, e visualizar uma matriz de componente de conhecimento da ocorrência de componente de conhecimento por problema.
-
+,
 4. **Testar**: Use o tutor, desempenhando o papel de estudante tentando resolver o problema. Se possível, coloque o tutor em campo com um usuário ou um número de usuários para obter feedback com antecedência e frequência.
 
 > Nota: Ao trabalhar com um tutor rastreador de padrões, defina o *Tutor Type* para **Example-tracing Tutor**.
