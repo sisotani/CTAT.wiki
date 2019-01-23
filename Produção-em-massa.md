@@ -8,7 +8,7 @@
     2. [Demonstrar variáveis em uma interface de estudante concluída](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#demonstrar-vari%C3%A1veis-em-um-interface-de-estudante-conclu%C3%ADda)
 3. [Crie uma tabela de problemas no CTAT](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#crie-uma-tabela-de-problemas-no-ctat)
 4. [Inserindo entradas na tabela de problemas](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#inserindo-entradas-na-tabela-de-problemas)
-5. [Mesclando a tabela de problemas e o modelo BRD em BRDs produzidos em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#mesclando-a-tabela-de-problemas-e-o-modelo-brd-em-brds-produzidos-em-massa)
+5. [Mesclando a tabela de problemas e o modelo BRD para produzir BRDs de produção em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#mesclando-a-tabela-de-problemas-e-o-modelo-brd-para-brds-produzidos-em-massa)
 6. [Teste e Revise](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#teste-e-revise)
 
 O CTAT possui a capacidade de 'produção em massa' de problemas para tutores rastreadores de padrões. Usando esse mecanismo, você pode economizar tempo criando um grande conjunto de problemas em uma planilha. O *Authoring Tools* do CTAT gera um grafo de comportamento para cada problema definido na planilha.
@@ -73,30 +73,30 @@ Consulte a documentação de componentes HTML individuais para obter detalhes so
 
 Nesta fase de produção em massa, você demonstrará o comportamento do seu tutor rastreador de padrão usando uma interface concluída. Em vez de criar o conteúdo das mensagens de dica e erro, habilidades e entrada correta e incorreta do aluno, você irá inserir variáveis para esses valores. Para as etapas a seguir, concentre-se em criar um grafo de comportamento que possa ser aplicado a vários problemas semelhantes.
 
-> Nota: As etapas a seguir descrevem a criação de um novo modelo de grafo de comportamento a partir do zero. Para modificar um grafo de comportamento existente, consulte [Para modificar um grafo de comportamento existente para uso com produção em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#crie-uma-tabela-de-problemas-no-ctat) abaixo.
+> Nota: As etapas a seguir descrevem a criação de um novo modelo de grafo de comportamento a partir do zero. Para modificar um grafo de comportamento existente, consulte [Para modificar um grafo de comportamento existente para uso com produção em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#para-modificar-um-grafo-de-comportamento-existente-para-uso-com-produ%C3%A7%C3%A3o-em-massa) abaixo.
 
 **Para criar um novo modelo de grafo de comportamento**:
 
-1. Com uma janela de grafo aberta e no modo *Demonstrate*, abra a interface de estudante para a qual você deseja criar vários problemas.
-2. Para cada valor em sua interface que varia por problema, insira um nome de variável descritivo. Uma variável é definida como uma cadeia começando com `%(` (sinal de porcentagem, parênteses à esquerda) e terminando em `)%` (parêntese direito, sinal de porcentagem).
-   > Dica: Sempre use nomes de variáveis descritivos. Eles serão úteis na próxima fase quando você inserir os dados do problema em uma planilha.
+1. Com uma janela *Graph* aberta no modo *Demonstrate*, abra a interface de estudante para a qual você deseja criar vários problemas.
+2. Para cada valor em sua interface que é alterado de acordo com o problema, insira um nome de variável descritivo. Uma variável é definida como uma cadeia que começa com `%(` (sinal de porcentagem, parênteses à esquerda) e termina em `)%` (parêntese direito, sinal de porcentagem).
+   > Dica: Sempre use nomes de variáveis descritivos. Eles serão úteis na próxima fase, quando você inserir os dados do problema em uma planilha.
 3. Quando seu estado inicial estiver completo, selecione **Create Start State** do menu *Graph*.
 4. (Opcional) Crie links para ações "unevaluated" (não avaliadas) executadas pelo tutor para configurar quaisquer componentes que não possam ser configurados por demonstração.
-5. Demonstrar ações corretas do aluno para o problema, inserindo variáveis em vez do texto correto. Para ações que não permitem a inserção de uma variável na interface - selecionando um item de caixa de combinação, por exemplo -, selecione qualquer item para criar um estado no *Behavior Recorder*; em seguida, clique com o botão direito no rótulo no link para esse estado e selecione **Edit Student Input Matching** (veja a figura 3). No campo de entrada, insira as variáveis que serão preenchidas posteriormente na tabela de problemas.
+5. Demonstrar ações corretas do aluno para o problema, inserindo variáveis ao invés do texto correto. Para ações que não permitem a inserção de uma variável na interface - selecionar um item da caixa de combinação, por exemplo -, escolha qualquer item para criar um estado no *Behavior Recorder*; em seguida, clique com o botão direito no rótulo no link para esse estado e selecione **Edit Student Input Matching** (veja a figura). No campo de entrada, insira as variáveis que serão preenchidas posteriormente na tabela de problemas.
    > Dica: Ao demonstrar, concentre-se em criar um grafo de comportamento que possa ser aplicado a vários problemas semelhantes.
 
 ![Especificando variáveis de produção em massa no diálogo Edit Student Input Matching](https://camo.githubusercontent.com/ec9060d7b3f71053fa2c0cf951ed1b47733dc033/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f6d705f656469745f73747564656e745f696e7075742e706e67)
 ##### Figura: Especificando variáveis de produção em massa no diálogo *Edit Student Input Matching*.
 
-6. Continue adicionando ao grafo de comportamento, demonstrando caminhos corretos, incorretos e alternativos.
-7. Embeleze o grafo com dicas, mensagens de erro e sucesso, e habilidades, usando nomes de variáveis, quando apropriado.
+6. Continue completando o grafo de comportamento, demonstrando caminhos corretos, incorretos e alternativos.
+7. Embeleze o grafo com dicas, mensagens de erro e sucesso, e habilidades, usando nomes de variáveis quando apropriado.
 
 ![Usando variáveis de produção em massa em dicas.](https://camo.githubusercontent.com/6a8d9abb2ba40f111b4c18628a017da83cd5b586/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6d702d7661726961626c65732d696e2d68696e74732e706e67)
 ##### Figura: Usando variáveis de produção em massa em dicas.
 
 #### **Para modificar um grafo de comportamento existente para uso com produção em massa**:
 
-1. Se houver valores no estado inicial do seu tutor que variem por problema, modifique o estado inicial do problema para usar variáveis.
+1. Se houver valores no estado inicial do seu tutor que se alteram de acordo com o problema, modifique o *start state* para usar variáveis.
 2. Edite os links no grafo usando a caixa de diálogo *Edit Student Input Matching*. Nos campos de seleção, ação ou entrada, insira variáveis conforme desejado.
 3. Edite mensagens de dica, erro e sucesso e habilidades, usando nomes de variáveis onde desejar.
 
@@ -104,52 +104,52 @@ Nesta fase de produção em massa, você demonstrará o comportamento do seu tut
 
 Agora você está pronto para criar uma tabela de problemas - uma planilha delimitada por tabulação para criar vários problemas semelhantes.
 
-> Nota: Recomendamos a criação de um diretório separado na sua pasta de pacote para armazenar seu modelo de produção em massa BRDs e tabelas de problemas. Por exemplo, dado pacote *FractionAddition*, você pode criar uma subpasta chamada *MassProduction*.
+> Nota: Recomendamos a criação de um diretório separado na sua pasta de pacote para armazenar seu modelo de produção em massa BRDs e a tabela de problemas. Por exemplo, dado pacote *FractionAddition*, você pode criar uma subpasta chamada *MassProduction*.
 
 ![Exemplo de estrutura de diretório para produção em massa](https://camo.githubusercontent.com/e02a41323d3ca3dbb239727b72055ab2cf5e785f/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f6d6173732d6469726563746f72792e706e67)
-##### Figura 5. Exemplo de estrutura de diretório para produção em massa
+##### Figura: Exemplo de estrutura de diretório para produção em massa.
 
 **Para gerar uma tabela de problemas**:
 
-1. Salve o modelo de grafo de comportamento atual escolhendo **Save Graph** no menu **File**.
+1. Salve o modelo do grafo de comportamento atual escolhendo **Save Graph** no menu **File**.
 2. Crie uma tabela de problemas a partir do grafo atual com o comando **Tools > Mass Production > Create Problems Table**.
-3. No diálogo **Create Problems Table**, o nome do grafo atual é preenchido no campo. Se você quiser selecionar um modelo BRD diferente, procure e selecione o modelo BRD.
+3. No diálogo **Create Problems Table**, o nome do grafo atual é preenchido no campo. Se você quiser selecionar um modelo diferente, procure e selecione o BRD desejado.
 4. Clique em **Create**.
-5. Selecione um local para salvar o arquivo da tabela de problemas e nomeie o arquivo sem extensão (a extensão TXT será adicionada automaticamente). Sua tabela de problemas deve agora existir no diretório especificado acima. Se você receber um erro, talvez seja necessário examinar seu grafo de comportamento para erros de digitação (por exemplo, um nome de variável que começa com `%(` mas não termina em `)%`) e recriar a tabela de problemas.
+5. Selecione um local para salvar o arquivo da tabela de problemas e nomeie o arquivo sem extensão (a extensão TXT será adicionada automaticamente). Sua tabela de problemas deve agora existir no diretório especificado acima. Se você receber um erro, talvez seja necessário examinar seu grafo de comportamento para incorreções de digitação (por exemplo, um nome de variável que começa com `%(` mas não termina em `)%`) e recriar a tabela de problemas.
 
 ## Inserindo entradas na tabela de problemas
 
-Na última etapa, você criou uma tabela de problemas - um arquivo de texto delimitado por tabulação editável com o Excel - para armazenar informações sobre problemas. Nesta fase, você criará seus problemas inserindo dados no arquivo. Embora o arquivo seja delimitado por tabulação e possa, portanto, ser editado com um editor de texto, recomendamos que você use um programa de planilha eletrônica para inserir os dados do problema.
+Na última etapa, você criou uma tabela de problemas - um arquivo de texto delimitado por tabulação editável com o Excel - para armazenar informações sobre problemas. Nesta fase, você irá criar seus problemas inserindo dados no arquivo. Embora o arquivo seja delimitado por tabulação e possa, portanto, ser editado com um editor de texto, recomendamos que você use um programa de planilha eletrônica para inserir os dados do problema.
 
 Em um editor de planilhas, sua tabela deve ser semelhante à mostrada na figura abaixo.
 
-> Importante: Nomeie seus problemas na primeira linha da tabela de problemas; cada BRD gerado usará a primeira célula de sua coluna para o nome do grafo de comportamento.
+> Importante: Nomeie seus problemas na primeira linha da tabela; cada BRD gerado usará a primeira célula de sua coluna para o nome do grafo de comportamento.
 
 ![Uma tabela de problemas de amostra com nomes de problemas definidos na primeira linha e valores de variáveis em todas as outras linhas.](https://camo.githubusercontent.com/cfb05056dd4dcf53627c767644036d700080ac74/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f6d6173735f70726f642d657863656c2e706e67)
-##### Figura 6. Uma tabela de problemas de amostra com nomes de problemas definidos na primeira linha e valores de variáveis em todas as outras linhas.
+##### Figura: Amostra de uma tabela de problemas com nomes definidos na primeira linha e valores de variáveis em todas as outras linhas.
 
 Na planilha, a primeira coluna lista as variáveis do seu *BRD Template*, enquanto cada coluna após a primeira representa um problema. É importante nomear seus problemas na primeira linha da tabela de problemas, já que cada BRD gerado usará a primeira célula da coluna para seu nome.
 
 Quando você terminar de inserir os dados do problema, salve sua tabela de problemas.
 
-> Importante: Ao salvar do Excel, você pode obter uma caixa de diálogo informando que o arquivo "pode conter recursos que não são compatíveis com o texto (delimitado por tabulações). Deseja manter a pasta de trabalho neste formato?" Escolher **sim** para preservar o formato de texto simples.
+> Importante: Ao salvar do Excel, você pode obter uma caixa de diálogo informando que o arquivo "pode conter recursos que não são compatíveis com o texto (delimitado por tabulações). Deseja manter a pasta de trabalho neste formato?" Escolher **Sim** para preservar o formato de texto simples.
 
-## Mesclando a tabela de problemas e o modelo BRD em BRDs produzidos em massa
+## Mesclando a tabela de problemas e o modelo BRD para produzir BRDs de produção em massa
 
-Nesta fase, você irá gerar arquivos BRD a partir da tabela de modelos e problemas do BRD. No Microsoft Office, uma etapa semelhante é chamada de "mala direta". Como mala direta, esta etapa pega os dados do problema que você inseriu e os substitui por variáveis em todo o modelo BRD.
+Nesta fase, você irá gerar novos arquivos BRD a partir da tabela de problemas e do modelo BRD. No Microsoft Office, uma etapa semelhante é chamada de "mala direta". Como mala direta, esta etapa pega os dados do problema que você inseriu e os substitui por variáveis em todo o modelo BRD.
 
 Para mesclar a tabela de problemas e o modelo BRD:
 
 1. Inicie o *Behavior Recorder* e selecione **Tools > Mass Production > Merge Problems**.
 2. No primeiro campo, procure e selecione o arquivo de modelo BRD.
 3. No segundo campo, procure e selecione a tabela de problemas.
-4. Clique em **Merge**. Você será solicitado a procurar e selecionar uma pasta para armazenar os BRDs produzidos em massa.
-5. Selecione uma pasta para armazenar seus BRDs produzidos em massa (geralmente a pasta *FinalBRDs* do seu pacote).
+4. Clique em **Merge**. Você será solicitado a procurar e selecionar uma pasta para armazenar os BRDs de produção em massa.
+5. Selecione uma pasta para armazenar seus BRDs de produção em massa (geralmente a pasta *FinalBRDs* do seu pacote).
 
 > Dica: Células em branco na tabela de problemas podem causar falha no processo de mesclagem. Para valores em branco, use o texto "NA".
 
 ## Teste e Revise
 
-Com a interface de estudante e o *Behavior Recorder* no modo *Test Tutor*, teste os BRDs produzidos em massa abrindo-os e tentando resolver o problema específico. Revise a tabela de problemas, se necessário. Se você precisar alterar as variáveis ou a estrutura do grafo de comportamento, edite o modelo BRD no *Behavior Recorder*, conforme descrito em [Insira variáveis para criar um modelo de BRD (grafo de comportamento) no CTAT](https://github.com/CMUCTAT/CTAT/wiki/Mass-Production#enter-variables-to-create-a-brd-behavior-graph-template-in-ctat). Se você fizer alterações no grafo, as etapas dois e três acima precisarão ser repetidas. Lembre-se de adicionar novas variáveis à tabela de problemas - não sobrescreva esse arquivo do *Behavior Recorder* - e preencha as células em branco na tabela de acordo. Para células desnecessárias, use o texto NA.
+Com a interface de estudante e o *Behavior Recorder* no modo *Test Tutor*, teste os BRDs de produção em massa abrindo-os e tentando resolver os problemas específicos. Revise a tabela de problemas, se necessário. Se você precisar alterar as variáveis ou a estrutura do grafo de comportamento, edite o modelo BRD no *Behavior Recorder*, conforme descrito em [Insira variáveis para criar um modelo BRD (grafo de comportamento) no CTAT](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#insira-vari%C3%A1veis-para-criar-um-modelo-brd-grafo-de-comportamento-no-ctat). Se você fizer alterações no grafo, as etapas dois e três acima precisarão ser repetidas. Lembre-se de adicionar novas variáveis à tabela de problemas - não sobrescreva esse arquivo do *Behavior Recorder* - e preencha as células em branco na tabela de acordo com as instruções. Para células desnecessárias, use o texto NA.
 
-> Cuidado: Tenha cuidado para não sobrescrever sua tabela de problemas existente. Se você preencheu sua tabela de problemas, sobrescrevendo-a pelo comando **Create Problems Table** irá apagar o seu trabalho. Para contornar esse problema, adicione ou remova variáveis na tabela de problemas para refletir as variáveis presentes no modelo de grafo. Se você não tiver certeza de quais variáveis estão presentes, gere uma nova tabela de problemas com um nome diferente e compare-a com a original.
+> Cuidado: Tenha cuidado para não sobrescrever sua tabela de problemas existente. Se você preencheu sua tabela de problemas, sobrescrever utilizando o comando **Create Problems Table** irá apagar o seu trabalho. Para contornar esse inconveniente, adicione ou remova variáveis na tabela de problemas para refletir as variáveis presentes no modelo de grafo. Se você não tiver certeza de quais variáveis estão presentes, gere uma nova tabela de problemas com um nome diferente e compare-a com a original.
