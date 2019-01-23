@@ -5,7 +5,7 @@
 1. [Fluxo de trabalho para produção em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#fluxo-de-trabalho-para-produ%C3%A7%C3%A3o-em-massa)
 2. [Insira variáveis para criar um modelo BRD (grafo de comportamento) no CTAT](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#insira-vari%C3%A1veis-para-criar-um-modelo-brd-grafo-de-comportamento-no-ctat)
     1. [Definir variáveis no arquivo da interface de estudante em HTML](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#definir-vari%C3%A1veis-no-arquivo-da-interface-de-estudante-em-html)
-    2. [Demonstrar variáveis em uma interface de estudante concluída](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#demonstrar-vari%C3%A1veis-em-um-interface-de-estudante-conclu%C3%ADda)
+    2. [Demonstrar variáveis em uma interface de estudante concluída](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#demonstrar-vari%C3%A1veis-em-uma-interface-de-estudante-conclu%C3%ADda)
 3. [Crie uma tabela de problemas no CTAT](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#crie-uma-tabela-de-problemas-no-ctat)
 4. [Inserindo entradas na tabela de problemas](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#inserindo-entradas-na-tabela-de-problemas)
 5. [Mesclando a tabela de problemas e o modelo BRD para produzir BRDs de produção em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#mesclando-a-tabela-de-problemas-e-o-modelo-brd-para-produzir-brds-de-produ%C3%A7%C3%A3o-em-massa)
