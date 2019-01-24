@@ -7,7 +7,7 @@
    1. [Correspondência de entrada](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#correspond%C3%AAncia-de-entrada)
    2. [Ações executadas pelo estudante e pelo tutor](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#a%C3%A7%C3%B5es-executadas-pelo-estudante-e-pelo-tutor)
    3. [Ordenação de restrições](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#ordena%C3%A7%C3%A3o-de-restri%C3%A7%C3%B5es)
-   4. [Etapas opcionais e mínimo/máximo de transversais](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#etapas-opcionais-e-m%C3%ADnimom%C3%A1ximo-de-transversais)
+   4. [Etapas opcionais e mínimo/máximo de transversais](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#etapas-opcionais-e-m%C3%ADnimom%C3%A1ximo-transversais)
 4. [Anotar](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#anotar)
    1. [Dicas](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#dicas)
    2. [Comentários](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#coment%C3%A1rios)
@@ -142,11 +142,11 @@ As etapas executadas pelo tutor são abordadas com mais detalhes em [Interfaces 
 
 ### Ordenação de restrições
 
-Em uma atividade de tutor, você pode especificar quais etapas de solução de problemas surgem antes de outras etapas. Em que ordem (se houver) as etapas corretas devem ser concluídas pelo aluno?
+Em uma atividade do tutor, você pode especificar quais as etapas de solução surgem antes de outras. Em que ordem (se houver) as etapas corretas devem ser concluídas pelo aluno?
 
-Você pode especificar restrições de ordenação no CTAT agrupando as etapas e especificando se cada grupo de etapas pode ser concluído em qualquer ordem ou ordem sequencial. Além disso, você pode aninhar grupos de etapas. Usando essas ferramentas básicas, você pode construir restrições complexas de ordem de etapas em seu tutor.
+Você pode especificar restrições de ordenação no CTAT agrupando as ações e especificando se cada grupo de etapas pode ser concluído em qualquer ordem ou em uma ordem sequencial. Além disso, você pode aninhar grupos de etapas. Usando essas ferramentas básicas, você pode construir restrições complexas na ordenação de etapas em seu tutor.
 
-O exemplo mais básico de uma restrição de ordenação é quando todas as etapas de um problema ou atividade formam um único grupo de etapas e esse grupo é *ordered* (ordenado) ou *unordered* (não ordenado). Quando você cria um novo grafo de comportamento, todas as etapas são consideradas parte desse grupo por padrão.
+O exemplo mais básico de uma restrição de ordenação é quando todas as ações de um problema ou atividade formam um único grupo de etapas, e esse grupo é *ordered* (ordenado) ou *unordered* (não ordenado). Quando você cria um novo grafo de comportamento, todas as etapas são consideradas parte desse grupo por padrão.
 
 A janela *Group Editor* (mostrada abaixo à esquerda) é usada para criar grupos e especificar restrições de ordenação.
 
@@ -155,40 +155,42 @@ A janela *Group Editor* (mostrada abaixo à esquerda) é usada para criar grupos
 
 #### Para criar um grupo de etapas (links):
 
-1. Selecione links do grafo de comportamento segurando CTRL ou SHIFT e clicando em cada um dos links (as setas). (Como alternativa, você pode clicar e arrastar para desenhar uma caixa delimitadora em torno dos links desejados.)
+1. Selecione links do grafo de comportamento segurando **CTRL** ou **SHIFT**, e clique em cada um dos links (as setas). (Como alternativa, você pode clicar e arrastar para desenhar uma caixa delimitadora em torno dos links desejados.)
 2. No *Group Editor*, clique em **Create Group**. Digite um nome para o seu grupo.
 
 #### Para adicionar ou remover links de um grupo:
 
-1. No *Group Editor*, selecione o grupo para modificar.
-2. Selecione links no grafo de comportamento para adicionar ou remover.
+1. No *Group Editor*, selecione o grupo que será modificado.
+2. Selecione os links no grafo de comportamento que serão adicionados ou removidos.
 3. No *Group Editor*, clique em **Add/Remove Links**.
 
-No editor de grupos você também pode renomear um grupo, excluir um grupo ou escolher se ele deve ser visualizado no grafo de comportamento (*Displayed On Graph*).
+No *Group Editor* você também pode renomear e excluir um grupo, ou escolher se ele deve ser visualizado no grafo de comportamento (*Displayed On Graph*).
 
-> Nota: A exclusão de um grupo coloca seus links no grupo acima dele; ele não exclui etapas do grafo de comportamento.
+> Nota: A exclusão realoca os links em um grupo acima dele; ele não exclui etapas do grafo de comportamento.
 
 #### Ordenado ou Desordenado
 
 Um grupo de etapas pode ser ordenado ou não.
 
-**Ordered (ordenado)**: O aluno deve executar toda a série de etapas na ordem em que aparecem no grafo, desde o nó do estado inicial até a etapa final, para que o comportamento de solução de problemas seja considerado correto.
+**Ordered (ordenado)**: O aluno deve executar uma série de etapas na ordem em que elas aparecem no grafo, desde o nó *start state* até a etapa final, para que o comportamento de solução do problema seja considerado correto.
 **Unordered (não ordenado)**: o aluno pode executar as etapas em qualquer ordem para que o comportamento seja considerado correto.
 
-Grupos ordenados e não ordenados são visualizados no grafo de comportamento atual como retângulos e ovais, respectivamente.
+Grupos ordenados e não ordenados são visualizados no grafo de comportamento atual como retângulos e elipses, respectivamente.
 
-![Visualização do grafo de comportamento das restrições de ordenação em grupos de etapas.](https://camo.githubusercontent.com/de32d9065e57d076b48ee8610e511431d542d72a/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f67726f7570732d626f7865732e706e67)
-##### Figura 4: Visualização do grafo de comportamento das restrições de ordenação em grupos de etapas.
+![Visualização de um grafo de comportamento com restrições de ordenação em grupos de etapas.](https://camo.githubusercontent.com/de32d9065e57d076b48ee8610e511431d542d72a/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f67726f7570732d626f7865732e706e67)
+##### Figura 4: Visualização de um grafo de comportamento com restrições de ordenação em grupos de etapas.
 
-Um grupo de etapas é "reenterable” (reentrável) ou "not reenterable” (não reentrável). "Reenterable" significa que, uma vez que o aluno comece a trabalhar em uma etapa do grupo, o aluno pode "sair" desse grupo de etapas para trabalhar em outras pessoas, retornando a ele (reinserindo-o) mais tarde. Se um grupo for "not reenterable”, o aluno   deve completar esse grupo de etapas depois que ela iniciar.
+Um grupo de etapas pode ser "reenterable” (reentrável) ou "not reenterable” (não reentrável). 
 
-Outra maneira de pensar sobre "not reenterable” é a frase "você começa, você terminar": se você começar a trabalhar sobre este grupo de passos, você tem que terminar trabalhando em todos, se eles antes que você possa seguir em frente.
+"Reenterable" significa que, uma vez que o aluno comece a trabalhar em uma etapa do grupo, ele pode "sair" desse grupo para executar outras ações e retornar (reinserir-se) mais tarde. Se um grupo for "not reenterable”, o aluno deve completar o grupo de etapas após o início.
+
+Outra maneira de pensar sobre "not reenterable” é a frase "você começa, você terminar": se você começar a executar um grupo de etapas, deve finalizá-las para seguir em frente.
 
 Experimente as restrições de ordenação em seu tutor, modificando as configurações *ordered/unordered* e *reenterable* para cada grupo.
 
-Tente combinar restrições de pedidos com [etapas opcionais]( https://github.com/CMUCTAT/CTAT/wiki/Example-tracing-Tutors#optional-steps-and-minimum-maximum-traversals), [fórmulas](https://github.com/CMUCTAT/CTAT/wiki/Using-Formulas), e/ou outros tipos de [correspondência de entrada do aluno](https://github.com/CMUCTAT/CTAT/wiki/Example-tracing-Tutors#input-matching).
+Tente combinar restrições de ordenações com [etapas opcionais](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#etapas-opcionais-e-m%C3%ADnimom%C3%A1ximo-de-transversais), [fórmulas](https://github.com/CMUCTAT/CTAT/wiki/Using-Formulas), e/ou outros tipos de [correspondência de entrada do aluno](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#correspond%C3%AAncia-de-entrada).
 
-### Etapas opcionais e mínimo/máximo de transversais
+### Etapas opcionais e mínimo/máximo transversais
 
 Você pode definir um número mínimo e / ou máximo de vezes que uma etapa deve ser executada por um aluno. O CTAT refere-se a esses eventos como "travessias" - isto é, uma partida bem sucedida, pelo tutor, na ação de um aluno.
 Por padrão, os percursos mínimos e máximos para uma etapa são definidos como "1": o aluno deve executar a etapa uma vez, mas não mais de uma vez. Você pode usar esse recurso para designar uma etapa como opcional, definindo suas travessias mínimas necessárias para "0".
