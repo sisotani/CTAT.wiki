@@ -192,34 +192,35 @@ Tente combinar restrições de ordenações com [etapas opcionais](https://githu
 
 ### Etapas opcionais e mínimo/máximo transversais
 
-Você pode definir um número mínimo e / ou máximo de vezes que uma etapa deve ser executada por um aluno. O CTAT refere-se a esses eventos como "travessias" - isto é, uma partida bem sucedida, pelo tutor, na ação de um aluno.
-Por padrão, os percursos mínimos e máximos para uma etapa são definidos como "1": o aluno deve executar a etapa uma vez, mas não mais de uma vez. Você pode usar esse recurso para designar uma etapa como opcional, definindo suas travessias mínimas necessárias para "0".
+Você pode definir o número mínimo e/ou máximo de vezes que uma etapa deve ser executada pelo aluno. O CTAT refere-se a esses eventos como "travessias" - isto é, uma combinação bem sucedida da ação realizada pelo aluno.
+Por padrão, os percursos mínimos e máximos para uma etapa são definidos como "1": o aluno deve executar a etapa uma vez, mas não mais de uma vez. Você pode usar esse recurso para designar uma etapa como opcional, definindo as travessias mínimas necessárias para "0".
 
-Os percursos mínimos e máximos podem ser definidos em qualquer etapa de ação correta ou sub-ótima em um tutor rastreador de padrões.
+Os percursos mínimos e máximos podem ser definidos no tutor rastreador de padrões em qualquer etapa de ação correta ou subótima.
 
 #### Para definir percursos mínimos e máximos:
 
-1. Clique no rótulo de ação de um link em um grafo de comportamento e selecione **Set min/max traversals**.
+1. Clique no rótulo *action* de um link em um grafo de comportamento e selecione **Set min/max traversals**.
 2. Modifique os valores e pressione Ok.
-Teste seu tutor para ver se a mudança tem o efeito desejado no comportamento do seu tutor.
+
+Teste para ver se a mudança causou o efeito desejado no comportamento do seu tutor.
 
 ## Anotar
 
-Grafos de comportamento podem ser anotados com dicas, feedback e habilidades.
+Grafos de comportamento podem ser anotados com dicas, feedback e *skills* (habilidades).
 
 ### Dicas
 
-Quando um aluno solicita uma dica, a primeira dica (de nível superior) do link relevante é exibida. Um link pode ter vários níveis de dicas, onde cada solicitação de sugestão sucessiva do aluno exibe o próximo nível de sugestão.
+Quando um aluno solicita uma sugestão, a primeira dica (de nível superior) do link relevante é exibida. Um link pode ter vários níveis de dicas, onde cada solicitação sucessiva do aluno exibe o próximo nível de sugestão.
 
-> Dica: A última sugestão é comumente de baixo para fora, uma sugestão que informa o estudante da resposta correta para que eles possam continuar. Essa abordagem, no entanto, pode facilitar o "jogo" dos alunos do sistema de tutoria, clicando na dica final de cada etapa do problema.
+> Dica: A última dica é comumente uma *bottom out* (o ponto mais baixo da cadeia), ou seja, informa ao estudante a resposta correta para que ele possa continuar. Essa abordagem, no entanto, pode facilitar muito o processo de tutoria para os estudantes, que podem clicar na dica final de cada etapa do problema para obter a resposta.
 
-> Nota: Apenas os links de ação corretos podem ter dicas associadas a eles. Se você alternar o tipo de ação de um link de ação correto para um dos outros tipos, você será solicitado a escolher o que fazer com as dicas existentes - você pode convertê-las em mensagens com erros (bug) ou removê-las do link.
+> Nota: Apenas os links de ação correta podem ter dicas associadas a eles. Se você alternar o tipo de ação de um link, de correta para um dos outros tipos, você será solicitado a escolher o que fazer com as dicas existentes - você pode convertê-las em mensagens de erro (*buggy*) ou removê-las do link.
 
 #### Para definir dicas para um link de ação correta:
 
 1. Clique em um link de ação correta na janela *Graph*.
 2. Selecione **Edit Hint and Success Messages**.
-3. Insira as dicas nas áreas de texto da mensagem de dicas. Como alternativa, você pode copiar dicas de outro link ou regra selecionando o link ou o nome da regra nas caixas suspensas na parte inferior da tela da caixa de diálogo **Edit Hint and Success Messages**.
+3. Insira as dicas nas áreas de texto da mensagem. Como alternativa, você pode copiar dicas de outro link ou regra, selecionando o link ou o nome da regra nas caixas suspensas na parte inferior da tela do diálogo **Edit Hint and Success Messages**.
 4. (Opcional) Clique **Add Hint Level** para definir mais de três níveis de sugestões.
 5. Clique em *Done*.
 
@@ -228,73 +229,73 @@ Quando um aluno solicita uma dica, a primeira dica (de nível superior) do link 
 
 ### Comentários
 
-O feedback para uma ação do aluno pode ser especificado em todos os tipos de links. É dado depois que uma ação do aluno é 
+O feedback para uma ação do aluno pode ser especificado em todos os tipos de links. É dado depois que uma ação é 
 avaliada pelo tutor.
 
-Para links de ação corretos, o feedback é uma mensagem de sucesso. Para uma ação incorreta ou sub-ótima, o feedback é uma mensagem de erro ("buggy").
+Para links de ação correta, o feedback é uma mensagem de sucesso. Para uma ação incorreta ou subótima, o feedback é uma mensagem de erro (*buggy*).
 
 #### Para definir uma mensagem de sucesso:
 
 1. Clique em um link de ação correta na janela *Graph*.
 2. Selecione **Edit Hint and Success Messages**.
 3. Clique em **More Options**.
-4. Digite uma mensagem de sucesso na área de texto **Please Edit Success Message**.
+4. Digite uma mensagem na área de texto **Please Edit Success Message**.
 5. (Opcional) Escolha se a mensagem de sucesso deve ou não ser copiada para links com **a)** a mesma seleção/ação/ entrada, e/ou **b)** a mesma regra de produção.
 6. Clique em *Done*.
 
 #### Para definir uma mensagem de “buggy” (erro):
 
-1. Clique em um link de ação incorreto ou sub-ótimo na janela *Graph*.
+1. Clique em um link de ação incorreta ou subótima na janela *Graph*.
 2. Selecione **Edit Bug Message**.
-3. Digite uma mensagem de erro (bugs) na área de texto da caixa de diálogo. Como alternativa, você pode copiar a mensagem com bugs de outro link no grafo, selecionando a descrição do link na caixa suspensa.
-4. (Opcional) Escolha se deseja ou não copiar a mensagem com bugs para todos os links com a mesma seleção/ação/entrada.
+3. Digite uma mensagem na área de texto da caixa de diálogo. Como alternativa, você pode copiar a mensagem de erro de outro link no grafo, selecionando a descrição do link na caixa suspensa.
+4. (Opcional) Escolha se deseja ou não copiar a mensagem de erro para todos os links com a mesma seleção/ação/entrada.
 5. Clique em OK.
 
 ![]( https://camo.githubusercontent.com/c7ae034853df17e34cd120fb7c39f5909048c905/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469745f62756767795f6d6573736167652e706e67)
 
 ### Habilidades
 
-Cada link em um grafo de comportamento pode ter qualquer número de rótulos de *skills* (habilidades) associadas a ele. Um rótulo de habilidade é uma tag usada para descrever um conhecimento adquirido associado a uma etapa (link) no grafo. 
+Links em um grafo de comportamento podem ter qualquer número de rótulos de *skills* (habilidades) associadas a ele. Um rótulo de habilidade é uma tag usada para descrever um conhecimento adquirido associado a uma etapa (link) no grafo. 
 
-Quando aplicados consistentemente a etapas de um problema, os rótulos de habilidades facilitam muitos tipos de análise sobre os dados gerados pelo uso do tutor pelos alunos. Tal análise baseada em componentes do conhecimento pode ser realizada usando o **PSLC DataShop**, uma aplicação web que facilita o aprendizado de pesquisas científicas através de relatórios e consultas avançadas. Usando o DataShop você pode facilmente produzir curvas de aprendizado e outros relatórios a partir de dados de log codificados com rótulos de componentes de conhecimento.
+Quando aplicados consistentemente às etapas de um problema, os rótulos de habilidades facilitam muitos a análise de dados gerados pelo aluno ao usar o tutor. Uma análise baseada em componentes de habilidades pode ser realizada usando o **PSLC DataShop**, uma aplicação web que facilita o aprendizado de pesquisas científicas através de relatórios e consultas avançadas. Usando o DataShop você pode facilmente produzir curvas de aprendizado e outros relatórios a partir de dados de log codificados com rótulos de componentes de conhecimento.
 
-Para coletar esses dados para análise posterior, o registro deve ser ativado para o tutor. Leia [Log e Implantação](https://github.com/CMUCTAT/CTAT/wiki/Logging-Documentation) para obter instruções sobre como configurar e ativar o registro, incluindo o registro no PSSDataShop .
+Para coletar esses dados para análise posterior, o registro (*log*) deve estar ativado para o tutor. Leia [Log e Implantação](https://github.com/CMUCTAT/CTAT/wiki/Logging-Documentation) para obter instruções sobre como configurar e ativar o registro, incluindo o *log* no PSSDataShop .
 
-> Nota: Se os rótulos do componente de conhecimento não estiverem visíveis no grafo, clique em **Graph > Show Skill Labels**.
+> Nota: Se os rótulos do componente *skill* não estiverem visíveis no grafo, clique em **Graph > Show Skill Labels**.
 
-#### Para associar um componente de conhecimento (habilidade) a uma etapa:
+#### Para associar um componente *skill* (habilidade) a uma etapa:
 
-1. Clique uma vez na habilidade padrão ("unnamed") ou em outra habilidade existente que você gostaria de alterar.
+1. Clique uma vez na habilidade padrão ("unnamed") ou em outra existente que você gostaria de alterar.
 2. Selecione **Edit Skill Name**.
-3. No diálogo **Edit Skill Name** (figura abaixo), insira um novo nome de habilidade na caixa suspensa ou selecione um nome de habilidade existente no menu suspenso.
+3. No diálogo **Edit Skill Name** (figura abaixo), insira um novo nome de habilidade na caixa suspensa ou selecione um nome existente no menu suspenso.
 4. (Opcional) Digite um novo nome de conjunto de habilidades ou selecione um existente no menu suspenso.
 5. Clique OK.
 
 ![Diálogo Edit Skill Name]( https://camo.githubusercontent.com/87ba48e16055d069427da987971145d702e9adfc/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469745f736b696c6c5f6e616d655f6775692e706e67)
 ##### Figura: Diálogo *Edit Skill Name*
 
-#### Para desassociar um componente de conhecimento de uma etapa:
+#### Para desassociar um componente de habilidade de uma etapa:
 
-1. Clique uma vez no componente de conhecimento que você deseja desassociar da etapa.
-2. Selecione **Delete Skill Name from Link**. Você será perguntado se deseja ou não excluir o nome da habilidade.
-3. Clique em *Yes* para remover o nome da habilidade do link; Para deixar a associação de habilidades como está, clique em *No*.
+1. Clique uma vez no componente *skill* que você deseja desassociar da etapa.
+2. Selecione **Delete Skill Name from Link**. Será perguntado se você deseja ou não excluir o nome da habilidade.
+3. Clique em *Yes* para remover o nome da habilidade do link; para deixar a associação de habilidades como está, clique em *No*.
 
-Com os rótulos dos componentes de conhecimento aplicados, você pode visualizar uma matriz de uso do componente de conhecimento por problema.
+Com os rótulos dos componentes de habilidade aplicados, você pode visualizar uma matriz de *skills* por problema.
 
-#### Para visualizar uma matriz de componente de conhecimento:
+#### Para visualizar uma matriz de componentes de habilidade:
 
 1. Selecione **Windows > Skill Matrix**.
-2. Selecione um diretório contendo problemas para digitalizar.
+2. Selecione um diretório contendo os problemas que serão analisados.
 3. Clique **Open** para exibir a matriz de habilidades para os problemas que você selecionou.
 
-A *Skill Matrix* (matriz de habilidades, foto abaixo) mostra nomes de problemas verticalmente ao longo do lado esquerdo da tabela e nomes de habilidades horizontalmente na parte superior. Como os nomes das habilidades geralmente são longos, identificadores abreviados são usados (S1, S2 ...) para representar habilidades; estes são definidos abaixo da tabela. Os números na tabela são contagens do número de vezes que cada habilidade aparece em cada problema.
+A *Skill Matrix* (matriz de habilidades, foto abaixo) mostra os nomes dos problemas verticalmente (ao longo do lado esquerdo da tabela) e os nomes das habilidades horizontalmente (na parte superior). Como os nomes das habilidades geralmente são longos, identificadores abreviados são usados (S1, S2 ...) na representação; eles são definidos abaixo da tabela. Os números na tabela são a contagem do número de vezes que cada habilidade aparece em cada problema.
 
 ![Skill Matrix](https://camo.githubusercontent.com/e0d08a199e6a75262ac60d4b50f16b871c95e8bb/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f736b696c6c5f6d61747269782e706e67)
 ##### Figura: Skill Matrix (Matriz de Componentes de Conhecimento)
 
 ## Testar
 
-A qualquer momento durante a criação do tutor, você pode testar o comportamento do seu tutor rastreador de padrões. Para fazer isso, verifique se **Tutor Type** está definido como *Example-tracing Tutor* e o **Author Mode** é Test Tutor (veja a figura abaixo).
+A qualquer momento durante a criação, você pode testar o comportamento do seu tutor rastreador de padrões. Para fazer isso, verifique se **Tutor Type** está definido como *Example-tracing Tutor* e o **Author Mode** é *Test Tutor* (veja a figura abaixo).
 
 ![Tutor Type e Author Mode para testar um tutor rastreador de padrões](https://camo.githubusercontent.com/1dc8639bc9331841bf7733c90d7a88ee25e34aab/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f65742d74742e706e67)
 ##### Figura: *Tutor Type* e *Author Mode* para testar um tutor rastreador de padrões
@@ -305,4 +306,4 @@ Para pular para um estado do problema - parcialmente resolvido, por exemplo - cl
 
 Para redefinir o problema, clique no estado inicial do grafo de comportamento (o primeiro nó no grafo).
 
-Mudar o feedback do tutor e as mensagens de dicas pode ser feito no modo **Test Tutor**. Para demonstrar um novo comportamento para o problema, você precisará alternar para o modo **Demonstrate**.
+É possível mudar o feedback do tutor e as mensagens de dicas no modo **Test Tutor**. Para demonstrar um novo comportamento para o problema, você precisará alternar para o modo **Demonstrate**.
