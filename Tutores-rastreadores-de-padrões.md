@@ -16,69 +16,69 @@
 
 ## Visão geral
 
-Esta seção irá guiá-lo pelas principais fases de criação de um tutor rastreador de padrões com CTAT. Para um tutorial completo baseado em exemplos, consulte [Criando um tutor rastreador de padrões para adição de frações]( https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es).
+Esta seção irá guiá-lo pelas principais fases de criação de um tutor rastreador de padrões (*example-tracing tutor*) no CTAT. Para um tutorial completo baseado em exemplos, consulte [Criando um tutor rastreador de padrões para adição de frações](https://github.com/sisotani/CTAT/wiki/Criando-um-tutor-rastreador-de-padr%C3%B5es).
 
 Existem quatro fases principais para a criação de um tutor rastreador de padrões:
 
-1. **Demonstrar**: Na interface de estudante, defina o estado inicial e demonstre exemplos de comportamento correto e incorreto para cada problema que os alunos serão tutelados. Formas alternativas de resolver um problema são registradas como caminhos separados no grafo.
+1. **Demonstrar**: Na interface de estudante, defina o estado inicial e demonstre exemplos de comportamento correto e incorreto para cada problema. Formas alternativas de resolver um problema são registradas como caminhos separados no grafo.
 
-2. **Generalizar**: Defina maneiras para que o grafo do problema possa reconhecer um intervalo mais amplo de comportamento. Os métodos para isso incluem a especificação de restrições de ordenação, para que os alunos possam resolver um problema em ordens diferentes daquelas em que ele foi demonstrado; melhorando a “correspondência”, para generalizar as condições sob as quais uma etapa demonstrada é correspondida; e marcar determinados passos (links) no grafo como opcional.
+2. **Generalizar**: Defina maneiras para que o grafo do problema possa reconhecer um intervalo mais amplo de comportamento. Os métodos para isso incluem a especificação de restrições de ordenação, para que os alunos possam resolver um problema em ordens diferentes daquelas em que ele foi demonstrado; melhorando a “correspondência”, para generalizar as condições sob as quais uma etapa demonstrada é correspondida; e marcando determinados passos (links) no grafo como opcional.
 
-3. **Anotar**: Defina dicas para ações corretas do aluno, feedback para erros do aluno e mensagens de sucesso para ações corretas. Associar componentes do conhecimento, partes do conhecimento adquirido, com etapas no grafo, e visualizar uma matriz de componente de conhecimento da ocorrência de componente de conhecimento por problema.
-,
-4. **Testar**: Use o tutor, desempenhando o papel de estudante tentando resolver o problema. Se possível, coloque o tutor em campo com um usuário ou um número de usuários para obter feedback com antecedência e frequência.
+3. **Anotar**: Defina dicas para ações corretas do aluno, feedback para erros e mensagens de sucesso para ações corretas. Associe componentes de instrução, partes do conhecimento adquirido com etapas no grafo, e visualize uma matriz de componentes de conhecimento por problema.
+
+4. **Testar**: Use o tutor, desempenhando o papel de estudante tentando resolver o problema. Se possível, coloque o tutor em uso com um usuário (ou um número de usuários) para obter o feedback com antecedência e frequência.
 
 > Nota: Ao trabalhar com um tutor rastreador de padrões, defina o *Tutor Type* para **Example-tracing Tutor**.
 
 ## Demonstrar
 
-A criação de um único problema é feita demonstrando (executando) ações de solução de problemas. Durante essa fase de criação, você normalmente terá o grafo mostrado no CTAT, juntamente com uma interface do aluno com a qual você irá interagir.
+A criação de um único problema é feita demonstrando (executando) ações de solução de problemas. Durante essa fase de criação, você normalmente terá o grafo mostrado no CTAT, juntamente com uma interface de estudante com a qual você irá interagir.
 
-### Para definir um estado inicial do problema (o estado inicial):
+### Para definir um estado inicial do problema (o *start state*):
 
 1. Selecione **File > New > New Graph**.
-2. Definir o *Author Mode* para **Set Start State**.
-3. Na interface do aluno, insira valores e/ou manipule a interface para representar o estado inicial desse problema.   Nota: Depende da sua interface.
+2. Defina o *Author Mode* para **Set Start State**.
+3. Na interface do aluno, insira valores e/ou manipule a interface para representar o estado inicial desse problema.
 4. Selecione **Graph > Create Start State**.
 
-Depois de criar um estado inicial para o problema, você pode demonstrar etapas de solução de problemas.
+Depois de criar um estado inicial, você pode demonstrar as etapas de solução de problemas.
 
-### Para demonstrar etapas de solução de problemas:
+### Para demonstrar as etapas de solução de problemas:
 
-1. Definir o *Author Mode* para **Demonstrate**.
-2. Interaja com a interface do aluno. Cada ação será registrada como uma etapa no grafo de comportamento exibido na janela do grafo.
+1. Defina o *Author Mode* para **Demonstrate**.
+2. Interaja com a interface de estudante. Cada ação será registrada como uma etapa no grafo de comportamento exibido na janela *Graph*.
 
 ### Para definir um estado arbitrário como o estado inicial do aluno:
 
-1. Clique com o botão direito do mouse (Windows) ou Control + Clique (Mac) em um estado no grafo de comportamento que represente um ponto no problema em que o aluno deve começar a trabalhar.
-2. Selecione **Start State**. Esse estado, como aparece na interface do aluno, será o estado que o aluno vê quando iniciar o problema.
-   > Dica: Definir um estado diferente do primeiro estado no grafo para ser o "estado inicial" pode ser usado para fornecer problemas parcialmente trabalhados ou para executar etapas não orientadas que modificam a interface do aluno. (Leia   [Interfaces Dinâmicas](https://github.com/CMUCTAT/CTAT/wiki/Dynamic-Interfaces) para saber mais sobre como definir etapas não supervisionadas.
+1. Clique com o **Botão direito do mouse** (Windows) ou **CTRL + Clique** (Mac) em um estado no grafo de comportamento que represente o ponto no problema em que o aluno deve começar a trabalhar.
+2. Selecione **Start State**. Esse estado, como aparece na interface do aluno, será o *start state* que o aluno visualizará quando iniciar o problema.
+   > Dica: Definir um estado diferente do primeiro estado no grafo (para ser o "start state") pode ser usado para fornecer problemas parcialmente desenvolvidos ou para executar etapas não orientadas que modificam a interface de estudante. (Leia   [Interfaces Dinâmicas](https://github.com/CMUCTAT/CTAT/wiki/Dynamic-Interfaces) para saber mais sobre como definir etapas não supervisionadas.
 
-Geralmente, você demonstrará um caminho de solução correto e preferido e revisará os estados no grafo para adicionar equívocos comuns aos alunos na forma de ações incorretas e sub-ótimas, bem como caminhos corretos alternativos. Para pular para um estado no grafo, clique no nó do estado.
+Geralmente, você demonstrará um caminho de solução correto e preferível, e revisará os estados no grafo para adicionar equívocos comuns na forma de ações incorretas e subótimas, bem como caminhos corretos alternativos. Para pular para um estado no grafo, clique no nó do estado desejado.
 
 > Nota: Ao demonstrar as etapas, os links são sempre adicionados ao estado atual (o estado no grafo com o texto em negrito e contorno).
 
-Quando no modo *Demonstrate*, todas as etapas são inicialmente criadas como links "Correct Action" (ação correta). Para marcar uma ação como incorreta ou abaixo do ideal, clique com o botão direito no rótulo do link e selecione a opção no menu **Change Action Type**.
+No modo *Demonstrate*, todas as etapas são inicialmente criadas como links de "Correct Action" (ação correta). Para marcar uma ação como incorreta ou abaixo do ideal, clique com o botão direito no rótulo do link e selecione a opção no menu **Change Action Type**.
 
-O último passo de uma demonstração deve ser um passo de conclusão, isto é, um passo em que o aluno sinaliza a conclusão do problema pressionando o botão de conclusão (*Done*).
+O último passo de uma demonstração deve ser a etapa de conclusão, isto é, um passo em que o aluno sinaliza a conclusão do problema pressionando o botão *Done*.
 
-Salve seu grafo selecionando **File > Save Graph As**.
+Salve seu grafo selecionando a opção **File > Save Graph As**.
 
 ## Generalizar
 
-Você pode generalizar um grafo completo para considerar várias estratégias de solução de problemas, bem como uma variedade de entradas de alunos e ordem de etapas. Ao generalizar, você está adicionando flexibilidade a uma única estrutura de grafo para permitir uma maior variedade de comportamentos dos alunos.
+Você pode generalizar um grafo completo para considerar várias estratégias de solução de problemas, bem como uma variedade de entradas e ordem de etapas. Ao generalizar, você está adicionando flexibilidade a uma única estrutura de grafo para permitir uma maior variedade de comportamentos dos alunos.
 
 Generalizar um grafo de comportamento permite:
 
-* Especificar um intervalo ou conjunto de valores de entrada do aluno para corresponder em uma determinada etapa;
+* Especificar um intervalo ou conjunto de valores de entrada para corresponder em uma determinada etapa;
 * Habilitar o tutor para executar algumas etapas;
 * Restringir a ordem em que as etapas devem ser executadas pelo aluno.
 
 ### Correspondência de entrada
 
-Em um tutor rastreador de padrões, cada ação executada por um aluno é comparada pelo tutor ao conjunto de ações potenciais descritas no grafo. Especificamente, o tutor compara a "selection" (nome do componente), "action" (tipo de interação) e "input" (valor inserido) do aluno com aqueles nos links do grafo. Se essa comparação é contra todos os links no grafo ou um subconjunto específico de links depende das restrições de ordenação do grafo (consulte [Ordenação de Restrições](https://github.com/CMUCTAT/CTAT/wiki/Example-tracing-Tutors#ordering-constraints)).
+Em um tutor rastreador de padrões, cada ação executada pelo aluno é comparada com conjunto de ações descritas no grafo. Especificamente, o tutor compara a "selection" (nome do componente), "action" (tipo de interação) e o "input" (valor inserido) do aluno com aqueles nos links do grafo. As restrições de ordenação do grafo determinam se essa comparação é feita com todos os links ou um subconjunto específico de links (consulte [Ordenação de Restrições](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#ordena%C3%A7%C3%A3o-de-restri%C3%A7%C3%B5es)).
 
-Você normalmente edita a correspondência de entrada do aluno para corresponder a um intervalo mais amplo de entrada do aluno (ou seja, além da entrada que você demonstrou), mas também pode generalizar a correspondência na seleção e na ação do componente.
+Você normalmente editará a correspondência de entrada do aluno para corresponder a um intervalo mais amplo (ou seja, além da entrada que você demonstrou), mas também pode generalizar a correspondência na seleção e na ação do componente.
 
 #### Para editar a correspondência de entrada do aluno:
 
@@ -87,56 +87,56 @@ Você normalmente edita a correspondência de entrada do aluno para corresponder
 ![Caixa de diálogo Edit Student Input Matching]( https://camo.githubusercontent.com/75cd54c55d95a809c1cd2a5d0d1a4ecc2bf0eb55/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469745f7361692d65786163742d6d617463682e706e67)
 ##### Figura 1: Caixa de diálogo *Edit Student Input Matching*.
 
-Quando o CTAT compara uma ação do aluno com aquela definida em um link, ele pode fazê-lo com precisão (uma correspondência exata) ou por outro método (por exemplo, uma expressão regular, intervalo, curinga ou qualquer valor). O tipo de comparação é especificado em cada link no grafo. Por padrão, o tipo de comparação é uma   correspondência exata. Outros tipos de correspondência de entrada podem ser especificados para um link:
+Quando o CTAT compara uma ação do aluno com aquela definida em um link, ele pode fazê-lo com precisão (uma correspondência exata) ou por outro método (por exemplo, uma expressão regular, um intervalo, caracteres-curinga ou outro valor). O tipo de comparação é especificado em cada link no grafo. Por padrão, o tipo de comparação é uma correspondência exata. Outros tipos de correspondência de entrada podem ser especificados para um link.
 
-#### Combinação exata 
+#### *Exact Match* (combinação exata) 
 
 O tipo de correspondência padrão. Requer que a seleção, a ação e a entrada do aluno correspondam exatamente ao especificado no link.
 
-#### Qualquer partida 
-Q
-ualquer valor de entrada para a seleção e ação especificadas é considerado uma correspondência.
+#### *Any Match* (qualquer combinação)
 
-#### Jogo da escala 
+Qualquer valor de entrada para a seleção e ação especificadas é considerado uma correspondência.
 
-Um valor dentro do intervalo numérico especificado é considerado uma correspondência. Inclui os valores mínimo e máximo (por exemplo , 0-100 corresponderia às entradas de 0, 2, 10,12 ou 100).
+#### *Range Match* (intervalo de combinação)
 
-#### Jogo de curinga 
+Um valor dentro do intervalo numérico especificado é considerado uma correspondência. Inclui os valores mínimo e máximo (por exemplo, o intervalo 0-100 corresponderia às entradas 0, 2, 10, 12 ou 100).
 
-Um valor que corresponde ao padrão de caractere curinga é considerado uma correspondência. Um *curinga* indica qualquer número de caracteres. Caracteres especiais, como `{`, `\` ou `&` devem ser evitados; para estes, use uma correspondência de expressão regular. Uma expressão curinga pode ser usada para seleção, ação e/ou entrada.
+#### *Wildcard Match* (combinação através de um caracteres-curinga)
+
+Um valor que corresponda a um caractere-curinga padrão será considerado uma combinação válida. Um *wildcard* indica qualquer número de caracteres. Caracteres especiais, como `{`, `\` ou `&` devem ser evitados; para estes, use uma correspondência de expressão regular. Uma expressão de caracteres-curinga pode ser usada para seleção, ação e/ou entrada.
 * Exemplo 1: "* _text" corresponderia a "_text", " this_text " ou "123abc_text".
 * Exemplo 2: "abc*xyz" corresponderia a "abcxyz" ou "abc123xyz".
 
-#### Correspondência de Expressão Regular 
+#### *Regular Expression Match* (combinação através de uma expressão regular)
 
-Um valor que corresponde à expressão regular é considerado uma correspondência. Usa o mecanismo de expressão regular do Java. Uma expressão regular pode ser usada para seleção, ação e/ou entrada. A correspondência de expressão regular é o tipo mais poderoso de correspondência no CTAT.
+Um valor que corresponda a uma expressão regular será considerado uma combinação válida. Use o mecanismo de expressões regulares do Java. Uma expressão regular pode ser usada para seleção, ação e/ou entrada. A correspondência através de uma expressão regular é o tipo mais poderoso de combinação no CTAT.
 
-Abaixo estão seis exemplos que ilustram algumas das convenções de expressões regulares. Para uma referência completa e tutorial, consulte [Lição de Expressão Regular Java da Oracle](http://docs.oracle.com/javase/tutorial/essential/regex/).
+Abaixo estão seis exemplos que ilustram algumas das convenções de expressões regulares. Para uma referência completa e tutorial, consulte o [Tutorial de expressões regulares em Java, da Oracle](http://docs.oracle.com/javase/tutorial/essential/regex/).
 
-* *Exemplo 1*: a expressão regular `^cat$` corresponderia a "cat", mas não "a cat", "cat one" ou "Cat"; o caractere `^` especifica o início de uma linha e `$` especifica o final de uma linha.
-* *Exemplo 2*: a expressão regular `animal.` iria coincidir com "animals" ou "animale", mas não "animal" ou "animales"; o caractere `.` representa qualquer caractere único.
-* *Exemplo 3*: A expressão regular `[THK]im` combinaria com "Tim", "Him" ou "Kim", mas não com "Jim"; qualquer caractere único do conjunto de caracteres entre os colchetes pode ser usado na partida.
-* *Exemplo 4*: a expressão regular `a{3}` corresponderia "aaa" ou "aaaaaa" (corresponderia a isso duas vezes), mas não "aa"; o número entre as chaves especifica o número de vezes que o caractere precedente deve ocorrer para corresponder.
-* *Exemplo 5*: A expressão regular `.*hello` corresponderia a "hi hello", "xhello", ou "hello"; o caractere `*` representa zero ou mais ocorrências do caractere precedente e `.` representa qualquer caractere.
-* *Exemplo 6*: A expressão regular `\d\w\W` corresponderia a "0z!" ou "09@", mas não "b1+" ou "4!!" ; `\d` representa um dígito (0-9), `\w` representa um caractere de palavra (a-zA-Z_0-9) e `\W` representa um caractere sem palavra.
+* *Exemplo 1*: A expressão regular `^cat$` corresponderia a "cat", mas não "a cat", "cat one" ou "Cat"; o caractere `^` especifica o início de uma linha e `$` especifica o final de uma linha.
+* *Exemplo 2*: A expressão regular `animal.` iria coincidir com "animals" ou "animale", mas não "animal" ou "animales"; o caractere `.` representa qualquer caractere único.
+* *Exemplo 3*: A expressão regular `[THK]im` combinaria com "Tim", "Him" ou "Kim", mas não com "Jim"; qualquer caractere único do conjunto entre os colchetes pode ser usado.
+* *Exemplo 4*: A expressão regular `a{3}` corresponderia "aaa" ou "aaaaaa" (*a{3}* duas vezes), mas não "aa"; o número entre as chaves especifica o número de vezes que o caractere precedente deve ocorrer para corresponder.
+* *Exemplo 5*: A expressão regular `.*hello` corresponderia a "hi hello", "xhello", ou "hello"; o caractere `*` representa zero ou mais ocorrências de caractere precedente e `.` representa qualquer caractere.
+* *Exemplo 6*: A expressão regular `\d\w\W` corresponderia a "0z!" ou "09@", mas não a "b1+" ou "4!!" ; `\d` representa um dígito (0-9), `\w` representa um caractere de palavra (a-zA-Z_0-9) e `\W` representa um caractere que não forma palavras.
 
-#### Partida de Fórmula 
+#### *Formula Match* (fórmula para combinações)
 
-Uma expressão que pode calcular um valor (ou conjunto de valores) usado para testar a entrada do aluno. Leia [Generalizando um tutor de tutor rastreador de padrões com fórmulas](https://github.com/CMUCTAT/CTAT/wiki/Using-Formulas).
+É uma expressão que pode calcular um valor (ou conjunto de valores), usada para testar a entrada do aluno. Leia [Generalizando um tutor de tutor rastreador de padrões com fórmulas](https://github.com/CMUCTAT/CTAT/wiki/Using-Formulas).
 
 ### Ações executadas pelo estudante e pelo tutor
 
-A maioria das etapas em um grafo de comportamento são etapas que o aluno deve executar ao usar o tutor. Em certos casos, você pode querer que o próprio tutor realize ações na interface; essas são etapas executadas pelo tutor (também referidas como "tutor-performed actions" ou TPAs).
+A maioria das etapas em um grafo de comportamento correspondem às ações que o aluno deve executar ao utilizar o tutor. Em certos casos, você pode querer que o próprio tutor realize ações na interface; essas serão as etapas executadas pelo tutor (também referidas como "tutor-performed actions" ou TPAs).
 
-Existem dois tipos de etapas executadas pelo tutor:  *evaluated* (avaliada) e *unevaluated* (não avaliada).
+Existem dois tipos de etapas executadas pelo tutor: *evaluated* (avaliada) e *unevaluated* (não avaliada).
 
-* Use as etapas "evaluated" realizadas pelo tutor quando quiser que o tutor insira dados como se o aluno tivesse feito isso. Por exemplo, dado um tutor de adição de fração que requer a conversão de duas frações para usar o mínimo denominador comum, se o aluno inserir corretamente o denominador correto para a primeira conversão, o tutor poderá inserir o denominador correto para a segunda conversão.
-* Use as etapas "unevaluated" realizadas pelo tutor quando quiser que o tutor execute ações na interface do aluno. Por exemplo, talvez você queira ocultar inicialmente um grupo de componentes da interface e mostrá-los somente quando o aluno atingir um determinado ponto no problema.
+* Utilize as etapas "evaluated" quando quiser que o tutor insira dados como se fosse o aluno. Por exemplo, dado um tutor de adição de fração que requer a conversão de duas frações para usar o mínimo denominador comum, se o aluno inserir o denominador correto para a primeira conversão, o tutor poderá inserir o denominador correto para a segunda conversão.
+* Utilize as etapas "unevaluated" quando quiser que o tutor execute ações na interface de estudante. Por exemplo, talvez você queira ocultar inicialmente um grupo de componentes da interface e mostrá-los somente quando o aluno atingir um determinado ponto do problema.
 
-No diálogo **Edit Student Input Matching**, defina o "Actor" para **Tutor** para os TPAs avaliados ou **Tutor (unevaluated)** para TPAs não avaliados.
+No diálogo **Edit Student Input Matching**, defina o "Actor" para **Tutor** (para os TPAs avaliados) ou **Tutor (unevaluated)** (para TPAs não avaliados).
 
-![Configurando o ator para uma etapa executada pelo tutor.](https://camo.githubusercontent.com/e5d3b5a2f969819562b8459785b7d546135c8e3a/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469745f7470612d6163746f72732e706e67)
-##### Figura 2: Configurando o ator para uma etapa executada pelo tutor.
+![Configurando o Actor para etapas executadas pelo tutor.](https://camo.githubusercontent.com/e5d3b5a2f969819562b8459785b7d546135c8e3a/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469745f7470612d6163746f72732e706e67)
+##### Figura 2: Configurando o *Actor* para etapas executadas pelo tutor.
 
 As etapas executadas pelo tutor são abordadas com mais detalhes em [Interfaces Dinâmicas](https://github.com/CMUCTAT/CTAT/wiki/Dynamic-Interfaces).
 
