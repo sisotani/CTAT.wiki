@@ -24,7 +24,7 @@ Existem quatro fases principais para a criação de um tutor rastreador de padr�
 
 2. **Generalizar**: Defina maneiras para que o grafo do problema possa reconhecer um intervalo mais amplo de comportamento. Os métodos para isso incluem a especificação de restrições de ordenação, para que os alunos possam resolver um problema em ordens diferentes daquelas em que ele foi demonstrado; melhorando a “correspondência”, para generalizar as condições sob as quais uma etapa demonstrada é correspondida; e marcando determinados passos (links) no grafo como opcional.
 
-3. **Anotar**: Defina dicas para o aluno, feedback para erros e mensagens de sucesso para ações corretas. Associe componentes de instrução, partes do conhecimento adquirido com etapas no grafo, e visualize uma matriz de componentes de conhecimento por problema.
+3. **Anotar**: Defina dicas para o aluno, feedback para erros e mensagens de sucesso para ações corretas. Associe componentes de instrução, partes do conhecimento adquirido com etapas no grafo, e visualize uma matriz de componentes por problema.
 
 4. **Testar**: Use o tutor, desempenhando o papel de estudante tentando resolver o problema. Se possível, coloque o tutor em uso com um usuário (ou um número de usuários) para obter o feedback com antecedência e frequência.
 
