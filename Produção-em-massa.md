@@ -5,7 +5,7 @@
 1. [Fluxo de trabalho para produção em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#fluxo-de-trabalho-para-produ%C3%A7%C3%A3o-em-massa)
 2. [Insira variáveis para criar um modelo BRD (grafo de comportamento) no CTAT](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#insira-vari%C3%A1veis-para-criar-um-modelo-brd-grafo-de-comportamento-no-ctat)
     1. [Definir variáveis no arquivo da interface de estudante em HTML](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#definir-vari%C3%A1veis-no-arquivo-da-interface-de-estudante-em-html)
-    2. [Demonstrar variáveis em uma interface de estudante concluída](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#demonstrar-vari%C3%A1veis-em-uma-interface-de-estudante-conclu%C3%ADda)
+    2. [Demonstrar variáveis em uma interface de estudante finalizada](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#demonstrar-vari%C3%A1veis-em-uma-interface-de-estudante-finalizada)
 3. [Crie uma tabela de problemas no CTAT](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#crie-uma-tabela-de-problemas-no-ctat)
 4. [Inserindo entradas na tabela de problemas](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#inserindo-entradas-na-tabela-de-problemas)
 5. [Mesclando a tabela de problemas e o modelo BRD para produzir BRDs de produção em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#mesclando-a-tabela-de-problemas-e-o-modelo-brd-para-produzir-brds-de-produ%C3%A7%C3%A3o-em-massa)
@@ -24,7 +24,7 @@ Neste fluxo de trabalho, você irá:
 
 1. Inserir variáveis para criar um modelo BRD (grafo de comportamento) no CTAT.
    1. (Opcional) Definir variáveis no arquivo da interface de estudante em HTML.
-   2. Demonstrar variáveis na interface concluída.
+   2. Demonstrar variáveis na interface finalizada.
 2. Criar uma tabela de problemas no *Authoring Tools*.
 3. Inserir entradas na tabela de problemas via Excel ou um editor de texto simples.
 4. Mesclar a tabela de problemas e o modelo BRD, criando BRDs para produção em massa no CTAT.
@@ -56,7 +56,7 @@ Usando um editor de texto:
 
 ```<div id="statement" class="CTATTextField">%(problem_statement)%</div>```
 
-Quando você cria um estado inicial para seu grafo modelo de produção em massa, com sua interface conectada ao *Authoring Tools* (na seção [demonstrar variáveis em uma interface de estudante concluída](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#demonstrar-vari%C3%A1veis-em-um-interface-de-estudante-conclu%C3%ADda)), as variáveis são armazenadas no grafo. Mesclar seu grafo modelo e a tabela de problemas para gerar o arquivo final **.brd** substitui as variáveis armazenadas no grafo por valores da tabela de problemas. As variáveis são sobrepostas pelos valores no arquivo final **.brd** quando você conecta a interface e o grafo, para que os valores no grafo sejam exibidos ao invés das variáveis.
+Quando você cria um estado inicial para seu grafo modelo de produção em massa, com sua interface conectada ao *Authoring Tools* (na seção [demonstrar variáveis em uma interface de estudante finalizada](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#demonstrar-vari%C3%A1veis-em-um-interface-de-estudante-finalizada)), as variáveis são armazenadas no grafo. Mesclar seu grafo modelo e a tabela de problemas para gerar o arquivo final **.brd** substitui as variáveis armazenadas no grafo por valores da tabela de problemas. As variáveis são sobrepostas pelos valores no arquivo final **.brd** quando você conecta a interface e o grafo, para que os valores no grafo sejam exibidos ao invés das variáveis.
 
 Definindo em um editor de texto uma variável de produção em massa para itens em uma caixa de combinação (*combo box*):
 
@@ -69,9 +69,9 @@ Uma alternativa para inserir variáveis diretamente na interface de estudante é
 
 Consulte a documentação de componentes HTML individuais para obter detalhes sobre o uso de variáveis de produção em massa e as ações da interface que são suportadas para as etapas executadas pelo tutor.
 
-### Demonstrar variáveis em uma interface de estudante concluída
+### Demonstrar variáveis em uma interface de estudante finalizada
 
-Nesta fase de produção em massa, você demonstrará o comportamento do seu tutor rastreador de padrão usando uma interface concluída. Em vez de criar o conteúdo das mensagens de dica e erro, habilidades e entrada correta e incorreta do aluno, você irá inserir variáveis para esses valores. Para as etapas a seguir, concentre-se em criar um grafo de comportamento que possa ser aplicado a vários problemas semelhantes.
+Nesta fase de produção em massa, você demonstrará o comportamento do seu tutor rastreador de padrão usando uma interface finalizada. Em vez de criar o conteúdo das mensagens de dica e erro, habilidades e entrada correta e incorreta do aluno, você irá inserir variáveis para esses valores. Para as etapas a seguir, concentre-se em criar um grafo de comportamento que possa ser aplicado a vários problemas semelhantes.
 
 > Nota: As etapas a seguir descrevem a criação de um novo modelo de grafo de comportamento a partir do zero. Para modificar um grafo de comportamento existente, consulte [Para modificar um grafo de comportamento existente para uso com produção em massa](https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa#para-modificar-um-grafo-de-comportamento-existente-para-uso-com-produ%C3%A7%C3%A3o-em-massa) abaixo.
 
