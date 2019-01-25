@@ -101,7 +101,7 @@ Qualquer valor de entrada para a seleção e ação especificadas é considerado
 
 Um valor dentro de intervalo numérico especificado é considerado uma correspondência. Inclui os valores mínimo e máximo (por exemplo, o intervalo 0-100 corresponderia às entradas 0, 2, 10, 12 ou 100).
 
-#### *Wildcard Match* (combinação através de um caracteres-curinga)
+#### *Wildcard Match* (combinação através de caracteres-curinga)
 
 Um valor que corresponda a um caractere-curinga padrão será considerado uma combinação válida. Um *wildcard* indica qualquer número de caracteres. Caracteres especiais, como `{`, `\` ou `&` devem ser evitados; para estes, use uma correspondência de expressão regular. Uma expressão de caracteres-curinga pode ser usada para seleção, ação e/ou entrada.
 * Exemplo 1: "* _text" corresponderia a "_text", " this_text " ou "123abc_text".
