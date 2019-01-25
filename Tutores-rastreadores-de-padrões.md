@@ -26,24 +26,24 @@ Existem quatro fases principais para a criação de um tutor rastreador de padr�
 
 3. **Anotar**: Defina dicas para o aluno, feedback para erros e mensagens de sucesso para ações corretas. Associe componentes de instrução, partes do conhecimento adquirido com etapas no grafo, e visualize uma matriz de componentes por problema.
 
-4. **Testar**: Use o tutor, desempenhando o papel de estudante tentando resolver o problema. Se possível, coloque o tutor em uso com um usuário (ou um número de usuários) para obter o feedback com antecedência e frequência.
+4. **Testar**: Use o tutor, desempenhando o papel de um estudante tentando resolver o problema. Se possível, habilite o tutor utilizando um usuário (ou um número de usuários) para obter o feedback com antecedência e frequência.
 
 > Nota: Ao trabalhar com um tutor rastreador de padrões, defina o *Tutor Type* para **Example-tracing Tutor**.
 
 ## Demonstrar
 
-A criação de um único problema é feita demonstrando (executando) ações de solução de problemas. Durante essa fase de criação, você normalmente terá o grafo mostrado no CTAT, juntamente com uma interface de estudante com a qual você irá interagir.
+O desenvolvimento de um único problema é feito demonstrando (executando) ações de solução. Durante essa fase de criação, você normalmente terá no CTAT um grafo e uma interface de estudante (com a qual você irá interagir).
 
-### Para definir um estado inicial do problema (o *start state*):
+### Para definir o estado inicial do problema (o *start state*):
 
 1. Selecione **File > New > New Graph**.
 2. Defina o *Author Mode* para **Set Start State**.
 3. Na interface do aluno, insira valores e/ou manipule a interface para representar o estado inicial desse problema.
 4. Selecione **Graph > Create Start State**.
 
-Depois de criar um estado inicial, você pode demonstrar as etapas de solução de problemas.
+Depois de criar um estado inicial, você pode demonstrar as etapas de solução do problemas.
 
-### Para demonstrar as etapas de solução de problemas:
+### Para demonstrar as etapas de solução do problema:
 
 1. Defina o *Author Mode* para **Demonstrate**.
 2. Interaja com a interface de estudante. Cada ação será registrada como uma etapa no grafo de comportamento exibido na janela *Graph*.
@@ -51,22 +51,22 @@ Depois de criar um estado inicial, você pode demonstrar as etapas de solução 
 ### Para definir um estado arbitrário como o estado inicial do aluno:
 
 1. Clique com o **Botão direito do mouse** (Windows) ou **CTRL + Clique** (Mac) em um estado no grafo de comportamento que represente o ponto no problema em que o aluno deve começar a trabalhar.
-2. Selecione **Start State**. Esse estado, como aparece na interface do aluno, será o *start state* que o aluno visualizará quando iniciar o problema.
-   > Dica: Definir um estado diferente do primeiro estado no grafo (para ser o "start state") pode ser usado para fornecer problemas parcialmente desenvolvidos ou para executar etapas não orientadas que modificam a interface de estudante. (Leia   [Interfaces Dinâmicas](https://github.com/CMUCTAT/CTAT/wiki/Dynamic-Interfaces) para saber mais sobre como definir etapas não supervisionadas.
+2. Selecione **Start State**. Esse estado, como aparece na interface, será o *start state* que o aluno visualizará quando iniciar o problema.
+   > Dica: Definir um estado diferente do primeiro estado no grafo (para ser o "start state") pode ser usado para problemas parcialmente desenvolvidos ou para executar etapas não orientadas que modificam a interface de estudante. (Leia   [Interfaces Dinâmicas](https://github.com/CMUCTAT/CTAT/wiki/Dynamic-Interfaces) para saber mais sobre como definir etapas não supervisionadas.
 
 Geralmente, você demonstrará um caminho de solução correto e preferível, e revisará os estados no grafo para adicionar equívocos comuns na forma de ações incorretas e subótimas, bem como caminhos corretos alternativos. Para pular para um estado no grafo, clique no nó do estado desejado.
 
 > Nota: Ao demonstrar as etapas, os links são sempre adicionados ao estado atual (o estado no grafo com o texto em negrito e contorno).
 
-No modo *Demonstrate*, todas as etapas são inicialmente criadas como links de "Correct Action" (ação correta). Para marcar uma ação como incorreta ou abaixo do ideal, clique com o botão direito no rótulo do link e selecione a opção no menu **Change Action Type**.
+No modo *Demonstrate*, todas as etapas são inicialmente criadas como links de "Correct Action" (ação correta). Para marcar uma ação como incorreta ou abaixo do ideal (subótima), clique com o botão direito no rótulo do link e selecione a opção no menu **Change Action Type**.
 
-O último passo de uma demonstração deve ser a etapa de conclusão, isto é, um passo em que o aluno sinaliza a conclusão do problema pressionando o botão *Done*.
+O último passo de uma demonstração deve ser a etapa de conclusão, isto é, um passo em que o aluno sinaliza a finalização do problema pressionando o botão *Done*.
 
 Salve seu grafo selecionando a opção **File > Save Graph As**.
 
 ## Generalizar
 
-Você pode generalizar um grafo completo para considerar várias estratégias de solução de problemas, bem como uma variedade de entradas e ordem de etapas. Ao generalizar, você está adicionando flexibilidade a uma única estrutura de grafo para permitir uma maior variedade de comportamentos dos alunos.
+Você pode generalizar um grafo finalizado para considerar várias estratégias de solução, bem como uma variedade de entradas e ordem de etapas. Ao generalizar, você está adicionando flexibilidade a uma única estrutura de grafo para permitir uma maior variedade de comportamentos dos alunos.
 
 Generalizar um grafo de comportamento permite:
 
@@ -76,7 +76,7 @@ Generalizar um grafo de comportamento permite:
 
 ### Correspondência de entrada
 
-Em um tutor rastreador de padrões, cada ação executada pelo aluno é comparada com conjunto de ações descritas no grafo. Especificamente, o tutor compara a "selection" (nome do componente), "action" (tipo de interação) e o "input" (valor inserido) do aluno com aqueles nos links do grafo. As restrições de ordenação do grafo determinam se essa comparação é feita com todos os links ou um subconjunto específico de links (consulte [Ordenação de Restrições](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#ordena%C3%A7%C3%A3o-de-restri%C3%A7%C3%B5es)).
+Em um tutor rastreador de padrões, cada ação executada pelo aluno é comparada com conjunto de ações descritas no grafo. Especificamente, o tutor compara a "selection" (nome do componente), "action" (tipo de interação) e o "input" (valor inserido) do aluno com os  valores nos links do grafo. As restrições de ordenação do grafo determinam se essas comparações são feitas com todos os links ou um subconjunto específico de links (consulte [Ordenação de Restrições](https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es#ordena%C3%A7%C3%A3o-de-restri%C3%A7%C3%B5es)).
 
 Você normalmente editará a correspondência de entrada do aluno para corresponder a um intervalo mais amplo (ou seja, além da entrada que você demonstrou), mas também pode generalizar a correspondência na seleção e na ação do componente.
 
@@ -85,7 +85,7 @@ Você normalmente editará a correspondência de entrada do aluno para correspon
 * Clique duas vezes no rótulo de um link no grafo.
 
 ![Caixa de diálogo Edit Student Input Matching]( https://camo.githubusercontent.com/75cd54c55d95a809c1cd2a5d0d1a4ecc2bf0eb55/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469745f7361692d65786163742d6d617463682e706e67)
-##### Figura 1: Caixa de diálogo *Edit Student Input Matching*.
+##### Figura: Caixa de diálogo *Edit Student Input Matching*.
 
 Quando o CTAT compara uma ação do aluno com aquela definida em um link, ele pode fazê-lo com precisão (uma correspondência exata) ou por outro método (por exemplo, uma expressão regular, um intervalo, caracteres-curinga ou outro valor). O tipo de comparação é especificado em cada link no grafo. Por padrão, o tipo de comparação é uma correspondência exata. Outros tipos de correspondência de entrada podem ser especificados para um link.
 
@@ -99,7 +99,7 @@ Qualquer valor de entrada para a seleção e ação especificadas é considerado
 
 #### *Range Match* (intervalo de combinação)
 
-Um valor dentro do intervalo numérico especificado é considerado uma correspondência. Inclui os valores mínimo e máximo (por exemplo, o intervalo 0-100 corresponderia às entradas 0, 2, 10, 12 ou 100).
+Um valor dentro de intervalo numérico especificado é considerado uma correspondência. Inclui os valores mínimo e máximo (por exemplo, o intervalo 0-100 corresponderia às entradas 0, 2, 10, 12 ou 100).
 
 #### *Wildcard Match* (combinação através de um caracteres-curinga)
 
@@ -114,9 +114,9 @@ Um valor que corresponda a uma expressão regular será considerado uma combina�
 Abaixo estão seis exemplos que ilustram algumas das convenções de expressões regulares. Para uma referência completa e tutorial, consulte o [Tutorial de expressões regulares em Java, da Oracle](http://docs.oracle.com/javase/tutorial/essential/regex/).
 
 * *Exemplo 1*: A expressão regular `^cat$` corresponderia a "cat", mas não "a cat", "cat one" ou "Cat"; o caractere `^` especifica o início de uma linha e `$` especifica o final de uma linha.
-* *Exemplo 2*: A expressão regular `animal.` iria coincidir com "animals" ou "animale", mas não "animal" ou "animales"; o caractere `.` representa qualquer caractere único.
-* *Exemplo 3*: A expressão regular `[THK]im` combinaria com "Tim", "Him" ou "Kim", mas não com "Jim"; qualquer caractere único do conjunto entre os colchetes pode ser usado.
-* *Exemplo 4*: A expressão regular `a{3}` corresponderia "aaa" ou "aaaaaa" (*a{3}* duas vezes), mas não "aa"; o número entre as chaves especifica o número de vezes que o caractere precedente deve ocorrer para corresponder.
+* *Exemplo 2*: A expressão regular `animal.` iria coincidir com "animals" ou "animale", mas não "animal" ou "animales"; o caractere `.` representa um único caractere.
+* *Exemplo 3*: A expressão regular `[THK]im` combinaria com "Tim", "Him" ou "Kim", mas não com "Jim"; qualquer caractere do conjunto entre os colchetes pode ser usado.
+* *Exemplo 4*: A expressão regular `a{3}` corresponderia "aaa" ou "aaaaaa" (*a{3}* duas vezes), mas não "aa"; o valor entre as chaves especifica o número de vezes que o caractere precedente deve ocorrer para corresponder.
 * *Exemplo 5*: A expressão regular `.*hello` corresponderia a "hi hello", "xhello", ou "hello"; o caractere `*` representa zero ou mais ocorrências de caractere precedente e `.` representa qualquer caractere.
 * *Exemplo 6*: A expressão regular `\d\w\W` corresponderia a "0z!" ou "09@", mas não a "b1+" ou "4!!" ; `\d` representa um dígito (0-9), `\w` representa um caractere de palavra (a-zA-Z_0-9) e `\W` representa um caractere que não forma palavras.
 
@@ -131,31 +131,31 @@ A maioria das etapas em um grafo de comportamento correspondem às ações que o
 Existem dois tipos de etapas executadas pelo tutor: *evaluated* (avaliada) e *unevaluated* (não avaliada).
 
 * Utilize as etapas "evaluated" quando quiser que o tutor insira dados como se fosse o aluno. Por exemplo, dado um tutor de adição de fração que requer a conversão de duas frações para usar o mínimo denominador comum, se o aluno inserir o denominador correto para a primeira conversão, o tutor poderá inserir o denominador correto para a segunda conversão.
-* Utilize as etapas "unevaluated" quando quiser que o tutor execute ações na interface de estudante. Por exemplo, talvez você queira ocultar inicialmente um grupo de componentes da interface e mostrá-los somente quando o aluno atingir um determinado ponto do problema.
+* Utilize as etapas "unevaluated" quando quiser que o tutor execute ações na interface de estudante. Por exemplo, talvez você queira ocultar inicialmente um grupo de componentes na interface e mostrá-los somente quando o aluno atingir um determinado ponto do problema.
 
 No diálogo **Edit Student Input Matching**, defina o "Actor" para **Tutor** (para os TPAs avaliados) ou **Tutor (unevaluated)** (para TPAs não avaliados).
 
 ![Configurando o Actor para etapas executadas pelo tutor.](https://camo.githubusercontent.com/e5d3b5a2f969819562b8459785b7d546135c8e3a/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469745f7470612d6163746f72732e706e67)
-##### Figura 2: Configurando o *Actor* para etapas executadas pelo tutor.
+##### Figura: Configurando o *Actor* para etapas executadas pelo tutor.
 
 As etapas executadas pelo tutor são abordadas com mais detalhes em [Interfaces Dinâmicas](https://github.com/CMUCTAT/CTAT/wiki/Dynamic-Interfaces).
 
 ### Ordenação de restrições
 
-Em uma atividade do tutor, você pode especificar quais as etapas de solução surgem antes de outras. Em que ordem (se houver) as etapas corretas devem ser concluídas pelo aluno?
+Em uma atividade do tutor, você pode especificar quais as etapas de solução surgem antes de outras. Em que ordem (se houver) as etapas corretas devem ser realizadas pelo aluno?
 
-Você pode especificar restrições de ordenação no CTAT agrupando as ações e especificando se cada grupo de etapas pode ser concluído em qualquer ordem ou em uma ordem sequencial. Além disso, você pode aninhar grupos de etapas. Usando essas ferramentas básicas, você pode construir restrições complexas na ordenação de etapas em seu tutor.
+Você pode especificar as restrições de ordenação no CTAT agrupando as ações e especificando se cada grupo de etapas pode ser concluído em qualquer ordem ou em uma ordem sequencial. Além disso, você pode aninhar grupos de etapas. Usando essas ferramentas básicas, você pode construir restrições complexas na ordenação de etapas em seu tutor.
 
 O exemplo mais básico de uma restrição de ordenação é quando todas as ações de um problema ou atividade formam um único grupo de etapas, e esse grupo é *ordered* (ordenado) ou *unordered* (não ordenado). Quando você cria um novo grafo de comportamento, todas as etapas são consideradas parte desse grupo por padrão.
 
 A janela *Group Editor* (mostrada abaixo à esquerda) é usada para criar grupos e especificar restrições de ordenação.
 
 ![A janela Group Editor.](https://camo.githubusercontent.com/9a5e1376fb5445ad7297251c9c4d4141ed32e7ef/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f637461742d67726f75702d656469746f722e706e67)
-##### Figura 3: A janela *Group Editor*.
+##### Figura: A janela *Group Editor*.
 
 #### Para criar um grupo de etapas (links):
 
-1. Selecione links do grafo de comportamento segurando **CTRL** ou **SHIFT**, e clique em cada um dos links (as setas). (Como alternativa, você pode clicar e arrastar para desenhar uma caixa delimitadora em torno dos links desejados.)
+1. Selecione os links do grafo de comportamento segurando **CTRL** ou **SHIFT**, e clique em cada um deles (nas setas). (Como alternativa, você pode clicar e arrastar para desenhar uma caixa delimitadora em torno dos links desejados.)
 2. No *Group Editor*, clique em **Create Group**. Digite um nome para o seu grupo.
 
 #### Para adicionar ou remover links de um grupo:
