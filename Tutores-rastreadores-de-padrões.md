@@ -166,16 +166,16 @@ A janela *Group Editor* (mostrada abaixo à esquerda) é usada para criar grupos
 
 No *Group Editor* você também pode renomear e excluir um grupo, ou escolher se ele deve ser visualizado no grafo de comportamento (*Displayed On Graph*).
 
-> Nota: A exclusão realoca os links em um grupo acima dele; ele não exclui etapas do grafo de comportamento.
+> Nota: A exclusão realoca os links em um grupo acima dele; não exclui etapas do grafo de comportamento.
 
 #### Ordenado ou Desordenado
 
 Um grupo de etapas pode ser ordenado ou não.
 
-**Ordered (ordenado)**: O aluno deve executar uma série de etapas na ordem em que elas aparecem no grafo, desde o nó *start state* até a etapa final, para que o comportamento de solução do problema seja considerado correto.
+**Ordered (ordenado)**: O aluno deve executar uma série de etapas na ordem em que elas aparecem no grafo, desde o nó *start state* até a etapa final, para que o comportamento de solução seja considerado correto.
 **Unordered (não ordenado)**: o aluno pode executar as etapas em qualquer ordem para que o comportamento seja considerado correto.
 
-Grupos ordenados e não ordenados são visualizados no grafo de comportamento atual como retângulos e elipses, respectivamente.
+Grupos ordenados e não ordenados são visualizados no grafo de comportamento como retângulos e elipses, respectivamente.
 
 ![Visualização de um grafo de comportamento com restrições de ordenação em grupos de etapas.](https://camo.githubusercontent.com/de32d9065e57d076b48ee8610e511431d542d72a/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f67726f7570732d626f7865732e706e67)
 ##### Figura 4: Visualização de um grafo de comportamento com restrições de ordenação em grupos de etapas.
@@ -192,7 +192,7 @@ Tente combinar restrições de ordenações com [etapas opcionais](https://githu
 
 ### Etapas opcionais e mínimo/máximo transversais
 
-Você pode definir o número mínimo e/ou máximo de vezes que uma etapa deve ser executada pelo aluno. O CTAT refere-se a esses eventos como "travessias" - isto é, uma combinação bem sucedida da ação realizada pelo aluno.
+Você pode definir o número mínimo e/ou máximo de vezes que uma etapa pode ser executada pelo aluno. O CTAT refere-se a esses eventos como "travessias" - isto é, uma combinação bem sucedida da ação realizada pelo aluno.
 Por padrão, os percursos mínimos e máximos para uma etapa são definidos como "1": o aluno deve executar a etapa uma vez, mas não mais de uma vez. Você pode usar esse recurso para designar uma etapa como opcional, definindo as travessias mínimas necessárias para "0".
 
 Os percursos mínimos e máximos podem ser definidos no tutor rastreador de padrões em qualquer etapa de ação correta ou subótima.
