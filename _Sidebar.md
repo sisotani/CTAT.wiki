@@ -2,7 +2,6 @@
 ### Primeiros passos
 - [Guia de Início Rápido][quickstart]
 - [Faça o download do CTAT][baixar]
-<details><summary>Utilizando o CTAT</summary>
 ### Utilizando o CTAT
 - [Tutoriais do CTAT][tutorial]
   - [Construindo uma interface de estudante em HTML][interfaceest]
