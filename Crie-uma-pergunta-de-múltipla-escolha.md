@@ -2,9 +2,9 @@
 
 ## Índice
 
-1. [Introdução]()
-2. [Usando o *widget* de múltipla escolha]()
-3. [Criando seu próprio *widget* de múltipla escolha]()
+1. [Introdução](https://github.com/sisotani/CTAT/wiki/Crie-uma-pergunta-de-m%C3%BAltipla-escolha#introdu%C3%A7%C3%A3o)
+2. [Usando o *widget* de múltipla escolha](https://github.com/sisotani/CTAT/wiki/Crie-uma-pergunta-de-m%C3%BAltipla-escolha#usando-o-widget-de-m%C3%BAltipla-escolha)
+3. [Criando seu próprio *widget* de múltipla escolha](https://github.com/sisotani/CTAT/wiki/Crie-uma-pergunta-de-m%C3%BAltipla-escolha#criando-seu-pr%C3%B3prio-widget-de-m%C3%BAltipla-escolha)
 
 ## Introdução
 
@@ -23,7 +23,7 @@ No entanto, para perguntas que exigem mais de uma escolha para a resposta corret
 
 O *widget* de múltipla escolha permite configurar um grupo de componentes usando caixas de seleção (*check boxes*) ou botões de opção.
 
-### Criando seu próprio *widget* de múltipla escolha
+## Criando seu próprio *widget* de múltipla escolha
 
 Você pode seguir as seguintes etapas para criar uma pergunta de múltipla escolha com mais de uma opção correta.
 
