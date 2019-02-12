@@ -2,16 +2,16 @@
 
 ## Índice
 
-1. [O que são fórmulas e quando são úteis?]()
-2. [Escrevendo uma fórmula]()
-   1. [Configurando o tipo de correspondência para um link]()
-   2. [Referindo-se a outros links e componentes]()
-   3. [Operadores]()
-   4. [Tipos de retorno]()
-   5. [Verificação de sintaxe]()
-3. [Testando uma fórmula]()
-4. [Fórmulas para dicas e feedback de erro]()
-5. [Escrevendo sua própria função]()
+1. [O que são fórmulas e quando são úteis?](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#o-que-s%C3%A3o-f%C3%B3rmulas-e-quando-s%C3%A3o-%C3%BAteis)
+2. [Escrevendo uma fórmula](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#escrevendo-uma-f%C3%B3rmula)
+   1. [Configurando o tipo de correspondência para um link](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#configurando-o-tipo-de-correspond%C3%AAncia-para-um-link)
+   2. [Referindo-se a outros links e componentes](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#referindo-se-a-outros-links-e-componentes)
+   3. [Operadores](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#operadores)
+   4. [Tipos de retorno](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#tipos-de-retorno)
+   5. [Verificação de sintaxe](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#verifica%C3%A7%C3%A3o-de-sintaxe)
+3. [Testando uma fórmula](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#testando-uma-f%C3%B3rmula)
+4. [Fórmulas para dicas e feedback de erro](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#f%C3%B3rmulas-para-dicas-e-feedback-de-erro)
+5. [Escrevendo sua própria função](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#escrevendo-sua-pr%C3%B3pria-fun%C3%A7%C3%A3o)
 
 Nesta seção apresentaremos o conceito e o uso de "fórmulas", expressões poderosas que definem o modo como os tutores rastreadores de padrões (*exemple-tracing tutors*) do CTAT correspondem à entrada do aluno.
 
@@ -135,8 +135,7 @@ Math.sqrt(link1.input * link1.input - 4 * link3.input) / -2
 Cada fórmula que você escreve (e qualquer função que a compõe) retornará um valor de um tipo específico (número ou booleano) quando for avaliado. Defina o tipo de retorno esperado à esquerda do campo de fórmula.
 
 ![]( https://camo.githubusercontent.com/2f5e050a104fa1335db732679b64d4287fb1e1bc/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f72657475726e5f74797065732e706e67)
-
-Figura: Incompatibilidade de tipo de retorno: o diálogo especifica um teste de igualdade, mas a fórmula retorna um valor booleano (verdadeiro ou falso).
+##### Figura: Incompatibilidade de tipo de retorno: o diálogo especifica um teste de igualdade, mas a fórmula retorna um valor booleano (verdadeiro ou falso).
 
 O tipo de retorno da sua fórmula deve corresponder ao tipo definido no combinador de fórmulas. Por exemplo, se sua fórmula retornar um valor booleano (verdadeiro ou falso), o comparador de fórmulas deverá ser definido para comparar "booleano"; caso contrário, a avaliação não acontecerá. Na captura de tela acima, a fórmula é definida para avaliar com igual ("="), que é um operador de comparação, mas a fórmula e sua função `equals` retornará um valor booleano (verdadeiro ou falso). Para corrigir isso, defina o tipo de retorno como "booleano " ou pressione **Check**, que irá definir o tipo de retorno para você.
 
@@ -158,8 +157,9 @@ Para determinar se uma fórmula corresponde à entrada de um aluno em uma etapa,
 1. Abra a caixa de diálogo *Edit Student Input Matching* na etapa para a qual você escreveu sua fórmula.
 2. Clique em **Check**. O texto de diagnóstico aparece no espaço acima do botão (veja a figura abaixo).
    > Nota: Pressionando **Check** ambas verificam a sintaxe da fórmula e, se for válida, a compara com o valor demonstrado.
+   
    ![](https://camo.githubusercontent.com/9a6b3f9e1a8004cf232be9382c8f80e77de030a8/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469745f7361692d666f726d756c612d636865636b2e706e67)
-   Figura: Resultados da verificação de uma fórmula em relação à entrada demonstrada.
+   ##### Figura: Resultados da verificação de uma fórmula em relação à entrada demonstrada.
 
 #### Para testar sua fórmula em relação à entrada, você entra na interface do estudante:
 
@@ -168,8 +168,9 @@ Para determinar se uma fórmula corresponde à entrada de um aluno em uma etapa,
    > Dica: Você pode ver qual link corresponde procurando por um rótulo de link em negrito, embora isso seja difícil, se não impossível, em grafos maiores ou etapas que ocorram no final de uma sequência.
 3. Abra a caixa de diálogo *Edit Student Input Matching* na etapa para a qual você escreveu sua fórmula.
 4. Clique em Last Evaluation. O texto de diagnóstico aparecerá no espaço acima do botão, descrevendo como o CTAT interpretou a fórmula.
-   ![]( https://camo.githubusercontent.com/1bff21b4360de0416f9a4324de135e0a71406a63/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469745f7361692d666f726d756c612d6c6173742d6576616c2e706e67)
-   Figura: Resultados do teste de uma fórmula contra entrada inserida na interface do aluno
+   
+   ![](https://camo.githubusercontent.com/1bff21b4360de0416f9a4324de135e0a71406a63/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469745f7361692d666f726d756c612d6c6173742d6576616c2e706e67)
+   ##### Figura: Resultados do teste de uma fórmula contra entrada inserida na interface do aluno
 
 Em qualquer etapa, o resultado de uma fórmula será um dos seguintes:
 
@@ -252,7 +253,6 @@ function doubleMe(value) {
 Sua função seria especificada na caixa de diálogo **Edit Student Input Matching** como um jogo de fórmulas na entrada:
 
 ![]( https://camo.githubusercontent.com/763413cc86a92b62911c14b1c97927b40431d44e/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f656469745f7361692d637573746f6d2d66756e6374696f6e2e706e67)
-
-Figura: Caixa de diálogo *Edit Student Input Matching* com o correspondente de entrada definido como **Formula Match**.
+##### Figura: Caixa de diálogo *Edit Student Input Matching* com o correspondente de entrada definido como **Formula Match**.
 
 > Nota: Para a versão atual do CTAT, as funções personalizadas definidas em JavaScript não são reconhecidas nas ferramentas de criação. Você pode especificar sua função em uma fórmula no diálogo *Edit Student Input Matching*, mas você não poderá testar sua função nas ferramentas de criação; só pode ser testado em um tutor que foi implantado. (Autores  podem fornecer uma versão Java da mesma função e adicioná-la ao **ctat.jar**, se quiserem que ela funcione nas ferramentas de criação, bem como nos tutores implementados.) Consulte também: [Interfaces Dinâmicas]().
