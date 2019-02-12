@@ -12,7 +12,7 @@ Com *CTAT HTML Editor* você pode criar um grupo de componentes para elaborar pe
 
 Antes de criar uma pergunta de múltipla escolha, você deve considerar os seguintes itens:
 
-* O aluno deve selecionar mais de uma resposta? Se a resposta for "Não", use os botões de opção. Se "Sim", use as caixas de seleção (*checks boxes*).
+* O aluno deve selecionar mais de uma resposta? Se a resposta for "Não", use os botões de opção. Se "Sim", use as caixas de seleção (*check boxes*).
 * Cada escolha selecionada deve ser avaliada como correta ou incorreta quando o aluno fizer a seleção? Se a resposta for "Não", inclua um **Submit Button** (botão de submissão).
 
 Normalmente, para perguntas de múltipla escolha com apenas uma resposta correta, é utilizado um grupo de botões de opção sem um botão de submissão. Por exemplo, se as opções da pergunta forem "Sim", "Não" e "Talvez", clicar na opção correta será avaliado como correto e desabilitará todas as opções.
