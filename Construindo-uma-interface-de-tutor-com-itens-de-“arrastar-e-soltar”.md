@@ -2,11 +2,11 @@
 
 ## Índice
 
-1. [Introdução]()
-2. [Adicione os componentes de "arrastar e soltar" (*DragNDrop*)]()
-3. [Adicione um botão de submissão]()
-4. [Crie os itens que serão arrastados]()
-5. [Conclua e teste a interface]()
+1. [Introdução](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D#introdu%C3%A7%C3%A3o)
+2. [Adicione os componentes de "arrastar e soltar" (*DragNDrop*)](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D#adicione-os-componentes-de-arrastar-e-soltar-dragndrop)
+3. [Adicione um botão de submissão](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D#adicione-um-bot%C3%A3o-de-submiss%C3%A3o)
+4. [Crie os itens que serão arrastados](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D#crie-os-itens-que-ser%C3%A3o-arrastados)
+5. [Conclua e teste a interface](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D#conclua-e-teste-a-interface)
 
 ### Introdução
 
