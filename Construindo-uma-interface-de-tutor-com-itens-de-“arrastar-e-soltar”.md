@@ -10,9 +10,9 @@
 
 ## Introdução
 
-Neste tutorial, você aprenderá como criar uma interface de estudante manipulando itens [*CTATDragNDrop*](https://github.com/CMUCTAT/CTAT/wiki/CTATDragNDrop) (componentes de "arrastar e soltar"). Um componente deste tipo pode ser *tutored* (tutorado) ou *untutored* (não tutorado). Se o elemento estiver configurado como *tutored*, os itens soltos nele pelo aluno serão avaliados como corretos ou incorretos imediatamente. Isso pode ser interessante se a etapa correta exigir que apenas um item seja movido para o componente de destino. Mas se a etapa correta exigir a movimentação de mais de um item, preferencialmente você usará componentes *untutored* com um botão de submissão, para avaliar se os itens estão juntos.
+Neste tutorial, você aprenderá como criar uma interface de estudante manipulando itens [*CTATDragNDrop*](https://github.com/CMUCTAT/CTAT/wiki/CTATDragNDrop) (componentes de "arrastar e soltar"). Um item deste tipo pode ser *tutored* (tutorado) ou *untutored* (não tutorado). Se o elemento estiver configurado como *tutored*, os itens soltos nele pelo aluno serão avaliados como corretos ou incorretos imediatamente. Isso pode ser interessante se a etapa correta exigir que apenas um item seja movido para o componente de destino. Mas se a etapa correta exigir a movimentação de mais de um item, preferencialmente você usará componentes *untutored* com um botão de submissão, para avaliar se os itens estão juntos.
 
-Para esse tipo de tutor, que requer a movimentação de mais de um item, você criará uma interface que usa componentes de arrastar e soltar definidos como *untutored*, junto a um botão de submissão semelhante ao mostrado abaixo. A parte *tutored* da interface conterá dois componentes de "arrastar e soltar", um botão de submissão e três campos de texto. Esses campos de texto serão os itens arrastáveis. A interface também conterá um widget de dicas e campos de texto para *labels* (rótulos) e instruções ao aluno.
+Neste tipo de tutor, que requer a movimentação de mais de um item, você irá criar uma interface usando componentes de "arrastar e soltar" definidos como *untutored*, junto a um botão de submissão semelhante ao mostrado abaixo. A parte *tutored* da interface conterá dois componentes de "arrastar e soltar", um botão de submissão e três campos de texto. Esses campos de texto serão os itens arrastáveis. A interface também conterá um widget de dicas e campos de texto para *labels* (rótulos) e instruções ao aluno.
 
 ![](https://camo.githubusercontent.com/f783a81213fc4b1fbd0e3512f3903507082d3485/687474703a2f2f637461742e706163742e63732e636d752e6564752f696d616765732f77696b692f646e642d7475746f7269616c2e706e67)
 ##### Figura: Interface do tutor para classificação de números ímpares, construída com itens de "arrastar e soltar". 
@@ -21,7 +21,7 @@ Para esse tipo de tutor, que requer a movimentação de mais de um item, você c
 
 No editor, em uma nova interface, adicione o primeiro componente *DragNDrop*. Ele será o *container* inicial para os itens. No painel **Properties**:
 
-1. Defina o **ID** (identificador) como"source".
+1. Defina o **ID** (identificador) como "source".
 2. Desmarque a opção **Tutored**.
 3. Defina o **Group Name** como "group1".
 
@@ -34,11 +34,11 @@ Adicione um segundo componente de "arrastar e soltar". Este será o *container* 
 2. Desmarque a opção **Tutored**.
 3. Defina o **Group Name** como "group1".
 
-> Nota: Os componentes de "arrastar e soltar" **devem** ter o mesmo *Group Name* (nome do grupo), para que os itens sejam arrastados de um para o outro.
+> Nota: Os componentes de "arrastar e soltar" **devem** ter o mesmo *Group Name* (nome do grupo) para que os itens sejam arrastados de um para o outro.
 
 ## Adicione um botão de submissão
 
-Adicione à interface um botão de submissão abaixo do segundo componente *DragNDrop*. Este botão será associado ao segundo item de "arrastar e soltar", para que a avaliação do conteúdo ocorra somente quando o aluno clicar em enviar. 
+Adicione à interface um botão de submissão abaixo do segundo componente *DragNDrop*. Este botão será associado ao segundo item de "arrastar e soltar", para que a avaliação do conteúdo ocorra somente quando o aluno finalizar a movimentação. 
 
 No painel *Properties*:
 
@@ -58,11 +58,11 @@ Adicione três componentes de *Text Field* (campo de texto) à interface. No pai
 
 Adicione os três campos de texto ao primeiro componente de "arrastar e soltar":
 
-1. Clique duas vezes em cada campo de texto para definir seu texto como "um", "dois" e "três", respectivamente, e dimensione cada um para ajustar o texto.
+1. Clique duas vezes em cada campo de texto para definir seu texto como "um", "dois" e "três", respectivamente, e redimensione cada um para ajustar o texto.
 2. Arraste cada campo de texto para o primeiro componente *DragNDrop* criado.
 
 Os campos de texto agora são itens arrastáveis, contidos no primeiro componente ("source").
 
 ## Conclusão e teste da interface
 
-Conclua a interface adicionando um widget de dicas e campos de texto a serem usados como a descrição do problema e rótulo, acima do componente *destination*, conforme mostrado na interface de exemplo acima. Agora você pode iniciar sua interface de tutor para se conectar às ferramentas de criação e criar um grafo de comportamento.
+Conclua a interface adicionando um widget de dicas e campos de texto acima do componente *destination* para inserir rótulos e a descrição do problema, conforme mostrado no exemplo acima. Agora você pode iniciar sua interface de tutor para se conectar às ferramentas de criação e criar um grafo de comportamento.
