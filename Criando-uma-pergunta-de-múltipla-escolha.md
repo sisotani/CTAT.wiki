@@ -1,4 +1,4 @@
-# Crie uma pergunta de múltipla escolha
+# Criando uma pergunta de múltipla escolha
 
 ## Índice
 
