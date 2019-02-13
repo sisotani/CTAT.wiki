@@ -226,7 +226,8 @@ Para usar o valor de uma variável em uma dica ou mensagem de feedback, use a se
 Por exemplo, para referenciar variáveis de componentes em uma mensagem de dica:
 
 ```
-Qual é o menor número que divide <%=givenDenom1%> e <%=givenDenom2%>?```
+Qual é o menor número que divide <%=givenDenom1%> e <%=givenDenom2%>?
+```
 
 Você pode usar essa mesma sintaxe para inserir o resultado de uma fórmula em uma dica ou mensagem de feedback. O exemplo a seguir usa a função `sum` para encontrar a soma de dois números e imprime o resultado:
 
