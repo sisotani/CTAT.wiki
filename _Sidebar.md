@@ -15,7 +15,7 @@
   - [Produção em massa][mass]
   - [Generalizando um tutor rastreador de padrões com fórmulas][gen]
   - [Funções para fórmulas][for]
-- *CTAT HTML Editor*
+- [CTAT HTML Editor][html]
   - [Criando uma lista de agrupamento][group]
   - [Criando uma pergunta de múltipla escolha][mult]
   - [Construindo uma interface de tutor com itens de “arrastar e soltar”][dnd]
@@ -40,3 +40,4 @@
 [group]: https://github.com/sisotani/CTAT/wiki/Criando-uma-lista-de-agrupamento
 [mult]: https://github.com/sisotani/CTAT/wiki/Criando-uma-pergunta-de-m%C3%BAltipla-escolha
 [dnd]: https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D
+[html]: https://github.com/sisotani/CTAT/wiki/CTAT-HTML-Editor
