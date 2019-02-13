@@ -1,34 +1,34 @@
 ## Índice
 
-1. [Introdução](https://github.com/sisotani/CTAT/wiki/Crie-uma-pergunta-de-m%C3%BAltipla-escolha#introdu%C3%A7%C3%A3o)
-2. [Usando o *widget* de múltipla escolha](https://github.com/sisotani/CTAT/wiki/Crie-uma-pergunta-de-m%C3%BAltipla-escolha#usando-o-widget-de-m%C3%BAltipla-escolha)
-3. [Criando seu próprio *widget* de múltipla escolha](https://github.com/sisotani/CTAT/wiki/Crie-uma-pergunta-de-m%C3%BAltipla-escolha#criando-seu-pr%C3%B3prio-widget-de-m%C3%BAltipla-escolha)
+1. [Introdução](https://github.com/sisotani/CTAT/wiki/Criando-uma-pergunta-de-m%C3%BAltipla-escolha#introdu%C3%A7%C3%A3o)
+2. [Usando o *widget* de múltipla escolha](https://github.com/sisotani/CTAT/wiki/Criando-uma-pergunta-de-m%C3%BAltipla-escolha#usando-o-widget-de-m%C3%BAltipla-escolha)
+3. [Criando seu próprio *widget* de múltipla escolha](https://github.com/sisotani/CTAT/wiki/Criando-uma-pergunta-de-m%C3%BAltipla-escolha#criando-seu-pr%C3%B3prio-widget-de-m%C3%BAltipla-escolha)
 
 ## Introdução
 
-Com *CTAT HTML Editor* você pode criar um grupo de componentes para elaborar perguntas com várias respostas corretas. Você pode criar um grupo desses selecionando o widget **Multiple Choice** (múltipla escolha) da paleta *Components* ou adicionando componentes manualmente e configurando-os para operarem juntos.
+Com *CTAT HTML Editor* você pode criar um grupo de componentes para elaborar perguntas com várias respostas corretas. Você pode criar um grupo desta forma selecionando o widget **Multiple Choice** (múltipla escolha) da paleta *Components*, ou adicionando componentes manualmente e configurando-os para operarem juntos.
 
 Antes de criar uma pergunta de múltipla escolha, você deve considerar os seguintes itens:
 
-* O aluno deve selecionar mais de uma resposta? Se a resposta for "Não", use os botões de opção. Se "Sim", use as caixas de seleção (*check boxes*).
+* O aluno deve selecionar mais de uma resposta? Se a resposta for "Não", use os botões padrão de opção (*radio buttons*). Se "Sim", use as caixas de seleção (*check boxes*).
 * Cada escolha selecionada deve ser avaliada como correta ou incorreta quando o aluno fizer a seleção? Se a resposta for "Não", inclua um **Submit Button** (botão de submissão).
 
-Normalmente, para perguntas de múltipla escolha com apenas uma resposta correta, é utilizado um grupo de botões de opção sem um botão de submissão. Por exemplo, se as opções da pergunta forem "Sim", "Não" e "Talvez", clicar na opção correta será avaliado como correto e desabilitará todas as opções.
+Normalmente, para perguntas de múltipla escolha com apenas uma resposta correta, é utilizado um grupo de *radio buttons* sem um botão de submissão. Por exemplo, se as opções da pergunta forem "Sim", "Não" e "Talvez", clicar na opção correta será avaliado como correto e desabilitará todas as opções.
 
-No entanto, para perguntas que exigem mais de uma escolha para a resposta correta, normalmente é usado um grupo de caixas de seleção com um botão de submissão. Por exemplo, se as opções para a pergunta forem "Una", "Uno" e "Un", e as escolhas corretas forem "Una " e "Un", o aluno poderá selecionar as opções e enviar as duas ao mesmo tempo para ter sua resposta avaliada como correta.
+No entanto, para perguntas que exigem mais de uma escolha para a resposta correta, normalmente é usado um grupo de caixas de seleção (*check boxes*) com um botão de submissão. Por exemplo, se as opções para a pergunta forem "Una", "Uno" e "Un", e as escolhas corretas forem "Una " e "Un", o aluno poderá selecioná-las e enviá-las ao mesmo tempo para ter sua resposta avaliada como correta.
 
 ## Usando o *widget* de múltipla escolha
 
-O *widget* de múltipla escolha permite configurar um grupo de componentes usando caixas de seleção (*check boxes*) ou botões de opção.
+O *widget* de múltipla escolha permite configurar um grupo de componentes usando caixas de seleção (*check boxes*) ou botões de opção (*radio buttons*).
 
 ## Criando seu próprio *widget* de múltipla escolha
 
-Você pode seguir as seguintes etapas para criar uma pergunta de múltipla escolha com mais de uma opção correta.
+Você pode seguir etapas seguintes para criar uma pergunta de múltipla escolha com mais de uma opção correta.
 
 1. Adicione um *container* HTML à sua interface.
    > Nota : Se você definir um ID (identificador) para o *container* de seus componentes, certifique-se de não usar o nome do grupo.
-2. Adicione um componente de campo de texto (*text field*) na parte superior do *container*. Esta será a questão.
-3. Adicione duass ou mais caixas de seleção (*check boxes*) ao *container*. Para cada uma, defina os seguintes atributos no painel *Properties*:
+2. Adicione um componente de campo de texto (*text field*) na parte superior do *container*. Nele estará contido o texto da questão.
+3. Adicione duas ou mais caixas de seleção (*check boxes*) ao *container*. Para cada uma, defina os seguintes atributos no painel *Properties*:
    1. Definir um único **ID** (identificador) para cada caixa de seleção.
    2. Desmarque a opção **Tutored**.
    3. No atributo **Label**, defina o texto da resposta.
