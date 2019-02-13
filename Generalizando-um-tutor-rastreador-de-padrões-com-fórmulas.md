@@ -2,16 +2,16 @@
 
 ## Índice
 
-1. [O que são fórmulas e quando são úteis?](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#o-que-s%C3%A3o-f%C3%B3rmulas-e-quando-s%C3%A3o-%C3%BAteis)
-2. [Escrevendo uma fórmula](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#escrevendo-uma-f%C3%B3rmula)
-   1. [Configurando o tipo de correspondência para um link](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#configurando-o-tipo-de-correspond%C3%AAncia-para-um-link)
-   2. [Referindo-se a outros links e componentes](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#referindo-se-a-outros-links-e-componentes)
-   3. [Operadores](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#operadores)
-   4. [Tipos de retorno](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#tipos-de-retorno)
-   5. [Verificação de sintaxe](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#verifica%C3%A7%C3%A3o-de-sintaxe)
-3. [Testando uma fórmula](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#testando-uma-f%C3%B3rmula)
-4. [Fórmulas para dicas e feedback de erro](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#f%C3%B3rmulas-para-dicas-e-feedback-de-erro)
-5. [Escrevendo sua própria função](https://github.com/sisotani/CTAT/wiki/Usando-F%C3%B3rmulas#escrevendo-sua-pr%C3%B3pria-fun%C3%A7%C3%A3o)
+1. [O que são fórmulas e quando são úteis?](https://github.com/sisotani/CTAT/wiki/Generalizando-um-tutor-rastreador-de-padrões-com-fórmulas#o-que-s%C3%A3o-f%C3%B3rmulas-e-quando-s%C3%A3o-%C3%BAteis)
+2. [Escrevendo uma fórmula](https://github.com/sisotani/CTAT/wiki/Generalizando-um-tutor-rastreador-de-padrões-com-fórmulas#escrevendo-uma-f%C3%B3rmula)
+   1. [Configurando o tipo de correspondência para um link](https://github.com/sisotani/CTAT/wiki/Generalizando-um-tutor-rastreador-de-padrões-com-fórmulas#configurando-o-tipo-de-correspond%C3%AAncia-para-um-link)
+   2. [Referindo-se a outros links e componentes](https://github.com/sisotani/CTAT/wiki/Generalizando-um-tutor-rastreador-de-padrões-com-fórmulas#referindo-se-a-outros-links-e-componentes)
+   3. [Operadores](https://github.com/sisotani/CTAT/wiki/Generalizando-um-tutor-rastreador-de-padrões-com-fórmulas#operadores)
+   4. [Tipos de retorno](https://github.com/sisotani/CTAT/wiki/Generalizando-um-tutor-rastreador-de-padrões-com-fórmulas#tipos-de-retorno)
+   5. [Verificação de sintaxe](https://github.com/sisotani/CTAT/wiki/Generalizando-um-tutor-rastreador-de-padrões-com-fórmulas#verifica%C3%A7%C3%A3o-de-sintaxe)
+3. [Testando uma fórmula](https://github.com/sisotani/CTAT/wiki/Generalizando-um-tutor-rastreador-de-padrões-com-fórmulas#testando-uma-f%C3%B3rmula)
+4. [Fórmulas para dicas e feedback de erro](https://github.com/sisotani/CTAT/wiki/Generalizando-um-tutor-rastreador-de-padrões-com-fórmulas#f%C3%B3rmulas-para-dicas-e-feedback-de-erro)
+5. [Escrevendo sua própria função](https://github.com/sisotani/CTAT/wiki/Generalizando-um-tutor-rastreador-de-padrões-com-fórmulas#escrevendo-sua-pr%C3%B3pria-fun%C3%A7%C3%A3o)
 
 Nesta seção apresentaremos o conceito e o uso de "fórmulas", expressões poderosas que definem o modo como os tutores rastreadores de padrões (*exemple-tracing tutors*) do CTAT correspondem à entrada do aluno.
 
