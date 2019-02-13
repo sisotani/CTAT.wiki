@@ -13,7 +13,7 @@
 
 O *CTAT HTML Editor* é uma ferramenta baseada na web que suporta a criação de interfaces de “arrastar e soltar”, sem necessidade de codificar diretamente em HTML. O editor permite que os usuários criem rapidamente interfaces de tutor usando os componentes do CTAT.
 
-O editor coloca todos os componentes em locais fixos na interface do tutor. Dependendo da complexidade de sua interface, o *output* do editor pode ser suficiente para suas necessidades. Se você deseja recursos em HTML mais sofisticados, como layouts flexíveis que são redimensionados para diferentes formatos de tela, você pode começar criando um protótipo no editor e alternar para edição manualmente dos arquivos **.html** de saída.
+O editor coloca todos os componentes em locais fixos na interface do tutor. Dependendo da complexidade de sua interface, o *output* do editor pode ser suficiente para suas necessidades. Se você deseja recursos em HTML mais sofisticados, como layouts flexíveis que são redimensionados para diferentes formatos de tela, você pode começar criando um protótipo no editor e alternar para edição manual dos arquivos **.html** de saída.
 
 O editor está hospedado no [site do CTAT(http://cdn.ctat.cs.cmu.edu/html-editor/editor.html).
 
