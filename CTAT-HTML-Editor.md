@@ -1,13 +1,13 @@
 ## Índice
 
-1. [Introdução]()
-2. [Visão geral das ferramentas do editor]()
-   1. [Plano de fundo]()
-   2. [Menus]()
-   3. [Barra de ferramentas]()
-   4. [Paleta *Component*]()
-   5. [Painel *Properties*]()
-   6. [Barra de status]()
+1. [Introdução](https://github.com/sisotani/CTAT/wiki/CTAT-HTML-Editor#introdu%C3%A7%C3%A3o)
+2. [Visão geral das ferramentas do editor](https://github.com/sisotani/CTAT/wiki/CTAT-HTML-Editor#vis%C3%A3o-geral-das-ferramentas-do-editor)
+   1. [Plano de fundo](https://github.com/sisotani/CTAT/wiki/CTAT-HTML-Editor#plano-de-fundo)
+   2. [Menus](https://github.com/sisotani/CTAT/wiki/CTAT-HTML-Editor#menus)
+   3. [Barra de ferramentas](https://github.com/sisotani/CTAT/wiki/CTAT-HTML-Editor#barra-de-ferramentas)
+   4. [Paleta *Component*](https://github.com/sisotani/CTAT/wiki/CTAT-HTML-Editor#paleta-component)
+   5. [Painel *Properties*](https://github.com/sisotani/CTAT/wiki/CTAT-HTML-Editor#painel-properties)
+   6. [Barra de status](https://github.com/sisotani/CTAT/wiki/CTAT-HTML-Editor#barra-de-status)
 
 ## Introdução
 
@@ -48,7 +48,7 @@ A barra de menus inclui as opções típicas que você esperaria encontrar em um
   * **Download Package**: Faz o download de uma pasta de pacote existente e todo o seu conteúdo como um arquivo **.ZIP**.
 
 * Edit
-  * Para as opções **Copy, Paste, Undo, Redo, Delete selection, Enable/Disable Snap to grid, Bring to front, Bring forward, Send backwards**, e **Send to back**, veja os itens da [Barra de ferramentas]().
+  * Para as opções **Copy, Paste, Undo, Redo, Delete selection, Enable/Disable Snap to grid, Bring to front, Bring forward, Send backwards**, e **Send to back**, veja os itens da [Barra de ferramentas](https://github.com/sisotani/CTAT/wiki/CTAT-HTML-Editor#barra-de-ferramentas).
   * **Arrange**: Alinha dois ou mais componentes selecionados, ou distribuiu três ou mais componentes selecionados. 
     * **Align left** [alinhar à esquerda]
     * **Align center (horizontal)** [alinhar ao centro (horizontalmente)] 
