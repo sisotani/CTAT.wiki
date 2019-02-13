@@ -2,8 +2,7 @@
 
 A documentação neste site ajudará você a entender o que é um tutor, como os tutores funcionam e como construir seu próprio tutor usando o Cognitive Tutor Authoring Tools (CTAT) e o CTAT HTML Editor, desenvolvidos pela Universidade Carnegie Mellon. [Esta página](https://cdn.ctat.cs.cmu.edu/filesForWebSites/AppendixfromAlevenEtAl_IJAIED2016_Example-TracingTutorsIntelligentTutorDevelopmentForNon-programmers.pdf) fornece imagens de uma variedade de tutores construídos com o CTAT.
 
-Este material foi traduzido e editado para o Português por pesquisadores da [Universidade de São Paulo](https://www.icmc.usp.br/). A página original em Inglês se encontra [aqui](https://github.com/CMUCTAT/CTAT/wiki)
-
+Este material foi traduzido e editado para o português por pesquisadores da [Universidade de São Paulo](https://www.icmc.usp.br/). A página original em inglês encontra-se [aqui](https://github.com/CMUCTAT/CTAT/wiki).
 
 ## Recursos
 
