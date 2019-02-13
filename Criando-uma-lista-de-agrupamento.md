@@ -37,4 +37,4 @@ Para visualizar, editar ou excluir um grupo:
 
 Na caixa de diálogo **Edit Group** você pode excluir ou adicionar componentes ao grupo, assim como excluí-lo por inteiro.
 
-> Nota: Excluir um componente do grupo ou excluir uma *Grouping List* não apaga nenhum dos componentes da interface.
+> Nota: Excluir um item do grupo ou excluir uma *Grouping List* não apaga nenhum dos componentes da interface.
