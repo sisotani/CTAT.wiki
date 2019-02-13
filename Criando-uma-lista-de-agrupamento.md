@@ -1,4 +1,4 @@
-# Crie uma lista de agrupamento
+# Criando uma lista de agrupamento
 
 ## Índice
 
