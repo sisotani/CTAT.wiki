@@ -6,11 +6,11 @@
 2. [Adicione os componentes de "arrastar e soltar" (*DragNDrop*)](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D#adicione-os-componentes-de-arrastar-e-soltar-dragndrop)
 3. [Adicione um botão de submissão](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D#adicione-um-bot%C3%A3o-de-submiss%C3%A3o)
 4. [Crie os itens que serão arrastados](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D#crie-os-itens-que-ser%C3%A3o-arrastados)
-5. [Conclua e teste a interface](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D#conclua-e-teste-a-interface)
+5. [Conclusão e teste da interface](https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D#conclus%C3%A3o-e-teste-da-interface)
 
 ## Introdução
 
-Neste tutorial, você aprenderá como criar uma interface de estudante para manipular itens usando o [*CTATDragNDrop*](https://github.com/CMUCTAT/CTAT/wiki/CTATDragNDrop) (componente de "arrastar e soltar"). Um componente deste tipo pode ser *tutored* (tutorado) ou *untutored* (não tutorado). Se o elemento estiver configurado como *tutored*, os itens soltos nele pelo aluno serão avaliados como corretos ou incorretos imediatamente. Isso pode ser interessante se a etapa correta exigir que apenas um item seja movido para o componente de destino. Mas se a etapa correta exigir a movimentação de mais de um item, preferencialmente você usará componentes *untutored* com um botão de submissão, para avaliar se os itens estão juntos.
+Neste tutorial, você aprenderá como criar uma interface de estudante manipulando itens [*CTATDragNDrop*](https://github.com/CMUCTAT/CTAT/wiki/CTATDragNDrop) (componentes de "arrastar e soltar"). Um componente deste tipo pode ser *tutored* (tutorado) ou *untutored* (não tutorado). Se o elemento estiver configurado como *tutored*, os itens soltos nele pelo aluno serão avaliados como corretos ou incorretos imediatamente. Isso pode ser interessante se a etapa correta exigir que apenas um item seja movido para o componente de destino. Mas se a etapa correta exigir a movimentação de mais de um item, preferencialmente você usará componentes *untutored* com um botão de submissão, para avaliar se os itens estão juntos.
 
 Para esse tipo de tutor, que requer a movimentação de mais de um item, você criará uma interface que usa componentes de arrastar e soltar definidos como *untutored*, junto a um botão de submissão semelhante ao mostrado abaixo. A parte *tutored* da interface conterá dois componentes de "arrastar e soltar", um botão de submissão e três campos de texto. Esses campos de texto serão os itens arrastáveis. A interface também conterá um widget de dicas e campos de texto para *labels* (rótulos) e instruções ao aluno.
 
@@ -63,6 +63,6 @@ Adicione os três campos de texto ao primeiro componente de "arrastar e soltar":
 
 Os campos de texto agora são itens arrastáveis, contidos no primeiro componente ("source").
 
-## Conclua e teste a interface
+## Conclusão e teste da interface
 
 Conclua a interface adicionando um widget de dicas e campos de texto a serem usados como a descrição do problema e rótulo, acima do componente *destination*, conforme mostrado na interface de exemplo acima. Agora você pode iniciar sua interface de tutor para se conectar às ferramentas de criação e criar um grafo de comportamento.
