@@ -1,5 +1,3 @@
-# Criando uma pergunta de múltipla escolha
-
 ## Índice
 
 1. [Introdução](https://github.com/sisotani/CTAT/wiki/Crie-uma-pergunta-de-m%C3%BAltipla-escolha#introdu%C3%A7%C3%A3o)
