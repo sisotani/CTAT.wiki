@@ -13,7 +13,14 @@
   - [Grafos de comportamento no CTAT][graphs]
   - [Tutores rastreadores de padrões][rastreadorp]
   - [Produção em massa][mass]
+  - [Generalizando um tutor rastreador de padrões com fórmulas][gen]
+  - [Funções para fórmulas][for]
+- [*CTAT HTML Editor*][htmled]
+  - [Criando uma lista de agrupamento][group]
+  - [Criando uma pergunta de múltipla escolha][mult]
+  - [Construindo uma interface de tutor com itens de “arrastar e soltar”][dnd]
 - [Implantando o seu tutor][depl]
+
 
 [quickstart]: https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido
 [baixar]: https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#baixe-e-instale-o-aplicativo-ctat-behavior-recorder
@@ -28,4 +35,9 @@
 [rastreadorp]: https://github.com/sisotani/CTAT/wiki/Tutores-rastreadores-de-padr%C3%B5es
 [mass]: https://github.com/sisotani/CTAT/wiki/Produ%C3%A7%C3%A3o-em-massa
 [depl]: https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor
-
+[gen]: https://github.com/sisotani/CTAT/wiki/Generalizando-um-tutor-rastreador-de-padr%C3%B5es-com-f%C3%B3rmulas
+[for]: https://github.com/sisotani/CTAT/wiki/Fun%C3%A7%C3%B5es-para-f%C3%B3rmulas
+[group]: https://github.com/sisotani/CTAT/wiki/Criando-uma-lista-de-agrupamento
+[mult]: https://github.com/sisotani/CTAT/wiki/Criando-uma-pergunta-de-m%C3%BAltipla-escolha
+[htmled]:
+[dnd]: https://github.com/sisotani/CTAT/wiki/Construindo-uma-interface-de-tutor-com-itens-de-%E2%80%9Carrastar-e-soltar%E2%80%9D
