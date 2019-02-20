@@ -1,5 +1,6 @@
 ## Documentação do CTAT
 ### Primeiros passos
+- [Página Inicial][https://github.com/sisotani/CTAT/wiki]
 - [Guia de Início Rápido][quickstart]
 - [Faça o download do CTAT][baixar]
 ### Utilizando o CTAT
