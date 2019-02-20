@@ -1,6 +1,6 @@
 ## Documentação do CTAT
 ### Primeiros passos
-- [Página Inicial][https://github.com/sisotani/CTAT/wiki]
+- [Página Inicial][homepage]
 - [Guia de Início Rápido][quickstart]
 - [Faça o download do CTAT][baixar]
 ### Utilizando o CTAT
@@ -22,7 +22,7 @@
   - [Construindo uma interface de tutor com itens de “arrastar e soltar”][dnd]
 - [Implantando o seu tutor][depl]
 
-
+[homepage]: https://github.com/sisotani/CTAT/wiki
 [quickstart]: https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido
 [baixar]: https://github.com/sisotani/CTAT/wiki/Guia-de-in%C3%ADcio-r%C3%A1pido#baixe-e-instale-o-aplicativo-ctat-behavior-recorder
 [tutorial]: https://github.com/sisotani/CTAT/wiki/Tutoriais-do-CTAT
