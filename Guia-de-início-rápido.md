@@ -110,7 +110,7 @@ Se seus tutores precisarem de outros arquivos, como imagens, folhas de estilo CS
 
 ## Exportando seu pacote para implantação
 
-Exporte seu pacote para um arquivo .zip clicando em **File > Download Package**. Você pode então implantar o pacote em um Learner Management System (LMS), como o TutorShop. Leia [Implantando seu tutor](https://github.com/CMUCTAT/CTAT/wiki/Deploying-your-Tutor) para mais informações.
+Exporte seu pacote para um arquivo .zip clicando em **File > Download Package**. Você pode então implantar o pacote em um Learner Management System (LMS), como o TutorShop. Leia [Implantando seu tutor](https://github.com/sisotani/CTAT/wiki/Implantando-o-seu-tutor) para mais informações.
 
 ## Requisitos
 
