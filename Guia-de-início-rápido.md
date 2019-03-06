@@ -33,7 +33,7 @@ Você precisa fazer essas etapas uma única vez.
 
 1. Instale o aplicativo do Google Drive ou Dropbox. Crie uma conta no site da nuvem escolhida, se você não tiver uma.
 2. Configure o aplicativo:
-   - Na aplicativo do Google Drive, crie uma pasta com o nome **CTAT** no nível raiz da sua pasta sincronizada do Google Drive, ou
+   - No aplicativo do Google Drive, crie uma pasta com o nome **CTAT** no nível raiz da sua pasta sincronizada do Google Drive, ou
    - No aplicativo do Dropbox, crie uma pasta chamada **CTAT** no diretório **Aplicativos** da sua pasta sincronizada do Dropbox.
 3. Faça o aplicativo sincronizar a pasta recém-criada **CTAT** com a pasta **CTAT** na sua unidade local. 
 > Nota: É possível sincronizar apenas certas pastas da nuvem para a sua máquina local. Leia [Fazer o backup e sincronizar os arquivos com o Google Drive](https://support.google.com/drive/answer/2374987?hl=pt-BR&ref_topic=6069785&visit_id=636809052345575930-604651353&rd=1) para Google Drive ou [Como usar a sincronização seletiva](https://www.dropbox.com/help/syncing-uploads/selective-sync-overview) para o Dropbox.
