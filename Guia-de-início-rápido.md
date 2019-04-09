@@ -43,7 +43,7 @@ Você precisa fazer essas etapas uma única vez.
 1. Instale o CTAT executando o instalador apropriado para sua máquina.
    - **Macintosh OSX:** Para executar o instalador, localize-o no Finder, pressione a tecla Control, clique no ícone do aplicativo e escolha Abrir no menu pop-up. 
      > Nota: Se você tentar executar clicando duas vezes no ícone do aplicativo, uma mensagem será exibida informando que é de um "desenvolvedor não identificado", pois o instalador está assinado com um certificado não fornecido pela Apple.
-   - **Windows:** Para executar o instalador, localize-o no Windows Explorer e clique duas vezes no executável. Se você estiver usando o Windows 10, quando clicar duas vezes no instalador, uma mensagem de aviso será exibida. Para instalar, clique em Mais informações e escolha Executar mesmo assim. Caso o instalador abra uma janela com a seguinte mensagem: *"The installj wizard could no find a Java(TM) Runtime Environment on your system..."* significa que você não possui os requisitos  de sistema para instalação. Por favor, siga até o fim da página na seção **Requisitos de Sistema**.
+   - **Windows:** Para executar o instalador, localize-o no Windows Explorer e clique duas vezes no executável. Se você estiver usando o Windows 10, quando clicar duas vezes no instalador, uma mensagem de aviso será exibida. Para instalar, clique em Mais informações e escolha Executar mesmo assim. Caso o instalador abra uma janela com a seguinte mensagem: *"The installj wizard could no find a Java(TM) Runtime Environment on your system..."* significa que você não possui os requisitos de sistema para instalação. Por favor, siga até o fim da página e leia a seção **Requisitos de Sistema**.
 2. Execute o **CTAT for HTML and Flash**. Quando surgir a solicitação para selecionar um *CTAT Workspace* (espaço de trabalho), escolha a pasta sincronizada **CTAT** que você criou para o seu aplicativo de nuvem. Ou, se você já instalou o CTAT, pode alterar o *CTAT Workspace* selecionando **Tools >  CTAT Preferences** no menu do Authoring Tools. (Note que não é necessário que você defina o seu Workspace para a pasta sincronizada CTAT, mas a maioria dos usuários acha esta dica útil.)
 
 ## Carregando o CTAT HTML Editor
@@ -121,7 +121,12 @@ O Cognitive Tutor Authoring Tools é um aplicativo que você baixa e instala no 
 #### Requisitos de sistema:
 
 * Windows 7 e superior ou Mac OS X 10.7.3 (Lion) e superior.
-* O instalador do CTAT e do Authoring Tools requer o Java Runtime Environment (JRE) versão 1.7 (também conhecido como Java 7) ou superior. Não tem certeza se você tem Java? Esta [página]( https://www.java.com/pt_BR/download/help/version_manual.xml) explica como verificar.
+* O instalador do CTAT e do Authoring Tools requer o Java Runtime Environment (JRE) versão 1.7 (também conhecido como Java 7) ou superior. Caso durante a instalação uma janela como o da figura abaixo apareça, significa que você não tem o Java instalado na sua máquina e precisará instalá-lo. 
+
+<img src="https://user-images.githubusercontent.com/7190858/55834990-c47cb180-5b23-11e9-878a-5367749272aa.png" width="400">
+
+Não tem certeza se você tem Java? Esta [página]( https://www.java.com/pt_BR/download/help/version_manual.xml) explica como verificar.
+
 Se você não tem Java, abra [java.com](http://java.com) clique em **Download Gratuito do Java**, clique no botão **Concordar e Iniciar Download Gratuito**. Após a conclusão do download, encontre o arquivo baixado e clique duas vezes nele para instalar o Java.
 
 #### Requisitos de Software:
