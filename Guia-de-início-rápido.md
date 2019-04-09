@@ -121,7 +121,7 @@ O Cognitive Tutor Authoring Tools é um aplicativo que você baixa e instala no 
 #### Requisitos de sistema:
 
 * Windows 7 e superior ou Mac OS X 10.7.3 (Lion) e superior.
-* O instalador do CTAT e do Authoring Tools requer o Java Runtime Environment (JRE) versão 1.7 (também conhecido como Java 7) ou superior. Caso durante a instalação uma janela como o da figura abaixo apareça, significa que você não tem o Java instalado na sua máquina e precisará instalá-lo. 
+* O instalador do CTAT e do Authoring Tools requer o Java Runtime Environment (JRE) versão 1.7 (também conhecido como Java 7) ou superior. Caso durante a instalação do CTAT uma janela similar a da figura abaixo apareça, significa que você não tem o Java instalado na sua máquina e precisará instalá-lo. 
 
 <img src="https://user-images.githubusercontent.com/7190858/55834990-c47cb180-5b23-11e9-878a-5367749272aa.png" width="400">
 
