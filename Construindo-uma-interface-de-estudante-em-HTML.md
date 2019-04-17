@@ -24,7 +24,7 @@ A interface finalizada é mostrada abaixo. Este é um projeto de interface (de m
 
 ## Crie um pacote
 
-O primeiro passo na construção de uma interface para o estudante é abrir o **CTAT HTML Editor** em uma guia ou janela separada do navegador. Faça login no Google Drive ou Dropbox.
+O primeiro passo na construção de uma interface para o estudante é abrir o **[CTAT HTML Editor](http://cdn.ctat.cs.cmu.edu/html-editor/editor.html)** em uma guia ou janela separada do navegador. Faça login no Google Drive ou Dropbox.
 
 Depois de iniciar o editor, crie um novo pacote para a interface:
 
