@@ -52,7 +52,7 @@ Você precisa fazer essas etapas uma única vez.
 
 ![](https://github.com/CMUCTAT/CTAT/wiki/images/popup-blocked.png)
 
-1. No seu navegador, abra o [CTAT HTML Editor](http://cdn.ctat.cs.cmu.edu/html-editor/editor.html) em uma nova guia ou janela.
+1. No seu navegador, abra o [CTAT HTML Editor](https://cdn.ctat.cs.cmu.edu/html-editor/editor.html) em uma nova guia ou janela.
 2. Na página do editor, escolha Google Drive ou Dropbox, e faça o login se solicitado.
 3. Crie um pacote para o seu tutor, clicando no menu **File >  New Package**. No prompt, insira um nome significativo para o seu pacote, por exemplo “MyFractionAddition". Um pacote é uma pasta com um layout específico que armazenará todos os arquivos HTML, arquivos do grafo de comportamento e outros ativos (como imagens) para um ou mais tutores. A pasta do pacote será criada como uma subpasta da sua pasta **CTAT**.
 
